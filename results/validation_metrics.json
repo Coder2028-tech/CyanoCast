@@ -1,0 +1,43 @@
+{
+  "A_does_weather_help_regression_rmse_log": {
+    "persistence": 0.903,
+    "chemistry_only": 0.857,
+    "chemistry_plus_weather": 0.82
+  },
+  "B_deployed_classifier_vs_persistence": {
+    "high_bloom": {
+      "classifier": {
+        "precision": 0.55,
+        "recall": 0.719,
+        "f1": 0.623
+      },
+      "persistence": {
+        "precision": 0.664,
+        "recall": 0.627,
+        "f1": 0.645
+      }
+    },
+    "danger": {
+      "classifier": {
+        "precision": 0.435,
+        "recall": 0.73,
+        "f1": 0.545
+      },
+      "persistence": {
+        "precision": 0.562,
+        "recall": 0.517,
+        "f1": 0.539
+      }
+    }
+  },
+  "counts": {
+    "rows": 2065,
+    "high_bloom": 577,
+    "danger": 263
+  },
+  "thresholds": {
+    "danger": 0.3,
+    "warning": 0.4,
+    "watch": 0.2
+  }
+}

@@ -1,0 +1,67 @@
+import pandas as pd
+
+raw = pd.read_csv("data/nj_raw_wqp.csv", low_memory=False)
+stations = pd.read_csv("data/nj_lake_stations.csv")
+
+raw = raw[raw["MonitoringLocationIdentifier"].isin(stations["MonitoringLocationIdentifier"])]
+
+raw["value"] = pd.to_numeric(raw["ResultMeasureValue"], errors="coerce")
+raw = raw.dropna(subset=["value"])
+
+pieces = []
+
+
+chl = raw[raw["CharacteristicName"] == "Chlorophyll a"].copy()
+u = chl["ResultMeasure/MeasureUnitCode"].str.lower()
+chl = chl[u.isin(["ug/l", "ppb", "mg/m3", "mg/l"])]
+chl.loc[chl["ResultMeasure/MeasureUnitCode"].str.lower() == "mg/l", "value"] *= 1000
+chl["measure"] = "chl_a"
+pieces.append(chl[["MonitoringLocationIdentifier", "ActivityStartDate", "measure", "value"]])
+
+tmp = raw[raw["CharacteristicName"] == "Temperature, water"].copy()
+tmp = tmp[tmp["ResultMeasure/MeasureUnitCode"].isin(["deg C", "deg F"])]
+mask_f = tmp["ResultMeasure/MeasureUnitCode"] == "deg F"
+tmp.loc[mask_f, "value"] = (tmp.loc[mask_f, "value"] - 32) * 5 / 9
+tmp = tmp[(tmp["value"] >= 0) & (tmp["value"] <= 40)]
+tmp["measure"] = "temp"
+pieces.append(tmp[["MonitoringLocationIdentifier", "ActivityStartDate", "measure", "value"]])
+
+phos = raw[raw["CharacteristicName"] == "Phosphorus"].copy()
+phos = phos[phos["ResultSampleFractionText"] == "Total"]
+phos = phos[phos["ResultMeasure/MeasureUnitCode"].isin(["mg/L", "mg/l as P"])]
+phos["measure"] = "phosphorus"
+pieces.append(phos[["MonitoringLocationIdentifier", "ActivityStartDate", "measure", "value"]])
+
+long = pd.concat(pieces, ignore_index=True)
+
+wide = long.pivot_table(
+    index=["MonitoringLocationIdentifier", "ActivityStartDate"],
+    columns="measure",
+    values="value",
+    aggfunc="median",
+).reset_index()
+wide = wide.rename(columns={
+    "MonitoringLocationIdentifier": "station",
+    "ActivityStartDate": "date",
+})
+
+st = stations.rename(columns={
+    "MonitoringLocationIdentifier": "station",
+    "MonitoringLocationName": "name",
+    "LatitudeMeasure": "lat",
+    "LongitudeMeasure": "lon",
+})
+wide = wide.merge(st[["station", "name", "lat", "lon"]], on="station", how="left")
+
+wide = wide[["station", "name", "lat", "lon", "date", "chl_a", "temp", "phosphorus"]]
+wide.to_csv("data/nj_clean.csv", index=False)
+
+has_chl = wide["chl_a"].notna()
+has_temp = wide["temp"].notna()
+has_phos = wide["phosphorus"].notna()
+print(f"total station-dates:              {len(wide)}")
+print(f"with chlorophyll:                 {has_chl.sum()}")
+print(f"with chlorophyll + temperature:   {(has_chl & has_temp).sum()}")
+print(f"with all three:                   {(has_chl & has_temp & has_phos).sum()}")
+chl_counts = wide[has_chl].groupby("station").size()
+print(f"stations with >= 5 chlorophyll dates: {(chl_counts >= 5).sum()} of {len(chl_counts)}")

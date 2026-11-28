@@ -1,0 +1,2066 @@
+station,name,lake_key,date,chl_a_target,tier_name,pred_tier,p_high,p_danger
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2021-12-07,35.0,Warning,1,0.283,0.27
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-01-13,20.0,Warning,1,0.265,0.15
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-02-09,322.0,Danger,1,0.359,0.024
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-03-11,416.0,Danger,3,0.556,0.375
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-05-11,14.0,Watch,3,0.741,0.361
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-06-03,1470.0,Danger,0,0.181,0.229
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-07-15,105.0,Danger,3,0.746,0.526
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-08-12,55.0,Danger,3,0.84,0.759
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-09-14,126.0,Danger,3,0.796,0.634
+ELP12345-ML-A-01,ML-A-Surface,40.3_-74.8,2022-10-12,176.0,Danger,3,0.756,0.355
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2021-12-07,37.0,Warning,1,0.273,0.255
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-01-13,18.0,Watch,1,0.286,0.184
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-02-09,8.0,Safe,1,0.359,0.024
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-03-11,16.0,Watch,0,0.019,0.003
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-05-11,10.0,Watch,1,0.359,0.103
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-06-03,6020.0,Danger,0,0.163,0.102
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-07-15,103.0,Danger,3,0.747,0.526
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-08-12,75.0,Danger,3,0.866,0.769
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-09-14,75.0,Danger,3,0.746,0.572
+ELP12345-ML-A-02,ML-A-1m Depth,40.3_-74.8,2022-10-12,42.0,Danger,3,0.76,0.334
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2021-12-07,30.0,Warning,1,0.249,0.248
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-01-13,31.0,Warning,1,0.218,0.093
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-02-09,19.0,Watch,2,0.44,0.094
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-03-11,36.0,Warning,1,0.352,0.091
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-05-11,26.0,Warning,2,0.694,0.25
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-06-03,13200.0,Danger,3,0.692,0.363
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-07-15,43.0,Danger,3,0.751,0.552
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-08-12,67.0,Danger,3,0.747,0.713
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-09-14,62.0,Danger,3,0.77,0.54
+ELP12345-ML-B-01,ML-B-Surface,40.3_-74.8,2022-10-12,55.0,Danger,3,0.751,0.327
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2021-12-07,32.0,Warning,1,0.26,0.254
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-01-13,38.0,Warning,1,0.23,0.106
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-02-09,18.0,Watch,2,0.513,0.191
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-03-11,38.0,Warning,1,0.329,0.067
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-05-11,26.0,Warning,2,0.714,0.254
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-06-03,70.0,Danger,3,0.702,0.363
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-07-15,47.0,Danger,3,0.806,0.716
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-08-12,66.0,Danger,3,0.812,0.743
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-09-14,80.0,Danger,3,0.77,0.555
+ELP12345-ML-B-02,ML-B-1m Depth,40.3_-74.8,2022-10-12,58.0,Danger,3,0.735,0.31
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2021-12-07,31.0,Warning,1,0.283,0.27
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-01-13,30.0,Warning,1,0.219,0.093
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-02-09,15.0,Watch,2,0.433,0.09
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-03-11,36.0,Warning,0,0.063,0.055
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-05-11,32.0,Warning,2,0.694,0.254
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-06-03,188.0,Danger,3,0.743,0.501
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-07-15,51.0,Danger,3,0.804,0.653
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-08-12,70.0,Danger,3,0.827,0.747
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-09-14,72.0,Danger,3,0.738,0.525
+ELP12345-ML-C-01,ML-C-Surface,40.3_-74.8,2022-10-12,55.0,Danger,3,0.742,0.307
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2021-12-07,30.0,Warning,1,0.262,0.257
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-01-13,33.0,Warning,1,0.218,0.093
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-02-09,19.0,Watch,2,0.474,0.113
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-03-11,37.0,Warning,1,0.352,0.091
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-05-11,26.0,Warning,2,0.687,0.252
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-06-03,260.0,Danger,3,0.702,0.363
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-07-15,47.0,Danger,3,0.746,0.552
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-08-12,65.0,Danger,3,0.812,0.743
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-09-14,66.0,Danger,3,0.778,0.556
+ELP12345-ML-C-02,ML-C-1m Depth,40.3_-74.8,2022-10-12,52.0,Danger,3,0.756,0.32
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2021-12-07,32.0,Warning,1,0.251,0.255
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-01-13,28.0,Warning,1,0.23,0.106
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-02-09,77.0,Danger,1,0.394,0.065
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-03-11,29.0,Warning,3,0.576,0.432
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-05-11,37.0,Warning,2,0.682,0.184
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-06-03,448.0,Danger,3,0.779,0.619
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-07-15,68.0,Danger,3,0.746,0.552
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-08-12,296.0,Danger,3,0.842,0.789
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-09-14,122.0,Danger,3,0.683,0.45
+ELP12345-ML-D-01,ML-D-Surface,40.3_-74.8,2022-10-12,52.0,Danger,3,0.756,0.35
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2021-12-07,369.0,Danger,1,0.239,0.253
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-01-13,260.0,Danger,3,0.467,0.312
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-02-09,640.0,Danger,3,0.595,0.323
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-03-11,37.0,Warning,3,0.556,0.375
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-05-11,36.0,Warning,2,0.683,0.257
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-06-03,602.0,Danger,3,0.778,0.623
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-07-15,233.0,Danger,3,0.728,0.544
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-08-12,75.0,Danger,3,0.809,0.612
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-09-14,103.0,Danger,3,0.728,0.559
+ELP12345-ML-D-02,ML-D-1m Depth,40.3_-74.8,2022-10-12,64.0,Danger,3,0.738,0.341
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2021-12-07,36.0,Warning,1,0.277,0.038
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-01-13,61.0,Danger,1,0.281,0.176
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-02-09,92.0,Danger,3,0.604,0.361
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-03-11,55.0,Danger,3,0.586,0.444
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-05-11,597.0,Danger,3,0.8,0.478
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-06-03,218.0,Danger,3,0.706,0.481
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-07-15,170.0,Danger,3,0.762,0.53
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-08-12,139.0,Danger,3,0.824,0.662
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-09-14,113.0,Danger,3,0.738,0.546
+ELP12345-ML-E-01,ML-E-Surface,40.3_-74.8,2022-10-12,64.0,Danger,3,0.761,0.345
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2021-12-07,30.0,Warning,0,0.185,0.058
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-01-13,64.0,Danger,1,0.221,0.093
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-02-09,50.0,Danger,3,0.601,0.35
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-03-11,22.0,Warning,3,0.582,0.465
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-05-11,32.0,Warning,2,0.692,0.106
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-06-03,125.0,Danger,3,0.763,0.509
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-07-15,74.0,Danger,3,0.803,0.646
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-08-12,110.0,Danger,3,0.818,0.734
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-09-14,167.0,Danger,3,0.724,0.56
+ELP12345-ML-E-02,ML-E-1m Depth,40.3_-74.8,2022-10-12,41.0,Danger,3,0.753,0.33
+LHC-NPS-3,Lake Hopatcong at Ashley Cove in Township of Jefferson,41.0_-74.6,2015-06-16,5.7,Safe,0,0.106,0.099
+LHC-NPS-3,Lake Hopatcong at Ashley Cove in Township of Jefferson,41.0_-74.6,2015-07-21,4.0,Safe,0,0.076,0.077
+LHC-NPS-3,Lake Hopatcong at Ashley Cove in Township of Jefferson,41.0_-74.6,2015-08-18,6.4,Safe,0,0.038,0.037
+LHC-NPS-3,Lake Hopatcong at Ashley Cove in Township of Jefferson,41.0_-74.6,2015-09-22,2.8,Safe,0,0.055,0.03
+LHC-NPS-4,Lake Hopatcong at Ashley Cove in Township of Roxbury,40.9_-74.6,2015-06-16,8.4,Safe,0,0.054,0.057
+LHC-NPS-4,Lake Hopatcong at Ashley Cove in Township of Roxbury,40.9_-74.6,2015-07-21,9.4,Safe,0,0.054,0.037
+LHC-NPS-4,Lake Hopatcong at Ashley Cove in Township of Roxbury,40.9_-74.6,2015-08-18,7.2,Safe,0,0.055,0.012
+LHC-NPS-4,Lake Hopatcong at Ashley Cove in Township of Roxbury,40.9_-74.6,2015-09-22,3.1,Safe,0,0.054,0.05
+LHC-NPS-5,Lake Hopatcong at south of the public beach at Hopatcong State Park,40.9_-74.7,2015-06-16,3.4,Safe,0,0.1,0.079
+LHC-NPS-5,Lake Hopatcong at south of the public beach at Hopatcong State Park,40.9_-74.7,2015-07-21,7.7,Safe,0,0.09,0.05
+LHC-NPS-5,Lake Hopatcong at south of the public beach at Hopatcong State Park,40.9_-74.7,2015-08-18,13.0,Watch,0,0.165,0.056
+LHC-NPS-5,Lake Hopatcong at south of the public beach at Hopatcong State Park,40.9_-74.7,2015-09-22,2.6,Safe,1,0.289,0.115
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2015-06-16,16.0,Watch,0,0.163,0.189
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2015-07-21,12.0,Watch,2,0.622,0.239
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2015-08-18,11.0,Watch,0,0.177,0.075
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2015-09-22,11.0,Watch,0,0.082,0.136
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2016-05-17,16.7,Watch,0,0.045,0.018
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2016-06-28,12.0,Watch,2,0.52,0.273
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2016-08-02,17.0,Watch,1,0.311,0.07
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2016-09-01,22.0,Warning,2,0.565,0.147
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2016-10-03,17.0,Watch,2,0.523,0.051
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2017-05-02,9.8,Safe,0,0.044,0.09
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2017-06-06,8.6,Safe,0,0.014,0.03
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2017-07-19,21.0,Warning,0,0.104,0.023
+LHC-ST-1,Lake Hopatcong at Woodport Bay,41.0_-74.6,2017-08-21,27.0,Warning,3,0.612,0.311
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2015-06-16,15.7,Watch,0,0.147,0.17
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2015-07-21,19.0,Watch,2,0.603,0.232
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2015-08-18,13.0,Watch,2,0.608,0.254
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2015-09-22,8.3,Safe,0,0.097,0.179
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2016-05-17,12.9,Watch,0,0.01,0.009
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2016-06-28,24.0,Warning,1,0.361,0.196
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2016-08-02,26.0,Warning,2,0.577,0.137
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2016-09-01,25.0,Warning,2,0.643,0.219
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2016-10-03,19.0,Watch,2,0.531,0.098
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2017-05-02,11.0,Watch,0,0.047,0.073
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2017-06-06,22.0,Warning,0,0.031,0.051
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2017-07-19,23.0,Warning,2,0.638,0.192
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2017-08-21,27.0,Warning,3,0.701,0.558
+LHC-ST-10,Lake Hopatcong at northern Woodport Bay,41.0_-74.6,2017-10-02,10.0,Watch,2,0.483,0.122
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2015-06-16,15.4,Watch,0,0.187,0.25
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2015-07-21,17.0,Watch,2,0.582,0.258
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2015-08-18,9.1,Safe,2,0.647,0.207
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2015-09-22,4.0,Safe,0,0.085,0.074
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2016-05-17,3.3,Safe,0,0.054,0.008
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2016-06-28,6.5,Safe,1,0.304,0.042
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2016-08-02,4.1,Safe,0,0.149,0.06
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2016-09-01,9.6,Safe,0,0.136,0.027
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2016-10-03,3.3,Safe,0,0.032,0.021
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2017-05-02,24.0,Warning,0,0.048,0.01
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2017-06-06,11.0,Watch,2,0.5,0.062
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2017-07-19,16.0,Watch,1,0.248,0.076
+LHC-ST-11,Lake Hopatcong at Jefferson Canals,41.0_-74.6,2017-08-21,9.9,Safe,3,0.494,0.355
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2015-06-16,8.0,Safe,0,0.151,0.067
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2015-07-21,7.2,Safe,0,0.14,0.071
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2015-08-18,6.7,Safe,0,0.094,0.031
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2015-09-22,11.0,Watch,0,0.12,0.037
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2016-05-17,6.4,Safe,0,0.049,0.01
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2016-06-28,6.3,Safe,1,0.212,0.012
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2016-08-02,11.0,Watch,0,0.133,0.061
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2016-09-01,13.0,Watch,1,0.323,0.076
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2016-10-03,16.0,Watch,0,0.069,0.047
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2017-05-02,14.0,Watch,0,0.094,0.047
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2017-06-06,9.2,Safe,1,0.328,0.028
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2017-07-19,11.0,Watch,2,0.432,0.004
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2017-08-21,14.0,Watch,0,0.082,0.071
+LHC-ST-2,Lake Hopatcong at mid-lake,40.9_-74.6,2017-10-02,11.0,Watch,1,0.328,0.109
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2015-06-16,12.5,Watch,0,0.06,0.067
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2015-07-21,14.0,Watch,0,0.141,0.079
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2015-08-18,7.3,Safe,1,0.235,0.193
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2015-09-22,4.1,Safe,1,0.257,0.035
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2016-05-17,6.8,Safe,0,0.013,0.004
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2016-06-28,31.0,Warning,1,0.371,0.065
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2016-08-02,35.0,Warning,2,0.618,0.214
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2016-09-01,21.0,Warning,2,0.72,0.283
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2016-10-03,6.8,Safe,2,0.53,0.036
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2017-05-02,10.0,Watch,0,0.09,0.05
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2017-06-06,16.0,Watch,0,0.092,0.012
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2017-07-19,15.0,Watch,2,0.639,0.154
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2017-08-21,13.0,Watch,1,0.265,0.269
+LHC-ST-3,Lake Hopatcong at Crescent Cove/River Styx,40.9_-74.7,2017-10-02,7.6,Safe,1,0.203,0.088
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2015-06-16,7.6,Safe,0,0.105,0.077
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2015-07-21,9.2,Safe,0,0.151,0.055
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2015-08-18,8.2,Safe,1,0.207,0.053
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2015-09-22,5.4,Safe,1,0.323,0.039
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2016-05-17,5.6,Safe,0,0.004,0.004
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2016-06-28,6.6,Safe,1,0.317,0.066
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2016-08-02,7.3,Safe,0,0.166,0.054
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2016-09-01,4.6,Safe,1,0.23,0.049
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2016-10-03,14.0,Watch,0,0.009,0.005
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2017-05-02,9.2,Safe,0,0.07,0.069
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2017-06-06,7.2,Safe,0,0.071,0.012
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2017-07-19,11.0,Watch,1,0.3,0.1
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2017-08-21,14.0,Watch,0,0.079,0.058
+LHC-ST-4,Lake Hopatcong at Point Pleasant/King Cove,40.9_-74.7,2017-10-02,5.3,Safe,1,0.205,0.069
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2015-06-16,6.4,Safe,0,0.083,0.063
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2015-07-21,15.0,Watch,0,0.071,0.049
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2015-08-18,12.0,Watch,1,0.302,0.204
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2015-09-22,3.7,Safe,1,0.277,0.066
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2016-05-17,6.1,Safe,0,0.012,0.004
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2016-06-28,6.7,Safe,1,0.287,0.061
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2016-08-02,6.9,Safe,0,0.145,0.038
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2016-09-01,3.9,Safe,1,0.207,0.029
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2016-10-03,7.1,Safe,0,0.008,0.005
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2017-05-02,8.6,Safe,1,0.228,0.041
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2017-06-06,3.8,Safe,0,0.076,0.021
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2017-07-19,11.0,Watch,0,0.143,0.04
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2017-08-21,11.0,Watch,0,0.084,0.062
+LHC-ST-5,Lake Hopatcong at outlet,40.9_-74.7,2017-10-02,3.3,Safe,1,0.212,0.073
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2015-06-16,3.7,Safe,0,0.099,0.081
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2015-07-21,11.0,Watch,0,0.083,0.073
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2015-08-18,2.9,Safe,0,0.165,0.061
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2015-09-22,3.5,Safe,0,0.074,0.03
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2016-05-17,6.4,Safe,0,0.005,0.008
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2016-06-28,3.9,Safe,1,0.296,0.038
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2016-08-02,12.0,Watch,0,0.156,0.057
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2016-09-01,5.1,Safe,1,0.308,0.047
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2016-10-03,13.0,Watch,0,0.047,0.004
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2017-05-02,12.0,Watch,0,0.017,0.041
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2017-06-06,6.5,Safe,0,0.047,0.053
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2017-07-19,12.0,Watch,0,0.081,0.02
+LHC-ST-6,Lake Hopatcong at Henderson Cove,41.0_-74.6,2017-08-21,11.0,Watch,0,0.071,0.128
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2015-06-16,7.7,Safe,0,0.169,0.177
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2015-07-21,4.1,Safe,0,0.081,0.069
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2015-08-18,3.6,Safe,0,0.033,0.037
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2015-09-22,3.3,Safe,0,0.083,0.03
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2016-05-17,4.0,Safe,0,0.0,0.008
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2016-06-28,5.0,Safe,1,0.271,0.038
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2016-08-02,4.7,Safe,0,0.152,0.073
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2016-09-01,9.7,Safe,0,0.127,0.025
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2016-10-03,2.4,Safe,0,0.035,0.004
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2017-05-02,14.0,Watch,0,0.031,0.01
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2017-06-06,7.9,Safe,0,0.048,0.046
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2017-07-19,7.1,Safe,0,0.118,0.028
+LHC-ST-7,Lake Hopatcong at inlet from Lake Shawnee,41.0_-74.6,2017-08-21,15.0,Watch,0,0.056,0.075
+NARS_WQX-NLA_NJ-10006,NLA_NJ-10006,41.0_-74.8,2017-08-10,22.51,Warning,2,0.449,0.213
+NARS_WQX-NLA_NJ-10020,NLA_NJ-10020,39.4_-74.8,2017-09-06,4.76,Safe,1,0.209,0.049
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2016-07-18,8.9,Safe,0,0.119,0.084
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2016-08-30,8.0,Safe,1,0.315,0.113
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2016-09-26,29.99,Warning,1,0.315,0.13
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-06-20,6.17,Safe,3,0.426,0.553
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-07-18,7.5,Safe,0,0.155,0.026
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-08-16,5.46,Safe,0,0.09,0.086
+NJDEP_BEARS-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-09-12,5.8,Safe,0,0.03,0.037
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2016-07-18,8.1,Safe,0,0.137,0.082
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2016-08-16,6.5,Safe,0,0.131,0.039
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2016-09-26,25.82,Warning,0,0.178,0.077
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-06-20,4.76,Safe,3,0.401,0.565
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-07-18,6.75,Safe,0,0.163,0.056
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-08-16,6.98,Safe,0,0.057,0.062
+NJDEP_BEARS-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-09-12,6.51,Safe,0,0.036,0.052
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2016-07-26,11.4,Watch,3,0.493,0.312
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2016-09-06,18.2,Watch,2,0.546,0.122
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2016-09-27,6.1,Safe,2,0.688,0.23
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-06-21,17.8,Watch,0,0.095,0.052
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-07-17,6.24,Safe,2,0.687,0.128
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-08-15,10.83,Watch,0,0.135,0.038
+NJDEP_BEARS-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-09-27,4.8,Safe,1,0.297,0.038
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2016-07-26,6.0,Safe,3,0.821,0.649
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2016-09-06,20.9,Warning,1,0.221,0.023
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2016-09-27,16.32,Watch,2,0.711,0.224
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-06-21,7.0,Safe,0,0.146,0.128
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-07-17,69.28,Danger,0,0.057,0.003
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-08-15,26.74,Warning,3,0.91,0.784
+NJDEP_BEARS-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-09-27,7.8,Safe,2,0.461,0.189
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2016-07-20,3.4,Safe,0,0.104,0.047
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2016-08-18,1.7,Safe,1,0.239,0.113
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2016-09-28,1.05,Safe,1,0.238,0.084
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-06-26,0.89,Safe,1,0.229,0.227
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-07-24,1.68,Safe,0,0.18,0.14
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-08-23,1.19,Safe,0,0.074,0.019
+NJDEP_BEARS-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-09-13,1.79,Safe,0,0.088,0.038
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2016-07-20,36.1,Warning,0,0.087,0.035
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2016-08-18,9.7,Safe,3,0.735,0.719
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2016-09-28,1.14,Safe,1,0.373,0.074
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-06-26,3.79,Safe,1,0.229,0.227
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-07-24,3.62,Safe,0,0.177,0.131
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-08-23,5.86,Safe,0,0.056,0.026
+NJDEP_BEARS-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-09-13,2.16,Safe,0,0.103,0.033
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2016-07-18,6.1,Safe,0,0.116,0.084
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2016-08-16,4.4,Safe,0,0.163,0.044
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2016-09-26,7.3,Safe,2,0.721,0.064
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2017-06-20,1.37,Safe,0,0.143,0.099
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2017-07-18,7.43,Safe,0,0.167,0.066
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2017-08-16,13.14,Watch,0,0.043,0.067
+NJDEP_BEARS-NJW04459-097-1,Great Gorge  - 1,41.2_-74.5,2017-09-12,8.88,Safe,0,0.075,0.107
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2016-07-18,7.7,Safe,0,0.104,0.104
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2016-08-16,5.3,Safe,0,0.153,0.054
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2016-09-26,6.09,Safe,2,0.761,0.064
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2017-06-20,2.37,Safe,0,0.118,0.075
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2017-07-18,5.24,Safe,0,0.178,0.103
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2017-08-16,13.81,Watch,0,0.066,0.051
+NJDEP_BEARS-NJW04459-097-2,Great Gorge  - 2,41.2_-74.5,2017-09-12,8.07,Safe,0,0.089,0.156
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2016-07-18,41.1,Danger,2,0.635,0.256
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2016-08-30,11.7,Watch,2,0.761,0.256
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2016-09-26,11.74,Watch,2,0.712,0.18
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2017-06-20,10.94,Watch,1,0.241,0.084
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2017-07-18,21.92,Warning,0,0.104,0.035
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2017-08-16,28.58,Warning,2,0.677,0.222
+NJDEP_BEARS-NJW04459-134-1,Silver Lake  - 1,41.1_-74.5,2017-09-12,18.47,Watch,3,0.669,0.386
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2016-07-19,16.5,Watch,1,0.214,0.052
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2016-09-06,204.9,Danger,2,0.563,0.286
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2016-09-27,6.61,Safe,3,0.885,0.684
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2017-06-21,6.75,Safe,0,0.13,0.052
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2017-07-17,17.96,Watch,0,0.048,0.003
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2017-08-15,15.08,Watch,2,0.701,0.152
+NJDEP_BEARS-NJW04459-233-1,Watchu Pond -1,40.9_-74.8,2017-09-11,7.58,Safe,1,0.265,0.204
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2016-07-19,10.7,Watch,1,0.329,0.132
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2016-09-06,7.0,Safe,2,0.474,0.094
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2016-09-27,4.75,Safe,0,0.183,0.022
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2017-06-21,19.33,Watch,0,0.11,0.048
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2017-07-17,17.69,Watch,2,0.778,0.129
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2017-08-15,10.49,Watch,2,0.71,0.151
+NJDEP_BEARS-NJW04459-233-2,Watchu Pond -2,40.9_-74.8,2017-09-11,13.8,Watch,0,0.091,0.096
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2016-07-19,10.8,Watch,3,0.763,0.488
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2016-09-06,441.5,Danger,2,0.474,0.096
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2016-09-27,18.5,Watch,3,0.871,0.674
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2017-06-21,9.16,Safe,0,0.144,0.236
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2017-07-17,7.16,Safe,0,0.14,0.01
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2017-08-15,15.3,Watch,0,0.162,0.04
+NJDEP_BEARS-NJW04459-233-3,Watchu Pond -3,40.9_-74.8,2017-09-11,4.07,Safe,1,0.371,0.213
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2016-07-19,6.3,Safe,1,0.217,0.042
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2016-09-06,5.6,Safe,2,0.41,0.111
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2016-09-27,3.83,Safe,0,0.119,0.022
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2017-06-21,8.83,Safe,0,0.098,0.013
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2017-07-17,7.36,Safe,0,0.132,0.199
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2017-08-15,6.13,Safe,0,0.119,0.102
+NJDEP_BEARS-NJW04459-339-1,Mashipacong Pond -1,41.3_-74.7,2017-09-11,8.85,Safe,0,0.044,0.02
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2016-07-19,6.3,Safe,1,0.251,0.087
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2016-09-06,4.6,Safe,2,0.41,0.111
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2016-09-27,3.54,Safe,0,0.135,0.006
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2017-06-21,9.4,Safe,0,0.083,0.013
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2017-07-17,7.21,Safe,0,0.113,0.196
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2017-08-15,6.95,Safe,0,0.119,0.111
+NJDEP_BEARS-NJW04459-339-2,Mashipacong Pond -2,41.3_-74.7,2017-09-11,19.94,Watch,0,0.045,0.024
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2016-07-20,2.8,Safe,3,0.488,0.483
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2016-08-18,6.6,Safe,1,0.377,0.19
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2016-09-28,4.29,Safe,1,0.261,0.12
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2017-06-26,50.89,Danger,0,0.077,0.037
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2017-07-24,3.27,Safe,3,0.645,0.514
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2017-08-23,1.94,Safe,0,0.151,0.03
+NJDEP_BEARS-NJW04459-352-1,Hands Millpond -1,39.2_-74.9,2017-09-13,1.21,Safe,0,0.16,0.133
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2016-07-20,4.1,Safe,1,0.334,0.05
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2016-08-18,3.3,Safe,2,0.401,0.241
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2016-09-28,60.75,Danger,0,0.174,0.101
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2017-06-26,4.55,Safe,3,0.375,0.42
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2017-07-24,1.1,Safe,1,0.363,0.183
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2017-08-23,2.91,Safe,0,0.125,0.102
+NJDEP_BEARS-NJW04459-352-2,Hands Millpond -2,39.2_-74.9,2017-09-13,1.78,Safe,0,0.144,0.105
+NJDEP_BEARS-NPS-5,Lake Hopatcong south of the public beach at Hopatcong State Park,40.9_-74.7,2015-06-16,3.4,Safe,0,0.1,0.079
+NJDEP_BEARS-NPS-5,Lake Hopatcong south of the public beach at Hopatcong State Park,40.9_-74.7,2015-07-21,7.7,Safe,0,0.09,0.05
+NJDEP_BEARS-NPS-5,Lake Hopatcong south of the public beach at Hopatcong State Park,40.9_-74.7,2015-08-18,13.0,Watch,0,0.165,0.056
+NJDEP_BEARS-NPS-5,Lake Hopatcong south of the public beach at Hopatcong State Park,40.9_-74.7,2015-09-22,2.6,Safe,1,0.289,0.115
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2022-06-14,20.6,Warning,3,0.694,0.32
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2022-08-25,35.8,Warning,3,0.762,0.547
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2022-11-09,29.1,Warning,2,0.489,0.257
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2023-03-09,20.5,Warning,3,0.218,0.317
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2023-05-03,24.62,Warning,2,0.466,0.096
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2023-07-14,23.89,Warning,2,0.514,0.141
+NJDEP_BFBM-NJLM-0004-1,Budd Lake-1,40.9_-74.7,2023-10-03,23.82,Warning,2,0.408,0.173
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2022-06-14,24.6,Warning,3,0.708,0.363
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2022-08-25,41.8,Danger,3,0.841,0.666
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2022-11-09,27.1,Warning,2,0.6,0.27
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2023-03-09,19.4,Watch,3,0.217,0.345
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2023-05-03,23.88,Warning,2,0.457,0.083
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2023-07-14,24.97,Warning,2,0.515,0.135
+NJDEP_BFBM-NJLM-0004-2,Budd Lake-2,40.9_-74.7,2023-10-03,24.3,Warning,1,0.396,0.161
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2022-06-14,32.5,Warning,3,0.681,0.326
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2022-08-25,46.8,Danger,3,0.806,0.666
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2022-11-09,32.4,Warning,3,0.868,0.671
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2023-03-09,21.86,Warning,1,0.207,0.259
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2023-05-03,22.23,Warning,2,0.497,0.101
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2023-07-14,23.38,Warning,2,0.486,0.129
+NJDEP_BFBM-NJLM-0004-3,Budd Lake-3,40.9_-74.7,2023-10-03,26.3,Warning,2,0.417,0.139
+NJDEP_BFBM-NJLM-0011-1,Split Rock Reservoir,41.0_-74.4,2019-06-19,19.8,Watch,0,0.133,0.055
+NJDEP_BFBM-NJLM-0011-1,Split Rock Reservoir,41.0_-74.4,2019-08-27,13.8,Watch,3,0.848,0.616
+NJDEP_BFBM-NJLM-0011-1,Split Rock Reservoir,41.0_-74.4,2019-10-10,13.4,Watch,0,0.184,0.085
+NJDEP_BFBM-NJLM-0011-2,Split Rock Reservoir,41.0_-74.4,2019-06-19,11.4,Watch,0,0.075,0.041
+NJDEP_BFBM-NJLM-0011-2,Split Rock Reservoir,41.0_-74.4,2019-08-27,14.0,Watch,2,0.461,0.214
+NJDEP_BFBM-NJLM-0011-2,Split Rock Reservoir,41.0_-74.4,2019-10-10,14.8,Watch,0,0.19,0.081
+NJDEP_BFBM-NJLM-0011-3,Split Rock Reservoir,41.0_-74.5,2019-06-19,11.5,Watch,0,0.054,0.007
+NJDEP_BFBM-NJLM-0011-3,Split Rock Reservoir,41.0_-74.5,2019-08-27,10.7,Watch,2,0.413,0.153
+NJDEP_BFBM-NJLM-0011-3,Split Rock Reservoir,41.0_-74.5,2019-10-10,14.2,Watch,0,0.154,0.052
+NJDEP_BFBM-NJLM-0025-1,Oak Ridge Reservoir-1,41.0_-74.5,2019-06-27,4.1,Safe,0,0.134,0.038
+NJDEP_BFBM-NJLM-0025-1,Oak Ridge Reservoir-1,41.0_-74.5,2019-09-03,19.9,Watch,1,0.342,0.021
+NJDEP_BFBM-NJLM-0025-1,Oak Ridge Reservoir-1,41.0_-74.5,2019-10-16,28.9,Warning,2,0.943,0.024
+NJDEP_BFBM-NJLM-0025-2,Oak Ridge Reservoir-2,41.1_-74.5,2019-06-27,4.5,Safe,1,0.343,0.068
+NJDEP_BFBM-NJLM-0025-2,Oak Ridge Reservoir-2,41.1_-74.5,2019-09-03,19.3,Watch,1,0.229,0.039
+NJDEP_BFBM-NJLM-0025-2,Oak Ridge Reservoir-2,41.1_-74.5,2019-10-16,23.2,Warning,2,0.765,0.019
+NJDEP_BFBM-NJLM-0025-3,Oak Ridge Reservoir-3,41.1_-74.5,2019-06-27,4.9,Safe,1,0.315,0.075
+NJDEP_BFBM-NJLM-0025-3,Oak Ridge Reservoir-3,41.1_-74.5,2019-09-03,20.0,Warning,0,0.13,0.032
+NJDEP_BFBM-NJLM-0025-4,Oak Ridge Reservoir-4,41.1_-74.5,2019-06-27,5.4,Safe,2,0.469,0.068
+NJDEP_BFBM-NJLM-0025-4,Oak Ridge Reservoir-4,41.1_-74.5,2019-09-03,19.3,Watch,0,0.176,0.053
+NJDEP_BFBM-NJLM-0025-4,Oak Ridge Reservoir-4,41.1_-74.5,2019-10-16,21.3,Warning,2,0.76,0.02
+NJDEP_BFBM-NJLM-0026-1,Clinton Reservoir-1,41.1_-74.5,2017-08-24,3.85,Safe,1,0.2,0.061
+NJDEP_BFBM-NJLM-0026-1,Clinton Reservoir-1,41.1_-74.5,2017-10-18,5.44,Safe,1,0.251,0.048
+NJDEP_BFBM-NJLM-0026-1,Clinton Reservoir-1,41.1_-74.5,2018-06-14,4.42,Safe,0,0.083,0.055
+NJDEP_BFBM-NJLM-0026-1,Clinton Reservoir-1,41.1_-74.5,2018-08-27,4.76,Safe,1,0.257,0.127
+NJDEP_BFBM-NJLM-0026-1,Clinton Reservoir-1,41.1_-74.5,2018-10-03,7.81,Safe,0,0.036,0.011
+NJDEP_BFBM-NJLM-0026-2,Clinton Reservoir-2,41.1_-74.5,2017-08-24,4.15,Safe,1,0.217,0.062
+NJDEP_BFBM-NJLM-0026-2,Clinton Reservoir-2,41.1_-74.5,2017-10-18,5.81,Safe,0,0.141,0.04
+NJDEP_BFBM-NJLM-0026-2,Clinton Reservoir-2,41.1_-74.5,2018-06-14,4.82,Safe,0,0.069,0.031
+NJDEP_BFBM-NJLM-0026-2,Clinton Reservoir-2,41.1_-74.5,2018-08-27,6.04,Safe,0,0.19,0.123
+NJDEP_BFBM-NJLM-0026-2,Clinton Reservoir-2,41.1_-74.5,2018-10-03,10.27,Watch,0,0.032,0.014
+NJDEP_BFBM-NJLM-0026-3,Clinton Reservoir-3,41.1_-74.5,2017-08-24,4.04,Safe,0,0.185,0.057
+NJDEP_BFBM-NJLM-0026-3,Clinton Reservoir-3,41.1_-74.5,2017-10-18,4.85,Safe,1,0.241,0.044
+NJDEP_BFBM-NJLM-0026-3,Clinton Reservoir-3,41.1_-74.5,2018-06-14,4.04,Safe,0,0.109,0.025
+NJDEP_BFBM-NJLM-0026-3,Clinton Reservoir-3,41.1_-74.5,2018-08-27,6.53,Safe,0,0.173,0.107
+NJDEP_BFBM-NJLM-0026-3,Clinton Reservoir-3,41.1_-74.5,2018-10-03,9.58,Safe,0,0.063,0.006
+NJDEP_BFBM-NJLM-0026-4,Clinton Reservoir-4,41.1_-74.4,2017-08-24,3.79,Safe,0,0.127,0.014
+NJDEP_BFBM-NJLM-0026-4,Clinton Reservoir-4,41.1_-74.4,2017-10-18,5.6,Safe,0,0.054,0.01
+NJDEP_BFBM-NJLM-0026-4,Clinton Reservoir-4,41.1_-74.4,2018-06-14,4.5,Safe,0,0.035,0.018
+NJDEP_BFBM-NJLM-0026-4,Clinton Reservoir-4,41.1_-74.4,2018-08-27,5.74,Safe,0,0.194,0.048
+NJDEP_BFBM-NJLM-0026-4,Clinton Reservoir-4,41.1_-74.4,2018-10-03,13.67,Watch,0,0.008,0.012
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2015-07-07,4.22,Safe,1,0.221,0.042
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2015-08-18,11.13,Watch,0,0.134,0.019
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2015-10-13,27.88,Warning,0,0.127,0.05
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2016-04-20,3.16,Safe,2,0.654,0.147
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2016-05-19,3.99,Safe,0,0.004,0.004
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2016-10-11,23.37,Warning,0,0.013,0.017
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-04-18,3.55,Safe,1,0.334,0.162
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-05-16,3.91,Safe,0,0.075,0.031
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2017-10-12,9.86,Safe,0,0.12,0.041
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2018-05-15,4.01,Safe,0,0.047,0.0
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2018-07-11,2.56,Safe,1,0.351,0.104
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2018-08-28,3.06,Safe,0,0.198,0.17
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2018-10-17,11.51,Watch,0,0.054,0.009
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2019-04-11,4.6,Safe,0,0.135,0.07
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2019-06-20,6.9,Safe,0,0.198,0.047
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2019-09-05,27.6,Warning,1,0.372,0.058
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2019-10-01,32.3,Warning,2,0.743,0.18
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2022-07-27,30.2,Warning,3,0.521,0.472
+NJDEP_BFBM-NJLM-0028-1,Green Turtle Lake-1,41.1_-74.3,2023-07-26,14.63,Watch,1,0.37,0.218
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2015-07-07,5.65,Safe,1,0.25,0.054
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2015-08-18,11.13,Watch,0,0.07,0.007
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2015-10-13,21.24,Warning,0,0.12,0.05
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2016-04-20,3.22,Safe,2,0.524,0.063
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2016-05-19,4.06,Safe,0,0.005,0.009
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2016-10-11,21.72,Warning,0,0.004,0.017
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-04-18,3.55,Safe,1,0.275,0.053
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-05-16,3.78,Safe,0,0.026,0.041
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2017-10-12,27.21,Warning,0,0.12,0.046
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2018-05-15,3.82,Safe,1,0.309,0.13
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2018-07-11,2.92,Safe,1,0.297,0.067
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2018-08-28,4.48,Safe,0,0.186,0.136
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2018-10-17,14.4,Watch,0,0.051,0.007
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2019-04-11,5.3,Safe,0,0.172,0.071
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2019-06-20,4.1,Safe,1,0.205,0.052
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2019-09-05,19.3,Watch,1,0.316,0.032
+NJDEP_BFBM-NJLM-0028-2,Green Turtle Lake-2,41.1_-74.3,2019-10-01,26.9,Warning,2,0.715,0.105
+NJDEP_BFBM-NJLM-0029-1,Canistear Reservoir-1,41.1_-74.5,2019-07-11,5.6,Safe,2,0.44,0.108
+NJDEP_BFBM-NJLM-0029-1,Canistear Reservoir-1,41.1_-74.5,2019-09-09,21.4,Warning,1,0.216,0.023
+NJDEP_BFBM-NJLM-0029-1,Canistear Reservoir-1,41.1_-74.5,2019-10-30,26.6,Warning,2,0.556,0.049
+NJDEP_BFBM-NJLM-0029-2,Canistear Reservoir-2,41.1_-74.5,2019-07-11,4.7,Safe,2,0.44,0.108
+NJDEP_BFBM-NJLM-0029-2,Canistear Reservoir-2,41.1_-74.5,2019-09-09,21.1,Warning,2,0.462,0.028
+NJDEP_BFBM-NJLM-0029-2,Canistear Reservoir-2,41.1_-74.5,2019-10-30,22.5,Warning,2,0.539,0.049
+NJDEP_BFBM-NJLM-0029-3,Canistear Reservoir-3,41.1_-74.5,2019-07-11,4.7,Safe,2,0.541,0.112
+NJDEP_BFBM-NJLM-0029-3,Canistear Reservoir-3,41.1_-74.5,2019-09-09,21.0,Warning,1,0.284,0.024
+NJDEP_BFBM-NJLM-0029-3,Canistear Reservoir-3,41.1_-74.5,2019-10-30,21.6,Warning,2,0.544,0.049
+NJDEP_BFBM-NJLM-0029-4,Canistear Reservoir-4,41.1_-74.5,2019-07-11,4.5,Safe,2,0.416,0.125
+NJDEP_BFBM-NJLM-0029-4,Canistear Reservoir-4,41.1_-74.5,2019-09-09,21.3,Warning,2,0.477,0.019
+NJDEP_BFBM-NJLM-0029-4,Canistear Reservoir-4,41.1_-74.5,2019-10-30,22.5,Warning,2,0.58,0.064
+NJDEP_BFBM-NJLM-0086-1,Country Lake - 1,40.0_-74.5,2024-05-30,39.95,Warning,2,0.566,0.061
+NJDEP_BFBM-NJLM-0086-1,Country Lake - 1,40.0_-74.5,2024-08-20,42.66,Danger,2,0.805,0.22
+NJDEP_BFBM-NJLM-0086-1,Country Lake - 1,40.0_-74.5,2024-10-24,6.26,Safe,2,0.523,0.068
+NJDEP_BFBM-NJLM-0086-2,Country Lake - 2,39.9_-74.6,2024-05-30,24.75,Warning,2,0.493,0.067
+NJDEP_BFBM-NJLM-0086-2,Country Lake - 2,39.9_-74.6,2024-08-20,25.82,Warning,3,0.933,0.616
+NJDEP_BFBM-NJLM-0086-2,Country Lake - 2,39.9_-74.6,2024-10-24,5.46,Safe,1,0.327,0.033
+NJDEP_BFBM-NJLM-0086-3,Country Lake - 3,39.9_-74.5,2024-05-30,14.66,Watch,2,0.882,0.081
+NJDEP_BFBM-NJLM-0086-3,Country Lake - 3,39.9_-74.5,2024-08-20,37.22,Warning,3,0.664,0.379
+NJDEP_BFBM-NJLM-0086-3,Country Lake - 3,39.9_-74.5,2024-10-24,13.17,Watch,1,0.364,0.055
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2022-05-03,37.9,Warning,0,0.102,0.14
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2022-07-13,26.3,Warning,3,0.79,0.585
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2022-09-23,57.7,Danger,3,0.867,0.831
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2023-03-31,10.49,Watch,1,0.367,0.256
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2023-05-30,13.38,Watch,3,0.395,0.307
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2023-08-15,41.11,Danger,3,0.474,0.427
+NJDEP_BFBM-NJLM-0091-1,Etra Lake-1,40.3_-74.5,2023-10-11,29.72,Warning,3,0.667,0.484
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2022-05-03,23.6,Warning,0,0.078,0.137
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2022-07-13,29.3,Warning,3,0.817,0.494
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2022-09-23,51.6,Danger,3,0.863,0.834
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2023-03-31,9.17,Safe,1,0.368,0.27
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2023-05-30,12.8,Watch,1,0.213,0.199
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2023-08-15,29.69,Warning,3,0.475,0.344
+NJDEP_BFBM-NJLM-0091-2,Etra Lake-2,40.3_-74.5,2023-10-11,10.82,Watch,3,0.525,0.409
+NJDEP_BFBM-NJLM-0092-1,Meadow Lakes-1,40.3_-74.5,2022-07-07,9.3,Safe,1,0.324,0.084
+NJDEP_BFBM-NJLM-0092-1,Meadow Lakes-1,40.3_-74.5,2022-09-15,4.6,Safe,2,0.557,0.118
+NJDEP_BFBM-NJLM-0092-1,Meadow Lakes-1,40.3_-74.5,2022-11-17,3.1,Safe,0,0.077,0.018
+NJDEP_BFBM-NJLM-0092-2,Meadow Lakes-2,40.3_-74.5,2022-07-07,10.0,Watch,1,0.399,0.166
+NJDEP_BFBM-NJLM-0092-2,Meadow Lakes-2,40.3_-74.5,2022-09-15,5.8,Safe,2,0.557,0.229
+NJDEP_BFBM-NJLM-0092-2,Meadow Lakes-2,40.3_-74.5,2022-11-17,3.8,Safe,0,0.087,0.023
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2023-06-01,1.35,Safe,0,0.132,0.065
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2023-08-22,2.53,Safe,0,0.169,0.099
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2023-10-18,20.93,Warning,0,0.076,0.011
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2024-04-26,1.0,Safe,1,0.208,0.073
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2024-06-13,0.74,Safe,1,0.369,0.232
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2024-09-04,2.78,Safe,0,0.139,0.023
+NJDEP_BFBM-NJLM-0099-1,Mill Pond-1,39.5_-74.5,2024-10-29,24.01,Warning,0,0.137,0.065
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2023-06-01,1.36,Safe,0,0.132,0.065
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2023-08-22,9.86,Safe,0,0.169,0.099
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2023-10-18,2.57,Safe,1,0.212,0.059
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2024-04-26,1.16,Safe,0,0.07,0.006
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2024-06-13,5.39,Safe,1,0.364,0.23
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2024-09-04,8.23,Safe,1,0.215,0.048
+NJDEP_BFBM-NJLM-0099-2,Mill Pond-2,39.5_-74.5,2024-10-29,2.17,Safe,1,0.26,0.175
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2023-06-01,0.59,Safe,0,0.132,0.065
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2023-08-22,2.9,Safe,0,0.166,0.106
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2023-10-18,0.95,Safe,0,0.075,0.011
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2024-04-26,1.18,Safe,0,0.062,0.006
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2024-06-13,0.86,Safe,2,0.402,0.24
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2024-09-04,2.0,Safe,0,0.149,0.059
+NJDEP_BFBM-NJLM-0099-3,Mill Pond-3,39.5_-74.5,2024-10-29,1.17,Safe,0,0.107,0.031
+NJDEP_BFBM-NJLM-0121-1,UNL - NJLM-0121-1,41.2_-74.7,2021-07-14,38.4,Warning,0,0.113,0.034
+NJDEP_BFBM-NJLM-0121-1,UNL - NJLM-0121-1,41.2_-74.7,2021-09-15,9.0,Safe,2,0.435,0.272
+NJDEP_BFBM-NJLM-0121-1,UNL - NJLM-0121-1,41.2_-74.7,2021-11-22,10.8,Watch,0,0.033,0.054
+NJDEP_BFBM-NJLM-0121-2,UNL - NJLM-0121-2,41.2_-74.7,2021-11-22,2.7,Safe,0,0.069,0.006
+NJDEP_BFBM-NJLM-0123-1,Lake Ocquittunk-1,41.2_-74.8,2022-06-13,4.1,Safe,0,0.182,0.127
+NJDEP_BFBM-NJLM-0123-1,Lake Ocquittunk-1,41.2_-74.8,2022-08-23,17.5,Watch,1,0.356,0.062
+NJDEP_BFBM-NJLM-0123-1,Lake Ocquittunk-1,41.2_-74.8,2022-10-26,11.3,Watch,3,0.658,0.338
+NJDEP_BFBM-NJLM-0123-2,Lake Ocquittunk-2,41.2_-74.8,2022-06-13,8.7,Safe,0,0.178,0.127
+NJDEP_BFBM-NJLM-0123-2,Lake Ocquittunk-2,41.2_-74.8,2022-08-23,22.2,Warning,2,0.433,0.161
+NJDEP_BFBM-NJLM-0123-2,Lake Ocquittunk-2,41.2_-74.8,2022-10-26,10.0,Watch,2,0.677,0.271
+NJDEP_BFBM-NJLM-0123-3,Lake Ocquittunk-3,41.2_-74.8,2022-06-13,6.3,Safe,0,0.18,0.127
+NJDEP_BFBM-NJLM-0123-3,Lake Ocquittunk-3,41.2_-74.8,2022-08-23,17.3,Watch,1,0.362,0.076
+NJDEP_BFBM-NJLM-0123-3,Lake Ocquittunk-3,41.2_-74.8,2022-10-26,10.7,Watch,3,0.675,0.331
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2022-06-23,26.8,Warning,3,0.869,0.43
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2022-08-30,82.8,Danger,3,0.751,0.705
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2022-11-10,76.5,Danger,3,0.874,0.602
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2023-03-24,9.54,Safe,3,0.516,0.471
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2023-05-09,10.42,Watch,0,0.083,0.017
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2023-07-12,27.72,Warning,3,0.449,0.368
+NJDEP_BFBM-NJLM-0135-1,Cushetunk Lake-1,40.6_-74.8,2023-09-21,13.65,Watch,2,0.623,0.171
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2022-06-23,26.9,Warning,2,0.619,0.085
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2022-08-30,74.0,Danger,3,0.764,0.71
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2022-11-10,45.4,Danger,3,0.884,0.609
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2023-03-24,9.55,Safe,2,0.495,0.291
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2023-05-09,5.95,Safe,0,0.083,0.017
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2023-07-12,12.43,Watch,3,0.263,0.332
+NJDEP_BFBM-NJLM-0135-2,Cushetunk Lake-2,40.6_-74.8,2023-09-21,7.02,Safe,1,0.397,0.269
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2022-06-23,36.1,Warning,2,0.632,0.095
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2022-08-30,76.2,Danger,3,0.79,0.769
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2022-11-10,73.8,Danger,3,0.879,0.609
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2023-03-24,7.71,Safe,3,0.511,0.464
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2023-05-09,8.41,Safe,0,0.071,0.018
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2023-07-12,16.56,Watch,3,0.363,0.331
+NJDEP_BFBM-NJLM-0135-3,Cushetunk Lake-3,40.6_-74.8,2023-09-21,34.96,Warning,2,0.42,0.221
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2023-07-06,10.89,Watch,1,0.271,0.068
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2023-09-19,44.83,Danger,1,0.341,0.062
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2023-11-14,20.01,Warning,3,0.603,0.301
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2024-03-21,13.81,Watch,1,0.394,0.12
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2024-05-22,11.92,Watch,3,0.472,0.538
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2024-07-24,54.68,Danger,3,0.716,0.392
+NJDEP_BFBM-NJLM-0188-1,Chapin Pond-1,40.9_-74.3,2024-10-15,37.72,Warning,3,0.86,0.701
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2023-07-06,8.26,Safe,1,0.273,0.074
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2023-09-19,45.71,Danger,0,0.178,0.065
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2023-11-14,17.35,Watch,3,0.653,0.371
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2024-03-21,13.88,Watch,1,0.328,0.131
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2024-05-22,6.56,Safe,3,0.474,0.564
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2024-07-24,60.99,Danger,3,0.423,0.303
+NJDEP_BFBM-NJLM-0188-2,Chapin Pond-2,40.9_-74.3,2024-10-15,37.68,Warning,3,0.872,0.713
+NJDEP_BFBM-NJLM-0191-1,UNL - NJLM-0191-1,39.7_-74.6,2021-08-26,2.5,Safe,0,0.135,0.068
+NJDEP_BFBM-NJLM-0191-1,UNL - NJLM-0191-1,39.7_-74.6,2021-11-03,4.0,Safe,0,0.096,0.032
+NJDEP_BFBM-NJLM-0191-2,UNL - NJLM-0191-2,39.7_-74.6,2021-08-26,3.4,Safe,3,0.571,0.462
+NJDEP_BFBM-NJLM-0191-2,UNL - NJLM-0191-2,39.7_-74.6,2021-11-03,4.4,Safe,0,0.091,0.034
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2023-06-06,4.57,Safe,0,0.152,0.016
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2023-08-23,7.27,Safe,2,0.565,0.233
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2023-10-17,2.5,Safe,1,0.216,0.066
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2024-04-11,2.44,Safe,0,0.045,0.031
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2024-06-05,7.42,Safe,2,0.573,0.099
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2024-08-01,5.81,Safe,2,0.455,0.265
+NJDEP_BFBM-NJLM-0214-1,East Brunswick Community Park Lake-1,40.4_-74.4,2024-10-03,1.79,Safe,1,0.221,0.034
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2023-06-06,2.35,Safe,0,0.16,0.016
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2023-08-23,18.32,Watch,1,0.375,0.153
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2023-10-17,11.6,Watch,2,0.76,0.265
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2024-04-11,2.69,Safe,0,0.088,0.062
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2024-06-05,12.35,Watch,2,0.483,0.105
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2024-08-01,5.04,Safe,3,0.694,0.372
+NJDEP_BFBM-NJLM-0214-2,East Brunswick Community Park Lake-2,40.4_-74.4,2024-10-03,4.9,Safe,1,0.229,0.038
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2023-06-06,2.38,Safe,0,0.16,0.019
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2023-08-23,4.58,Safe,1,0.386,0.153
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2023-10-17,3.2,Safe,0,0.16,0.015
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2024-04-11,2.6,Safe,0,0.04,0.031
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2024-06-05,5.04,Safe,2,0.494,0.101
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2024-08-01,10.46,Watch,2,0.483,0.178
+NJDEP_BFBM-NJLM-0214-3,East Brunswick Community Park Lake-3,40.4_-74.4,2024-10-03,0.97,Safe,1,0.21,0.092
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2022-05-10,20.5,Warning,0,0.017,0.013
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2022-07-27,68.9,Danger,3,0.741,0.533
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2022-09-27,7.8,Safe,3,0.881,0.862
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2023-04-06,11.18,Watch,0,0.045,0.041
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2023-06-06,7.51,Safe,3,0.391,0.37
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2023-08-24,44.29,Danger,1,0.2,0.071
+NJDEP_BFBM-NJLM-0253-1,Lake Topanemus-1,40.3_-74.3,2023-11-02,3.86,Safe,3,0.761,0.328
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2022-05-10,18.7,Watch,0,0.068,0.004
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2022-07-27,13.1,Watch,3,0.725,0.53
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2022-09-27,6.5,Safe,1,0.365,0.244
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2023-04-06,11.98,Watch,0,0.043,0.036
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2023-06-06,4.32,Safe,3,0.37,0.418
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2023-08-24,28.19,Warning,0,0.126,0.057
+NJDEP_BFBM-NJLM-0253-2,Lake Topanemus-2,40.3_-74.3,2023-11-02,12.03,Watch,2,0.633,0.242
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2022-05-10,9.9,Safe,2,0.467,0.015
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2022-07-27,71.2,Danger,3,0.696,0.419
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2022-09-27,5.8,Safe,3,0.875,0.878
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2023-04-06,11.71,Watch,0,0.043,0.041
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2023-06-06,1.96,Safe,3,0.379,0.415
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2023-08-24,12.57,Watch,0,0.102,0.027
+NJDEP_BFBM-NJLM-0253-3,Lake Topanemus-3,40.3_-74.3,2023-11-02,3.26,Safe,3,0.318,0.325
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2023-05-10,2.31,Safe,0,0.016,0.032
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2023-07-20,7.27,Safe,1,0.265,0.227
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2023-09-27,2.65,Safe,0,0.044,0.029
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2024-03-20,2.3,Safe,0,0.012,0.054
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2024-05-08,2.42,Safe,0,0.07,0.052
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2024-07-17,11.2,Watch,3,0.402,0.305
+NJDEP_BFBM-NJLM-0259-1,Holiday City Lake-1,40.0_-74.2,2024-10-02,2.4,Safe,1,0.367,0.16
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2023-05-10,1.87,Safe,0,0.03,0.043
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2023-07-20,4.4,Safe,1,0.24,0.227
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2023-09-27,2.41,Safe,0,0.029,0.016
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2024-03-20,1.93,Safe,0,0.012,0.054
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2024-05-08,3.24,Safe,0,0.075,0.052
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2024-07-17,17.37,Watch,3,0.446,0.329
+NJDEP_BFBM-NJLM-0259-2,Holiday City Lake-2,40.0_-74.2,2024-10-02,1.22,Safe,2,0.586,0.288
+NJDEP_BFBM-NJLM-0285-1,Elmer Lake - 1,39.6_-75.2,2024-05-29,15.92,Watch,1,0.317,0.075
+NJDEP_BFBM-NJLM-0285-1,Elmer Lake - 1,39.6_-75.2,2024-08-15,31.81,Warning,2,0.692,0.25
+NJDEP_BFBM-NJLM-0285-1,Elmer Lake - 1,39.6_-75.2,2024-10-31,14.95,Watch,2,0.68,0.041
+NJDEP_BFBM-NJLM-0285-2,Elmer Lake - 2,39.6_-75.2,2024-05-29,10.33,Watch,1,0.323,0.065
+NJDEP_BFBM-NJLM-0285-2,Elmer Lake - 2,39.6_-75.2,2024-08-15,18.2,Watch,2,0.63,0.167
+NJDEP_BFBM-NJLM-0285-2,Elmer Lake - 2,39.6_-75.2,2024-10-31,11.15,Watch,2,0.537,0.128
+NJDEP_BFBM-NJLM-0285-3,Elmer Lake - 3,39.6_-75.2,2024-05-29,19.64,Watch,1,0.302,0.085
+NJDEP_BFBM-NJLM-0285-3,Elmer Lake - 3,39.6_-75.2,2024-08-15,27.05,Warning,2,0.68,0.247
+NJDEP_BFBM-NJLM-0285-3,Elmer Lake - 3,39.6_-75.2,2024-10-31,9.4,Safe,2,0.623,0.039
+NJDEP_BFBM-NJLM-0353-1,Lake Absegami-1,39.6_-74.4,2020-10-14,1.7,Safe,0,0.022,0.01
+NJDEP_BFBM-NJLM-0353-1,Lake Absegami-1,39.6_-74.4,2021-04-19,0.7,Safe,0,0.05,0.004
+NJDEP_BFBM-NJLM-0353-1,Lake Absegami-1,39.6_-74.4,2021-05-27,0.4,Safe,0,0.062,0.036
+NJDEP_BFBM-NJLM-0353-1,Lake Absegami-1,39.6_-74.4,2021-07-15,0.6,Safe,0,0.066,0.047
+NJDEP_BFBM-NJLM-0353-1,Lake Absegami-1,39.6_-74.4,2021-09-10,2.3,Safe,1,0.202,0.199
+NJDEP_BFBM-NJLM-0353-1,Lake Absegami-1,39.6_-74.4,2021-10-21,16.7,Watch,0,0.142,0.027
+NJDEP_BFBM-NJLM-0353-2,Lake Absegami-2,39.6_-74.4,2020-10-14,1.3,Safe,0,0.022,0.008
+NJDEP_BFBM-NJLM-0353-2,Lake Absegami-2,39.6_-74.4,2021-04-19,1.1,Safe,0,0.05,0.004
+NJDEP_BFBM-NJLM-0353-2,Lake Absegami-2,39.6_-74.4,2021-05-27,0.4,Safe,0,0.062,0.036
+NJDEP_BFBM-NJLM-0353-2,Lake Absegami-2,39.6_-74.4,2021-07-15,3.4,Safe,0,0.063,0.047
+NJDEP_BFBM-NJLM-0353-2,Lake Absegami-2,39.6_-74.4,2021-09-10,3.8,Safe,1,0.261,0.181
+NJDEP_BFBM-NJLM-0353-2,Lake Absegami-2,39.6_-74.4,2021-10-21,2.4,Safe,0,0.127,0.026
+NJDEP_BFBM-NJLM-0353-3,Lake Absegami-3,39.6_-74.4,2020-10-14,2.0,Safe,0,0.025,0.01
+NJDEP_BFBM-NJLM-0353-3,Lake Absegami-3,39.6_-74.4,2021-04-19,1.1,Safe,0,0.05,0.004
+NJDEP_BFBM-NJLM-0353-3,Lake Absegami-3,39.6_-74.4,2021-05-27,0.4,Safe,0,0.065,0.036
+NJDEP_BFBM-NJLM-0353-3,Lake Absegami-3,39.6_-74.4,2021-07-15,0.9,Safe,0,0.06,0.047
+NJDEP_BFBM-NJLM-0353-3,Lake Absegami-3,39.6_-74.4,2021-09-10,1.0,Safe,1,0.234,0.216
+NJDEP_BFBM-NJLM-0353-3,Lake Absegami-3,39.6_-74.4,2021-10-21,0.8,Safe,0,0.143,0.043
+NJDEP_BFBM-NJLM-0384-1,Union Lake-1,39.4_-75.1,2015-09-08,9.53,Safe,0,0.162,0.067
+NJDEP_BFBM-NJLM-0384-1,Union Lake-1,39.4_-75.1,2015-10-22,5.34,Safe,0,0.045,0.05
+NJDEP_BFBM-NJLM-0384-1,Union Lake-1,39.4_-75.1,2016-06-06,7.92,Safe,0,0.19,0.07
+NJDEP_BFBM-NJLM-0384-1,Union Lake-1,39.4_-75.1,2016-08-16,21.81,Warning,3,0.748,0.687
+NJDEP_BFBM-NJLM-0384-1,Union Lake-1,39.4_-75.1,2016-10-27,3.19,Safe,2,0.587,0.175
+NJDEP_BFBM-NJLM-0384-2,Union Lake-2,39.4_-75.1,2015-09-08,14.31,Watch,3,0.807,0.448
+NJDEP_BFBM-NJLM-0384-2,Union Lake-2,39.4_-75.1,2015-10-22,15.13,Watch,0,0.158,0.097
+NJDEP_BFBM-NJLM-0384-2,Union Lake-2,39.4_-75.1,2016-06-06,10.81,Watch,1,0.317,0.136
+NJDEP_BFBM-NJLM-0384-2,Union Lake-2,39.4_-75.1,2016-08-16,38.16,Warning,3,0.806,0.7
+NJDEP_BFBM-NJLM-0384-2,Union Lake-2,39.4_-75.1,2016-10-27,5.61,Safe,3,0.682,0.381
+NJDEP_BFBM-NJLM-0384-3,Union Lake-3,39.4_-75.1,2015-09-08,11.86,Watch,3,0.845,0.475
+NJDEP_BFBM-NJLM-0384-3,Union Lake-3,39.4_-75.1,2015-10-22,9.32,Safe,0,0.143,0.107
+NJDEP_BFBM-NJLM-0384-3,Union Lake-3,39.4_-75.1,2016-06-06,13.38,Watch,1,0.304,0.1
+NJDEP_BFBM-NJLM-0384-3,Union Lake-3,39.4_-75.1,2016-08-16,31.81,Warning,3,0.815,0.728
+NJDEP_BFBM-NJLM-0384-3,Union Lake-3,39.4_-75.1,2016-10-27,5.39,Safe,2,0.611,0.294
+NJDEP_BFBM-NJLM-0419-1,Alloway Lake-1,39.6_-75.4,2015-07-30,37.62,Warning,3,0.761,0.435
+NJDEP_BFBM-NJLM-0419-1,Alloway Lake-1,39.6_-75.4,2015-10-05,1.72,Safe,0,0.172,0.217
+NJDEP_BFBM-NJLM-0419-1,Alloway Lake-1,39.6_-75.4,2016-05-31,11.55,Watch,0,0.137,0.059
+NJDEP_BFBM-NJLM-0419-1,Alloway Lake-1,39.6_-75.4,2016-08-09,25.09,Warning,3,0.655,0.307
+NJDEP_BFBM-NJLM-0419-1,Alloway Lake-1,39.6_-75.4,2016-10-24,45.46,Danger,3,0.62,0.374
+NJDEP_BFBM-NJLM-0419-2,Alloway Lake-2,39.6_-75.4,2015-07-30,40.54,Danger,2,0.536,0.16
+NJDEP_BFBM-NJLM-0419-2,Alloway Lake-2,39.6_-75.4,2015-10-05,10.7,Watch,0,0.181,0.243
+NJDEP_BFBM-NJLM-0419-2,Alloway Lake-2,39.6_-75.4,2016-05-31,36.41,Warning,0,0.139,0.073
+NJDEP_BFBM-NJLM-0419-2,Alloway Lake-2,39.6_-75.4,2016-08-09,62.06,Danger,3,0.66,0.335
+NJDEP_BFBM-NJLM-0419-2,Alloway Lake-2,39.6_-75.4,2016-10-24,58.06,Danger,3,0.917,0.635
+NJDEP_BFBM-NJLM-0419-3,Alloway Lake-3,39.6_-75.4,2015-07-30,41.17,Danger,2,0.505,0.237
+NJDEP_BFBM-NJLM-0419-3,Alloway Lake-3,39.6_-75.4,2015-10-05,22.57,Warning,0,0.177,0.245
+NJDEP_BFBM-NJLM-0419-3,Alloway Lake-3,39.6_-75.4,2016-05-31,44.38,Danger,0,0.054,0.132
+NJDEP_BFBM-NJLM-0419-3,Alloway Lake-3,39.6_-75.4,2016-08-09,49.08,Danger,3,0.656,0.388
+NJDEP_BFBM-NJLM-0419-3,Alloway Lake-3,39.6_-75.4,2016-10-24,71.54,Danger,3,0.91,0.642
+NJDEP_BFBM-NJLM-0456-1,Gropp Lake - 1,40.2_-74.7,2024-06-12,24.4,Warning,2,0.662,0.299
+NJDEP_BFBM-NJLM-0456-1,Gropp Lake - 1,40.2_-74.7,2024-09-09,19.13,Watch,3,0.56,0.412
+NJDEP_BFBM-NJLM-0456-1,Gropp Lake - 1,40.2_-74.7,2024-11-14,14.27,Watch,3,0.582,0.324
+NJDEP_BFBM-NJLM-0456-2,Gropp Lake - 2,40.2_-74.7,2024-06-12,27.21,Warning,2,0.48,0.181
+NJDEP_BFBM-NJLM-0456-2,Gropp Lake - 2,40.2_-74.7,2024-09-09,35.41,Warning,3,0.537,0.43
+NJDEP_BFBM-NJLM-0456-2,Gropp Lake - 2,40.2_-74.7,2024-11-14,12.57,Watch,2,0.609,0.252
+NJDEP_BFBM-NJLM-0501-1,Deverson Lake-1,39.9_-74.6,2015-08-06,21.62,Warning,0,0.092,0.087
+NJDEP_BFBM-NJLM-0501-1,Deverson Lake-1,39.9_-74.6,2015-10-30,3.62,Safe,2,0.466,0.14
+NJDEP_BFBM-NJLM-0501-1,Deverson Lake-1,39.9_-74.6,2016-04-19,2.13,Safe,0,0.046,0.012
+NJDEP_BFBM-NJLM-0501-1,Deverson Lake-1,39.9_-74.6,2016-06-27,10.54,Watch,1,0.256,0.092
+NJDEP_BFBM-NJLM-0501-1,Deverson Lake-1,39.9_-74.6,2016-09-07,35.92,Warning,2,0.48,0.209
+NJDEP_BFBM-NJLM-0558-1,Ghost Lake-1,40.9_-74.9,2017-07-06,26.49,Warning,3,0.786,0.668
+NJDEP_BFBM-NJLM-0558-1,Ghost Lake-1,40.9_-74.9,2017-09-13,5.18,Safe,2,0.521,0.219
+NJDEP_BFBM-NJLM-0558-1,Ghost Lake-1,40.9_-74.9,2018-05-02,1.47,Safe,0,0.011,0.038
+NJDEP_BFBM-NJLM-0558-1,Ghost Lake-1,40.9_-74.9,2018-07-20,5.16,Safe,1,0.272,0.036
+NJDEP_BFBM-NJLM-0558-1,Ghost Lake-1,40.9_-74.9,2018-09-21,23.33,Warning,0,0.151,0.087
+NJDEP_BFBM-NJLM-0605-1,Collins Pond,41.1_-74.6,2021-06-23,22.3,Warning,1,0.351,0.01
+NJDEP_BFBM-NJLM-0605-1,Collins Pond,41.1_-74.6,2021-09-08,8.6,Safe,1,0.306,0.113
+NJDEP_BFBM-NJLM-0605-1,Collins Pond,41.1_-74.6,2021-11-08,16.4,Watch,0,0.116,0.077
+NJDEP_BFBM-NJLM-0605-2,Collins Pond,41.1_-74.6,2021-06-23,17.6,Watch,2,0.471,0.014
+NJDEP_BFBM-NJLM-0605-2,Collins Pond,41.1_-74.6,2021-09-08,6.0,Safe,1,0.285,0.163
+NJDEP_BFBM-NJLM-0605-2,Collins Pond,41.1_-74.6,2021-11-08,9.8,Safe,0,0.104,0.077
+NJDEP_BFBM-NJLM-0614-1,Pohatcong Lake-1,39.6_-74.3,2020-10-13,2.2,Safe,0,0.015,0.045
+NJDEP_BFBM-NJLM-0614-1,Pohatcong Lake-1,39.6_-74.3,2021-05-25,1.7,Safe,0,0.095,0.045
+NJDEP_BFBM-NJLM-0614-1,Pohatcong Lake-1,39.6_-74.3,2021-06-15,0.9,Safe,0,0.168,0.266
+NJDEP_BFBM-NJLM-0614-1,Pohatcong Lake-1,39.6_-74.3,2021-07-27,1.1,Safe,0,0.097,0.093
+NJDEP_BFBM-NJLM-0614-1,Pohatcong Lake-1,39.6_-74.3,2021-09-22,22.7,Warning,0,0.06,0.08
+NJDEP_BFBM-NJLM-0614-1,Pohatcong Lake-1,39.6_-74.3,2021-11-04,0.7,Safe,2,0.615,0.137
+NJDEP_BFBM-NJLM-0614-2,Pohatcong Lake-2,39.6_-74.3,2020-10-13,3.7,Safe,0,0.015,0.034
+NJDEP_BFBM-NJLM-0614-2,Pohatcong Lake-2,39.6_-74.3,2021-05-25,1.3,Safe,0,0.133,0.049
+NJDEP_BFBM-NJLM-0614-2,Pohatcong Lake-2,39.6_-74.3,2021-06-15,2.0,Safe,0,0.161,0.242
+NJDEP_BFBM-NJLM-0614-2,Pohatcong Lake-2,39.6_-74.3,2021-07-27,20.8,Warning,0,0.125,0.082
+NJDEP_BFBM-NJLM-0614-2,Pohatcong Lake-2,39.6_-74.3,2021-09-22,2.7,Safe,2,0.415,0.143
+NJDEP_BFBM-NJLM-0614-2,Pohatcong Lake-2,39.6_-74.3,2021-11-04,0.7,Safe,0,0.016,0.02
+NJDEP_BFBM-NJLM-0626-1,Big Pine Lake - 1,40.0_-74.6,2024-05-16,4.65,Safe,0,0.167,0.027
+NJDEP_BFBM-NJLM-0626-1,Big Pine Lake - 1,40.0_-74.6,2024-07-18,11.03,Watch,1,0.362,0.234
+NJDEP_BFBM-NJLM-0626-1,Big Pine Lake - 1,40.0_-74.6,2024-10-10,3.22,Safe,0,0.182,0.185
+NJDEP_BFBM-NJLM-0626-2,Big Pine Lake - 2,40.0_-74.6,2024-05-16,5.25,Safe,0,0.14,0.022
+NJDEP_BFBM-NJLM-0626-2,Big Pine Lake - 2,40.0_-74.6,2024-07-18,13.28,Watch,1,0.38,0.24
+NJDEP_BFBM-NJLM-0626-2,Big Pine Lake - 2,40.0_-74.6,2024-10-10,3.49,Safe,1,0.206,0.26
+NJDEP_BFBM-NJLM-0626-3,Big Pine Lake - 3,40.0_-74.6,2024-05-16,5.45,Safe,0,0.103,0.019
+NJDEP_BFBM-NJLM-0626-3,Big Pine Lake - 3,40.0_-74.6,2024-07-18,14.73,Watch,1,0.38,0.242
+NJDEP_BFBM-NJLM-0626-3,Big Pine Lake - 3,40.0_-74.6,2024-10-10,3.86,Safe,1,0.286,0.276
+NJDEP_BFBM-NJLM-0627-1,Mirror Lake-1,40.0_-74.6,2015-08-11,9.63,Safe,3,0.754,0.458
+NJDEP_BFBM-NJLM-0627-1,Mirror Lake-1,40.0_-74.6,2015-11-04,1.26,Safe,0,0.105,0.041
+NJDEP_BFBM-NJLM-0627-1,Mirror Lake-1,40.0_-74.6,2016-05-18,2.63,Safe,0,0.066,0.035
+NJDEP_BFBM-NJLM-0627-1,Mirror Lake-1,40.0_-74.6,2016-07-28,21.89,Warning,1,0.392,0.26
+NJDEP_BFBM-NJLM-0627-1,Mirror Lake-1,40.0_-74.6,2016-10-05,5.55,Safe,3,0.563,0.316
+NJDEP_BFBM-NJLM-0627-2,Mirror Lake-2,40.0_-74.6,2015-08-11,15.59,Watch,3,0.754,0.393
+NJDEP_BFBM-NJLM-0627-2,Mirror Lake-2,40.0_-74.6,2015-11-04,6.47,Safe,1,0.336,0.221
+NJDEP_BFBM-NJLM-0627-2,Mirror Lake-2,40.0_-74.6,2016-05-18,11.59,Watch,0,0.062,0.062
+NJDEP_BFBM-NJLM-0627-2,Mirror Lake-2,40.0_-74.6,2016-07-28,20.97,Warning,3,0.705,0.39
+NJDEP_BFBM-NJLM-0627-2,Mirror Lake-2,40.0_-74.6,2016-10-05,22.68,Warning,3,0.587,0.321
+NJDEP_BFBM-NJLM-0627-3,Mirror Lake-3,40.0_-74.6,2015-08-11,16.75,Watch,2,0.662,0.227
+NJDEP_BFBM-NJLM-0627-3,Mirror Lake-3,40.0_-74.6,2015-11-04,8.44,Safe,1,0.359,0.242
+NJDEP_BFBM-NJLM-0627-3,Mirror Lake-3,40.0_-74.6,2016-05-18,16.66,Watch,0,0.043,0.018
+NJDEP_BFBM-NJLM-0627-3,Mirror Lake-3,40.0_-74.6,2016-07-28,15.92,Watch,3,0.691,0.482
+NJDEP_BFBM-NJLM-0627-3,Mirror Lake-3,40.0_-74.6,2016-10-05,27.85,Warning,3,0.376,0.367
+NJDEP_BFBM-NJLM-0662-1,Furnace Lake-1,40.8_-75.0,2017-06-07,9.49,Safe,1,0.373,0.14
+NJDEP_BFBM-NJLM-0662-1,Furnace Lake-1,40.8_-75.0,2017-08-29,21.12,Warning,2,0.405,0.189
+NJDEP_BFBM-NJLM-0662-1,Furnace Lake-1,40.8_-75.0,2018-04-10,8.73,Safe,0,0.145,0.087
+NJDEP_BFBM-NJLM-0662-1,Furnace Lake-1,40.8_-75.0,2018-06-29,4.24,Safe,3,0.478,0.348
+NJDEP_BFBM-NJLM-0662-1,Furnace Lake-1,40.8_-75.0,2018-09-14,16.34,Watch,0,0.123,0.046
+NJDEP_BFBM-NJLM-0662-2,Furnace Lake-2,40.8_-75.0,2017-06-07,10.24,Watch,2,0.518,0.124
+NJDEP_BFBM-NJLM-0662-2,Furnace Lake-2,40.8_-75.0,2017-08-29,9.83,Safe,2,0.463,0.186
+NJDEP_BFBM-NJLM-0662-2,Furnace Lake-2,40.8_-75.0,2018-04-10,8.42,Safe,0,0.03,0.058
+NJDEP_BFBM-NJLM-0662-2,Furnace Lake-2,40.8_-75.0,2018-06-29,4.56,Safe,3,0.45,0.35
+NJDEP_BFBM-NJLM-0662-2,Furnace Lake-2,40.8_-75.0,2018-09-14,19.67,Watch,0,0.155,0.032
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2022-06-09,5.5,Safe,2,0.602,0.245
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2022-08-15,14.2,Watch,3,0.792,0.788
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2022-10-19,22.7,Warning,0,0.1,0.134
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2023-04-05,44.84,Danger,1,0.36,0.1
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2023-05-31,18.37,Watch,3,0.756,0.573
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2023-08-17,24.8,Warning,3,0.725,0.307
+NJDEP_BFBM-NJLM-0678-1,Echo Lake-1,40.7_-74.3,2023-10-12,14.55,Watch,2,0.635,0.118
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2022-06-09,36.2,Warning,2,0.574,0.274
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2022-08-15,69.4,Danger,3,0.774,0.806
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2022-10-19,28.2,Warning,3,0.925,0.745
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2023-04-05,44.71,Danger,2,0.423,0.092
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2023-05-31,33.72,Warning,3,0.742,0.565
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2023-08-17,8.58,Safe,3,0.77,0.519
+NJDEP_BFBM-NJLM-0678-2,Echo Lake-2,40.7_-74.3,2023-10-12,3.54,Safe,1,0.227,0.079
+NJDEP_BFBM-NJLM-0697-1,UNL - NJLM-0697-1,39.8_-74.5,2021-07-08,2.3,Safe,1,0.214,0.007
+NJDEP_BFBM-NJLM-0697-1,UNL - NJLM-0697-1,39.8_-74.5,2021-09-08,2.2,Safe,0,0.133,0.076
+NJDEP_BFBM-NJLM-0697-1,UNL - NJLM-0697-1,39.8_-74.5,2021-11-15,0.4,Safe,0,0.06,0.053
+NJDEP_BFBM-NJLM-0704-1,Lake Lenape - 1,39.5_-74.7,2020-10-28,1.0,Safe,0,0.017,0.009
+NJDEP_BFBM-NJLM-0704-1,Lake Lenape - 1,39.5_-74.7,2021-05-25,1.4,Safe,0,0.038,0.015
+NJDEP_BFBM-NJLM-0704-1,Lake Lenape - 1,39.5_-74.7,2021-06-16,2.4,Safe,0,0.109,0.129
+NJDEP_BFBM-NJLM-0704-1,Lake Lenape - 1,39.5_-74.7,2021-08-05,1.7,Safe,1,0.334,0.044
+NJDEP_BFBM-NJLM-0704-1,Lake Lenape - 1,39.5_-74.7,2021-09-30,1.1,Safe,1,0.3,0.2
+NJDEP_BFBM-NJLM-0704-2,Lake Lenape - 2,39.5_-74.7,2020-10-28,1.0,Safe,0,0.017,0.009
+NJDEP_BFBM-NJLM-0704-2,Lake Lenape - 2,39.5_-74.7,2021-05-25,4.7,Safe,0,0.038,0.015
+NJDEP_BFBM-NJLM-0704-2,Lake Lenape - 2,39.5_-74.7,2021-06-16,2.2,Safe,0,0.127,0.144
+NJDEP_BFBM-NJLM-0704-2,Lake Lenape - 2,39.5_-74.7,2021-08-05,3.7,Safe,1,0.336,0.04
+NJDEP_BFBM-NJLM-0704-2,Lake Lenape - 2,39.5_-74.7,2021-09-30,2.4,Safe,1,0.317,0.2
+NJDEP_BFBM-NJLM-0704-2,Lake Lenape - 2,39.5_-74.7,2021-11-17,0.9,Safe,0,0.065,0.004
+NJDEP_BFBM-NJLM-0704-3,Lake Lenape-3,39.5_-74.7,2020-10-28,1.5,Safe,0,0.036,0.013
+NJDEP_BFBM-NJLM-0704-3,Lake Lenape-3,39.5_-74.7,2021-05-25,7.1,Safe,0,0.037,0.011
+NJDEP_BFBM-NJLM-0704-3,Lake Lenape-3,39.5_-74.7,2021-06-16,2.3,Safe,0,0.191,0.227
+NJDEP_BFBM-NJLM-0704-3,Lake Lenape-3,39.5_-74.7,2021-08-05,4.2,Safe,1,0.326,0.044
+NJDEP_BFBM-NJLM-0704-3,Lake Lenape-3,39.5_-74.7,2021-09-30,1.7,Safe,1,0.319,0.186
+NJDEP_BFBM-NJLM-0704-3,Lake Lenape-3,39.5_-74.7,2021-11-17,0.8,Safe,0,0.065,0.004
+NJDEP_BFBM-NJLM-0704-4,Lake Lenape-4,39.5_-74.7,2020-10-28,2.4,Safe,0,0.113,0.107
+NJDEP_BFBM-NJLM-0704-4,Lake Lenape-4,39.5_-74.7,2021-05-25,9.7,Safe,0,0.034,0.007
+NJDEP_BFBM-NJLM-0704-4,Lake Lenape-4,39.5_-74.7,2021-06-16,3.0,Safe,1,0.219,0.18
+NJDEP_BFBM-NJLM-0704-4,Lake Lenape-4,39.5_-74.7,2021-08-05,7.7,Safe,1,0.387,0.044
+NJDEP_BFBM-NJLM-0704-4,Lake Lenape-4,39.5_-74.7,2021-09-30,5.8,Safe,2,0.453,0.199
+NJDEP_BFBM-NJLM-0704-4,Lake Lenape-4,39.5_-74.7,2021-11-17,0.9,Safe,0,0.08,0.006
+NJDEP_BFBM-NJLM-0742-1,Wells Mills Reservoir-1,39.8_-74.3,2020-10-19,5.6,Safe,0,0.015,0.004
+NJDEP_BFBM-NJLM-0742-1,Wells Mills Reservoir-1,39.8_-74.3,2021-05-27,4.0,Safe,0,0.119,0.037
+NJDEP_BFBM-NJLM-0742-1,Wells Mills Reservoir-1,39.8_-74.3,2021-06-24,13.6,Watch,0,0.142,0.076
+NJDEP_BFBM-NJLM-0742-1,Wells Mills Reservoir-1,39.8_-74.3,2021-08-10,1.6,Safe,1,0.342,0.238
+NJDEP_BFBM-NJLM-0742-1,Wells Mills Reservoir-1,39.8_-74.3,2021-09-23,1.5,Safe,1,0.209,0.024
+NJDEP_BFBM-NJLM-0742-1,Wells Mills Reservoir-1,39.8_-74.3,2021-11-10,0.3,Safe,0,0.101,0.042
+NJDEP_BFBM-NJLM-0742-2,Wells Mills Reservoir-2,39.8_-74.3,2021-05-27,1.6,Safe,0,0.077,0.01
+NJDEP_BFBM-NJLM-0742-2,Wells Mills Reservoir-2,39.8_-74.3,2021-06-24,69.5,Danger,0,0.11,0.063
+NJDEP_BFBM-NJLM-0742-2,Wells Mills Reservoir-2,39.8_-74.3,2021-08-10,1.1,Safe,3,0.902,0.786
+NJDEP_BFBM-NJLM-0742-2,Wells Mills Reservoir-2,39.8_-74.3,2021-09-23,1.6,Safe,1,0.211,0.024
+NJDEP_BFBM-NJLM-0742-2,Wells Mills Reservoir-2,39.8_-74.3,2021-11-10,1.0,Safe,0,0.097,0.045
+NJDEP_BFBM-NJLM-0744-1,Holiday Lake-1,39.7_-74.3,2020-10-15,3.8,Safe,0,0.037,0.012
+NJDEP_BFBM-NJLM-0744-1,Holiday Lake-1,39.7_-74.3,2021-04-06,3.8,Safe,0,0.029,0.061
+NJDEP_BFBM-NJLM-0744-1,Holiday Lake-1,39.7_-74.3,2021-05-18,2.9,Safe,0,0.073,0.033
+NJDEP_BFBM-NJLM-0744-1,Holiday Lake-1,39.7_-74.3,2021-07-02,14.3,Watch,0,0.123,0.013
+NJDEP_BFBM-NJLM-0744-1,Holiday Lake-1,39.7_-74.3,2021-08-18,10.6,Watch,1,0.32,0.174
+NJDEP_BFBM-NJLM-0744-1,Holiday Lake-1,39.7_-74.3,2021-10-06,7.3,Safe,2,0.438,0.098
+NJDEP_BFBM-NJLM-0744-2,Holiday Lake-2,39.7_-74.3,2020-10-15,3.2,Safe,0,0.035,0.016
+NJDEP_BFBM-NJLM-0744-2,Holiday Lake-2,39.7_-74.3,2021-04-06,2.5,Safe,0,0.018,0.061
+NJDEP_BFBM-NJLM-0744-2,Holiday Lake-2,39.7_-74.3,2021-05-18,2.6,Safe,0,0.042,0.033
+NJDEP_BFBM-NJLM-0744-2,Holiday Lake-2,39.7_-74.3,2021-07-02,9.8,Safe,0,0.122,0.012
+NJDEP_BFBM-NJLM-0744-2,Holiday Lake-2,39.7_-74.3,2021-08-18,8.0,Safe,1,0.293,0.062
+NJDEP_BFBM-NJLM-0744-2,Holiday Lake-2,39.7_-74.3,2021-10-06,5.7,Safe,1,0.37,0.045
+NJDEP_BFBM-NJLM-0744-3,Holiday Lake-3,39.7_-74.3,2020-10-15,31.5,Warning,2,0.598,0.065
+NJDEP_BFBM-NJLM-0744-3,Holiday Lake-3,39.7_-74.3,2021-04-06,1.2,Safe,2,0.412,0.237
+NJDEP_BFBM-NJLM-0744-3,Holiday Lake-3,39.7_-74.3,2021-05-18,2.0,Safe,0,0.034,0.033
+NJDEP_BFBM-NJLM-0744-3,Holiday Lake-3,39.7_-74.3,2021-07-02,9.5,Safe,1,0.267,0.008
+NJDEP_BFBM-NJLM-0744-3,Holiday Lake-3,39.7_-74.3,2021-08-18,16.6,Watch,1,0.3,0.116
+NJDEP_BFBM-NJLM-0744-3,Holiday Lake-3,39.7_-74.3,2021-10-06,3.1,Safe,2,0.634,0.241
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2023-05-24,53.1,Danger,0,0.161,0.065
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2023-08-16,27.58,Warning,3,0.81,0.838
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2023-10-11,5.28,Safe,2,0.617,0.257
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2024-05-01,12.57,Watch,0,0.059,0.024
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2024-06-27,36.98,Warning,2,0.525,0.254
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2024-09-23,10.52,Watch,3,0.756,0.664
+NJDEP_BFBM-NJLM-0774-1,Ancora Pond-1,39.7_-74.9,2024-11-20,31.43,Warning,0,0.104,0.029
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2023-05-24,53.56,Danger,0,0.163,0.065
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2023-08-16,26.46,Warning,3,0.81,0.838
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2023-10-11,6.64,Safe,2,0.61,0.257
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2024-05-01,2.3,Safe,0,0.037,0.019
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2024-06-27,10.87,Watch,0,0.162,0.069
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2024-09-23,10.8,Watch,1,0.343,0.248
+NJDEP_BFBM-NJLM-0774-2,Ancora Pond-2,39.7_-74.9,2024-11-20,44.28,Danger,0,0.112,0.029
+NJDEP_BFBM-NJLM-0779-1,Iona Lake-1,39.6_-75.1,2015-07-22,0.99,Safe,0,0.133,0.046
+NJDEP_BFBM-NJLM-0779-1,Iona Lake-1,39.6_-75.1,2015-10-08,0.58,Safe,0,0.033,0.013
+NJDEP_BFBM-NJLM-0779-1,Iona Lake-1,39.6_-75.1,2016-05-26,1.31,Safe,0,0.111,0.068
+NJDEP_BFBM-NJLM-0779-1,Iona Lake-1,39.6_-75.1,2016-08-03,1.76,Safe,2,0.412,0.073
+NJDEP_BFBM-NJLM-0779-1,Iona Lake-1,39.6_-75.1,2016-10-19,1.15,Safe,1,0.247,0.067
+NJDEP_BFBM-NJLM-0779-2,Iona Lake-2,39.6_-75.1,2015-07-22,1.85,Safe,0,0.166,0.051
+NJDEP_BFBM-NJLM-0779-2,Iona Lake-2,39.6_-75.1,2015-10-08,1.58,Safe,0,0.044,0.006
+NJDEP_BFBM-NJLM-0779-2,Iona Lake-2,39.6_-75.1,2016-05-26,3.06,Safe,0,0.08,0.075
+NJDEP_BFBM-NJLM-0779-2,Iona Lake-2,39.6_-75.1,2016-08-03,2.85,Safe,2,0.428,0.076
+NJDEP_BFBM-NJLM-0779-2,Iona Lake-2,39.6_-75.1,2016-10-19,2.53,Safe,1,0.238,0.054
+NJDEP_BFBM-NJLM-0780-1,Franklinville Lake-1,39.6_-75.1,2015-07-22,10.57,Watch,2,0.572,0.193
+NJDEP_BFBM-NJLM-0780-1,Franklinville Lake-1,39.6_-75.1,2015-10-08,4.97,Safe,0,0.084,0.017
+NJDEP_BFBM-NJLM-0780-1,Franklinville Lake-1,39.6_-75.1,2016-05-04,3.77,Safe,0,0.17,0.122
+NJDEP_BFBM-NJLM-0780-1,Franklinville Lake-1,39.6_-75.1,2016-07-18,104.38,Danger,1,0.259,0.064
+NJDEP_BFBM-NJLM-0780-1,Franklinville Lake-1,39.6_-75.1,2016-09-20,28.52,Warning,3,0.87,0.88
+NJDEP_BFBM-NJLM-0780-2,Franklinville Lake-2,39.6_-75.1,2015-07-22,15.09,Watch,2,0.619,0.205
+NJDEP_BFBM-NJLM-0780-2,Franklinville Lake-2,39.6_-75.1,2015-10-08,7.7,Safe,0,0.101,0.024
+NJDEP_BFBM-NJLM-0780-2,Franklinville Lake-2,39.6_-75.1,2016-05-04,3.77,Safe,0,0.155,0.111
+NJDEP_BFBM-NJLM-0780-2,Franklinville Lake-2,39.6_-75.1,2016-07-18,101.37,Danger,1,0.261,0.064
+NJDEP_BFBM-NJLM-0780-2,Franklinville Lake-2,39.6_-75.1,2016-09-20,34.59,Warning,3,0.865,0.882
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2023-05-18,62.82,Danger,3,0.897,0.798
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2023-08-14,59.57,Danger,3,0.834,0.458
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2023-10-12,128.2,Danger,3,0.847,0.701
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2024-04-04,4.98,Safe,3,0.642,0.574
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2024-06-13,61.29,Danger,0,0.197,0.149
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2024-08-27,205.21,Danger,3,0.716,0.7
+NJDEP_BFBM-NJLM-0823-1,Eagle Lake-1,40.1_-74.6,2024-11-13,23.62,Warning,3,0.937,0.843
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2023-05-18,63.81,Danger,3,0.897,0.798
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2023-08-14,55.48,Danger,3,0.834,0.458
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2023-10-12,126.08,Danger,3,0.847,0.703
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2024-04-04,10.02,Watch,3,0.642,0.574
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2024-06-13,56.69,Danger,1,0.338,0.141
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2024-08-27,198.87,Danger,3,0.719,0.731
+NJDEP_BFBM-NJLM-0823-2,Eagle Lake-2,40.1_-74.6,2024-11-13,20.46,Warning,3,0.932,0.843
+NJDEP_BFBM-NJLM-0829-1,Green Brook Pond,40.9_-73.9,2021-06-16,28.6,Warning,1,0.306,0.093
+NJDEP_BFBM-NJLM-0829-1,Green Brook Pond,40.9_-73.9,2021-08-19,9.4,Safe,3,0.85,0.84
+NJDEP_BFBM-NJLM-0829-1,Green Brook Pond,40.9_-73.9,2021-10-27,12.5,Watch,0,0.008,0.002
+NJDEP_BFBM-NJLM-0829-2,Green Brook Pond,40.9_-73.9,2021-06-16,19.5,Watch,1,0.344,0.085
+NJDEP_BFBM-NJLM-0829-2,Green Brook Pond,40.9_-73.9,2021-08-19,50.3,Danger,3,0.803,0.634
+NJDEP_BFBM-NJLM-0829-2,Green Brook Pond,40.9_-73.9,2021-10-27,4.0,Safe,3,0.34,0.417
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2022-06-06,20.7,Warning,1,0.335,0.157
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2022-08-09,51.9,Danger,3,0.719,0.708
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2022-10-18,45.0,Danger,3,0.904,0.628
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2023-04-10,33.33,Warning,2,0.57,0.146
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2023-07-06,18.76,Watch,3,0.706,0.379
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2023-09-20,16.83,Watch,3,0.703,0.398
+NJDEP_BFBM-NJLM-0888-1,Middlesex Reservoir-1,40.6_-74.3,2023-11-06,22.84,Warning,2,0.676,0.156
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2022-06-06,4.6,Safe,1,0.316,0.158
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2022-08-09,52.9,Danger,1,0.362,0.172
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2022-10-18,47.3,Danger,3,0.873,0.631
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2023-04-10,42.09,Danger,2,0.61,0.144
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2023-07-06,9.75,Safe,3,0.735,0.491
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2023-09-20,12.75,Watch,3,0.705,0.415
+NJDEP_BFBM-NJLM-0888-2,Middlesex Reservoir-2,40.6_-74.3,2023-11-06,32.46,Warning,0,0.069,0.108
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2022-06-06,7.8,Safe,1,0.323,0.162
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2022-08-09,53.9,Danger,2,0.566,0.248
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2022-10-18,20.9,Warning,3,0.873,0.628
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2023-04-10,27.14,Warning,1,0.229,0.066
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2023-07-06,5.32,Safe,3,0.772,0.362
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2023-09-20,6.52,Safe,3,0.347,0.321
+NJDEP_BFBM-NJLM-0888-3,Middlesex Reservoir-3,40.6_-74.3,2023-11-06,10.93,Watch,0,0.014,0.034
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2022-06-06,5.1,Safe,1,0.303,0.127
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2022-08-09,45.4,Danger,1,0.332,0.17
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2022-10-18,5.7,Safe,3,0.627,0.372
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2023-04-10,15.74,Watch,0,0.072,0.031
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2023-07-06,2.27,Safe,2,0.593,0.223
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2023-09-20,1.9,Safe,1,0.311,0.249
+NJDEP_BFBM-NJLM-0888-4,Middlesex Reservoir-4,40.6_-74.3,2023-11-06,18.25,Watch,0,0.008,0.011
+NJDEP_BFBM-NJLM-0899-1,UNL - NJLM-0899-1,39.2_-74.7,2021-05-20,6.1,Safe,0,0.152,0.093
+NJDEP_BFBM-NJLM-0899-1,UNL - NJLM-0899-1,39.2_-74.7,2021-07-26,4.7,Safe,1,0.274,0.277
+NJDEP_BFBM-NJLM-0899-1,UNL - NJLM-0899-1,39.2_-74.7,2021-09-28,6.5,Safe,1,0.311,0.054
+NJDEP_BFBM-NJLM-0899-2,UNL - NJLM-0899-2,39.2_-74.7,2021-05-20,3.1,Safe,0,0.175,0.102
+NJDEP_BFBM-NJLM-0899-2,UNL - NJLM-0899-2,39.2_-74.7,2021-07-26,10.4,Watch,1,0.279,0.299
+NJDEP_BFBM-NJLM-0899-2,UNL - NJLM-0899-2,39.2_-74.7,2021-09-28,6.1,Safe,1,0.294,0.056
+NJDEP_BFBM-NJLM-0918-1,Cranberry Lake-1,40.9_-74.7,2017-05-18,8.51,Safe,0,0.054,0.108
+NJDEP_BFBM-NJLM-0918-1,Cranberry Lake-1,40.9_-74.7,2017-07-25,15.01,Watch,2,0.587,0.086
+NJDEP_BFBM-NJLM-0918-1,Cranberry Lake-1,40.9_-74.7,2017-10-04,5.7,Safe,1,0.285,0.148
+NJDEP_BFBM-NJLM-0918-1,Cranberry Lake-1,40.9_-74.7,2018-05-24,5.45,Safe,0,0.021,0.059
+NJDEP_BFBM-NJLM-0918-1,Cranberry Lake-1,40.9_-74.7,2018-08-07,9.28,Safe,1,0.224,0.051
+NJDEP_BFBM-NJLM-0918-1,Cranberry Lake-1,40.9_-74.7,2018-10-18,4.88,Safe,0,0.047,0.028
+NJDEP_BFBM-NJLM-0918-2,Cranberry Lake-2,40.9_-74.7,2017-05-18,10.88,Watch,0,0.109,0.111
+NJDEP_BFBM-NJLM-0918-2,Cranberry Lake-2,40.9_-74.7,2017-07-25,13.99,Watch,2,0.624,0.122
+NJDEP_BFBM-NJLM-0918-2,Cranberry Lake-2,40.9_-74.7,2017-10-04,4.73,Safe,1,0.236,0.128
+NJDEP_BFBM-NJLM-0918-2,Cranberry Lake-2,40.9_-74.7,2018-05-24,4.52,Safe,0,0.053,0.047
+NJDEP_BFBM-NJLM-0918-2,Cranberry Lake-2,40.9_-74.7,2018-08-07,10.2,Watch,1,0.242,0.033
+NJDEP_BFBM-NJLM-0918-2,Cranberry Lake-2,40.9_-74.7,2018-10-18,6.7,Safe,0,0.085,0.038
+NJDEP_BFBM-NJLM-0918-3,Cranberry Lake-3,41.0_-74.7,2017-05-18,7.77,Safe,0,0.04,0.089
+NJDEP_BFBM-NJLM-0918-3,Cranberry Lake-3,41.0_-74.7,2017-07-25,21.33,Warning,0,0.194,0.079
+NJDEP_BFBM-NJLM-0918-3,Cranberry Lake-3,41.0_-74.7,2017-10-04,4.42,Safe,2,0.51,0.139
+NJDEP_BFBM-NJLM-0918-3,Cranberry Lake-3,41.0_-74.7,2018-05-24,5.13,Safe,0,0.048,0.04
+NJDEP_BFBM-NJLM-0918-3,Cranberry Lake-3,41.0_-74.7,2018-08-07,5.6,Safe,0,0.135,0.033
+NJDEP_BFBM-NJLM-0918-3,Cranberry Lake-3,41.0_-74.7,2018-10-18,6.18,Safe,0,0.016,0.02
+NJDEP_BFBM-NJLM-0935-2,Rainbow Lake-2,39.5_-75.1,2015-08-05,8.32,Safe,1,0.356,0.129
+NJDEP_BFBM-NJLM-0935-2,Rainbow Lake-2,39.5_-75.1,2015-10-14,8.18,Safe,0,0.189,0.162
+NJDEP_BFBM-NJLM-0935-2,Rainbow Lake-2,39.5_-75.1,2016-04-25,3.74,Safe,0,0.055,0.047
+NJDEP_BFBM-NJLM-0935-2,Rainbow Lake-2,39.5_-75.1,2016-07-05,7.29,Safe,0,0.194,0.061
+NJDEP_BFBM-NJLM-0935-2,Rainbow Lake-2,39.5_-75.1,2016-09-15,60.67,Danger,1,0.341,0.081
+NJDEP_BFBM-NJLM-0936-1,Parvin Lake-1,39.5_-75.1,2015-08-05,8.24,Safe,1,0.268,0.067
+NJDEP_BFBM-NJLM-0936-1,Parvin Lake-1,39.5_-75.1,2015-10-14,4.5,Safe,0,0.189,0.162
+NJDEP_BFBM-NJLM-0936-1,Parvin Lake-1,39.5_-75.1,2016-04-05,3.73,Safe,0,0.03,0.018
+NJDEP_BFBM-NJLM-0936-1,Parvin Lake-1,39.5_-75.1,2016-06-14,18.61,Watch,1,0.252,0.086
+NJDEP_BFBM-NJLM-0936-1,Parvin Lake-1,39.5_-75.1,2016-08-30,92.9,Danger,2,0.697,0.234
+NJDEP_BFBM-NJLM-0936-2,Parvin Lake-2,39.5_-75.1,2015-08-05,10.04,Watch,1,0.396,0.218
+NJDEP_BFBM-NJLM-0936-2,Parvin Lake-2,39.5_-75.1,2015-10-14,10.97,Watch,0,0.2,0.168
+NJDEP_BFBM-NJLM-0936-2,Parvin Lake-2,39.5_-75.1,2016-04-05,4.88,Safe,0,0.054,0.071
+NJDEP_BFBM-NJLM-0936-2,Parvin Lake-2,39.5_-75.1,2016-06-14,15.38,Watch,1,0.357,0.116
+NJDEP_BFBM-NJLM-0936-2,Parvin Lake-2,39.5_-75.1,2016-08-30,94.64,Danger,2,0.655,0.227
+NJDEP_BFBM-NJLM-0938-1,Mountain Lake-1,40.9_-74.4,2019-06-12,2.5,Safe,1,0.312,0.178
+NJDEP_BFBM-NJLM-0938-1,Mountain Lake-1,40.9_-74.4,2019-08-22,21.9,Warning,0,0.095,0.043
+NJDEP_BFBM-NJLM-0938-1,Mountain Lake-1,40.9_-74.4,2019-10-10,35.3,Warning,1,0.389,0.122
+NJDEP_BFBM-NJLM-0938-2,Mountain Lake-2,40.9_-74.4,2019-06-12,3.4,Safe,1,0.303,0.162
+NJDEP_BFBM-NJLM-0938-2,Mountain Lake-2,40.9_-74.4,2019-08-22,19.8,Watch,0,0.118,0.042
+NJDEP_BFBM-NJLM-0938-2,Mountain Lake-2,40.9_-74.4,2019-10-10,35.7,Warning,1,0.398,0.141
+NJDEP_BFBM-NJLM-0985-1,Malaga Lake - 1,39.6_-75.1,2024-05-21,1.38,Safe,0,0.117,0.023
+NJDEP_BFBM-NJLM-0985-1,Malaga Lake - 1,39.6_-75.1,2024-07-25,2.69,Safe,1,0.292,0.06
+NJDEP_BFBM-NJLM-0985-1,Malaga Lake - 1,39.6_-75.1,2024-10-22,1.35,Safe,1,0.229,0.072
+NJDEP_BFBM-NJLM-0985-2,Malaga Lake - 2,39.6_-75.1,2024-05-21,3.02,Safe,0,0.15,0.01
+NJDEP_BFBM-NJLM-0985-2,Malaga Lake - 2,39.6_-75.1,2024-07-25,57.55,Danger,1,0.268,0.05
+NJDEP_BFBM-NJLM-0985-2,Malaga Lake - 2,39.6_-75.1,2024-10-22,7.95,Safe,2,0.781,0.197
+NJDEP_BFBM-NJLM-0985-3,Malaga Lake - 3,39.6_-75.1,2024-05-21,3.37,Safe,0,0.12,0.01
+NJDEP_BFBM-NJLM-0985-3,Malaga Lake - 3,39.6_-75.1,2024-07-25,29.21,Warning,1,0.273,0.061
+NJDEP_BFBM-NJLM-0985-3,Malaga Lake - 3,39.6_-75.1,2024-10-22,28.99,Warning,1,0.255,0.057
+NJDEP_BFBM-NJLM-1001-1,Cutts Bros Pond-1,39.8_-74.6,2022-07-14,31.8,Warning,3,0.74,0.551
+NJDEP_BFBM-NJLM-1001-1,Cutts Bros Pond-1,39.8_-74.6,2022-11-21,0.8,Safe,2,0.453,0.223
+NJDEP_BFBM-NJLM-1001-2,Cutts Bros Pond-2,39.8_-74.6,2022-07-14,8.7,Safe,3,0.652,0.552
+NJDEP_BFBM-NJLM-1001-2,Cutts Bros Pond-2,39.8_-74.6,2022-11-21,0.9,Safe,0,0.069,0.056
+NJDEP_BFBM-NJLM-1027-1,Hammonton Lake-1,39.6_-74.8,2020-10-21,5.5,Safe,2,0.533,0.064
+NJDEP_BFBM-NJLM-1027-1,Hammonton Lake-1,39.6_-74.8,2021-04-08,1.8,Safe,0,0.043,0.031
+NJDEP_BFBM-NJLM-1027-1,Hammonton Lake-1,39.6_-74.8,2021-05-10,2.9,Safe,0,0.044,0.053
+NJDEP_BFBM-NJLM-1027-1,Hammonton Lake-1,39.6_-74.8,2021-06-29,33.7,Warning,0,0.184,0.06
+NJDEP_BFBM-NJLM-1027-1,Hammonton Lake-1,39.6_-74.8,2021-08-24,15.8,Watch,3,0.7,0.757
+NJDEP_BFBM-NJLM-1027-1,Hammonton Lake-1,39.6_-74.8,2021-10-13,12.2,Watch,2,0.493,0.163
+NJDEP_BFBM-NJLM-1027-2,Hammonton Lake-2,39.6_-74.8,2020-10-21,7.5,Safe,2,0.607,0.096
+NJDEP_BFBM-NJLM-1027-2,Hammonton Lake-2,39.6_-74.8,2021-04-08,3.0,Safe,0,0.077,0.05
+NJDEP_BFBM-NJLM-1027-2,Hammonton Lake-2,39.6_-74.8,2021-05-10,2.9,Safe,0,0.047,0.045
+NJDEP_BFBM-NJLM-1027-2,Hammonton Lake-2,39.6_-74.8,2021-06-29,7.9,Safe,0,0.181,0.063
+NJDEP_BFBM-NJLM-1027-2,Hammonton Lake-2,39.6_-74.8,2021-08-24,24.0,Warning,1,0.359,0.171
+NJDEP_BFBM-NJLM-1027-2,Hammonton Lake-2,39.6_-74.8,2021-10-13,15.9,Watch,2,0.655,0.249
+NJDEP_BFBM-NJLM-1027-3,Hammonton Lake-3,39.6_-74.8,2020-10-21,9.2,Safe,2,0.607,0.096
+NJDEP_BFBM-NJLM-1027-3,Hammonton Lake-3,39.6_-74.8,2021-04-08,2.5,Safe,0,0.078,0.035
+NJDEP_BFBM-NJLM-1027-3,Hammonton Lake-3,39.6_-74.8,2021-05-10,3.1,Safe,0,0.039,0.045
+NJDEP_BFBM-NJLM-1027-3,Hammonton Lake-3,39.6_-74.8,2021-06-29,22.3,Warning,0,0.191,0.064
+NJDEP_BFBM-NJLM-1027-3,Hammonton Lake-3,39.6_-74.8,2021-08-24,23.3,Warning,3,0.742,0.424
+NJDEP_BFBM-NJLM-1027-3,Hammonton Lake-3,39.6_-74.8,2021-10-13,22.7,Warning,2,0.654,0.19
+NJDEP_BFBM-NJLM-1055-1,Prospertown Lake-1,40.1_-74.4,2015-08-31,8.48,Safe,2,0.47,0.265
+NJDEP_BFBM-NJLM-1055-1,Prospertown Lake-1,40.1_-74.4,2015-10-21,7.45,Safe,0,0.098,0.029
+NJDEP_BFBM-NJLM-1055-1,Prospertown Lake-1,40.1_-74.4,2016-05-11,44.75,Danger,3,0.8,0.575
+NJDEP_BFBM-NJLM-1055-1,Prospertown Lake-1,40.1_-74.4,2016-07-14,13.75,Watch,3,0.571,0.589
+NJDEP_BFBM-NJLM-1055-1,Prospertown Lake-1,40.1_-74.4,2016-10-03,8.6,Safe,0,0.177,0.059
+NJDEP_BFBM-NJLM-1055-2,Prospertown Lake-2,40.1_-74.5,2015-08-31,9.74,Safe,3,0.575,0.34
+NJDEP_BFBM-NJLM-1055-2,Prospertown Lake-2,40.1_-74.5,2015-10-21,5.47,Safe,0,0.133,0.026
+NJDEP_BFBM-NJLM-1055-2,Prospertown Lake-2,40.1_-74.5,2016-05-11,42.88,Danger,3,0.479,0.567
+NJDEP_BFBM-NJLM-1055-2,Prospertown Lake-2,40.1_-74.5,2016-07-14,7.94,Safe,3,0.694,0.495
+NJDEP_BFBM-NJLM-1055-2,Prospertown Lake-2,40.1_-74.5,2016-10-03,5.41,Safe,0,0.096,0.1
+NJDEP_BFBM-NJLM-1055-3,Prospertown Lake-3,40.1_-74.5,2015-08-31,12.02,Watch,2,0.428,0.112
+NJDEP_BFBM-NJLM-1055-3,Prospertown Lake-3,40.1_-74.5,2015-10-21,6.98,Safe,1,0.306,0.096
+NJDEP_BFBM-NJLM-1055-3,Prospertown Lake-3,40.1_-74.5,2016-05-11,32.49,Warning,3,0.532,0.603
+NJDEP_BFBM-NJLM-1055-3,Prospertown Lake-3,40.1_-74.5,2016-07-14,12.26,Watch,3,0.727,0.494
+NJDEP_BFBM-NJLM-1055-3,Prospertown Lake-3,40.1_-74.5,2016-10-03,8.67,Safe,0,0.141,0.098
+NJDEP_BFBM-NJLM-1088-1,Macrie Pond-1,39.3_-75.1,2022-05-23,4.8,Safe,1,0.352,0.144
+NJDEP_BFBM-NJLM-1088-1,Macrie Pond-1,39.3_-75.1,2022-08-04,6.0,Safe,2,0.526,0.285
+NJDEP_BFBM-NJLM-1088-1,Macrie Pond-1,39.3_-75.1,2022-10-12,4.7,Safe,0,0.113,0.092
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2022-07-13,2.9,Safe,1,0.208,0.031
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2022-08-09,5.6,Safe,3,0.619,0.574
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2022-09-07,2.3,Safe,1,0.25,0.204
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2022-09-28,5.4,Safe,0,0.171,0.06
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2022-11-01,1.1,Safe,0,0.034,0.004
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2022-11-28,1.3,Safe,0,0.038,0.016
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-03-16,2.22,Safe,0,0.129,0.021
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-04-19,6.62,Safe,0,0.119,0.104
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-05-10,1.41,Safe,0,0.022,0.03
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-06-14,3.34,Safe,1,0.287,0.096
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-07-18,7.77,Safe,0,0.111,0.088
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-08-30,5.01,Safe,2,0.428,0.057
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-09-28,1.39,Safe,0,0.012,0.006
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-10-31,2.05,Safe,0,0.075,0.058
+NJDEP_BFBM-NJLM-1119-1,Duhernal Lake-1,40.4_-74.4,2023-11-21,0.65,Safe,0,0.04,0.026
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2022-07-13,4.1,Safe,0,0.142,0.025
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2022-08-09,5.9,Safe,3,0.634,0.585
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2022-09-07,4.3,Safe,1,0.272,0.202
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2022-09-28,4.5,Safe,1,0.212,0.058
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2022-11-01,2.9,Safe,0,0.042,0.004
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2022-11-28,1.1,Safe,0,0.041,0.016
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-03-16,2.96,Safe,0,0.129,0.024
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-04-19,7.8,Safe,0,0.128,0.104
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-05-10,1.6,Safe,0,0.033,0.028
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-06-14,2.45,Safe,1,0.307,0.107
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-07-18,4.71,Safe,0,0.11,0.092
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-08-30,4.79,Safe,1,0.35,0.041
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-09-28,1.47,Safe,0,0.008,0.006
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-10-31,3.07,Safe,0,0.075,0.058
+NJDEP_BFBM-NJLM-1119-2,Duhernal Lake-2,40.4_-74.4,2023-11-21,1.1,Safe,0,0.046,0.026
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-05-25,5.2,Safe,0,0.123,0.026
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-07-13,7.4,Safe,1,0.265,0.055
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-08-09,7.8,Safe,3,0.759,0.671
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-09-07,9.9,Safe,1,0.356,0.243
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-09-28,4.4,Safe,1,0.344,0.124
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-11-01,6.9,Safe,0,0.042,0.004
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2022-11-28,2.8,Safe,0,0.057,0.016
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-03-16,4.92,Safe,0,0.14,0.029
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-04-19,7.79,Safe,0,0.152,0.119
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-05-10,2.83,Safe,0,0.033,0.028
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-06-14,2.33,Safe,1,0.309,0.089
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-07-18,3.68,Safe,0,0.11,0.092
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-08-30,2.36,Safe,1,0.333,0.039
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-09-28,3.19,Safe,0,0.012,0.012
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-10-31,3.46,Safe,0,0.092,0.063
+NJDEP_BFBM-NJLM-1119-3,Duhernal Lake-3,40.4_-74.4,2023-11-21,2.98,Safe,0,0.048,0.026
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2023-06-21,40.57,Danger,3,0.832,0.827
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2023-09-07,23.47,Warning,3,0.626,0.469
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2023-11-01,37.79,Warning,2,0.451,0.095
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2024-04-16,32.82,Warning,1,0.364,0.203
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2024-06-18,55.0,Danger,3,0.628,0.424
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2024-09-12,58.62,Danger,3,0.82,0.702
+NJDEP_BFBM-NJLM-1142-1,Weequahic Lake-1,40.7_-74.2,2024-10-15,69.33,Danger,3,0.894,0.306
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2023-06-21,39.38,Warning,3,0.832,0.826
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2023-09-07,20.07,Warning,3,0.627,0.469
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2023-11-01,39.68,Warning,2,0.408,0.092
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2024-04-16,24.39,Warning,1,0.367,0.201
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2024-06-18,55.61,Danger,3,0.649,0.474
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2024-07-18,106.2,Danger,3,0.944,0.868
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2024-09-12,65.77,Danger,3,0.746,0.652
+NJDEP_BFBM-NJLM-1142-2,Weequahic Lake-2,40.7_-74.2,2024-10-15,73.76,Danger,3,0.891,0.32
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2023-06-21,43.59,Danger,3,0.832,0.826
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2023-09-07,17.36,Watch,3,0.638,0.468
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2023-11-01,49.32,Danger,1,0.312,0.093
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2024-04-16,33.38,Warning,3,0.462,0.571
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2024-06-18,109.15,Danger,3,0.655,0.445
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2024-09-12,52.32,Danger,3,0.83,0.718
+NJDEP_BFBM-NJLM-1142-3,Weequahic Lake-3,40.7_-74.2,2024-10-15,69.44,Danger,3,0.871,0.302
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2023-07-11,15.66,Watch,0,0.17,0.06
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2023-09-21,15.06,Watch,2,0.49,0.207
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2023-11-29,15.17,Watch,1,0.235,0.07
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2024-05-22,1.93,Safe,0,0.161,0.173
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2024-08-12,36.96,Warning,0,0.186,0.063
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2024-09-18,81.67,Danger,2,0.818,0.074
+NJDEP_BFBM-NJLM-1172-1,Winnebago Lake-1,41.0_-74.4,2024-11-26,5.13,Safe,3,0.796,0.614
+NJDEP_BFBM-NJLM-1180-1,Lincoln Park Community Lake-1,40.9_-74.3,2019-07-01,28.3,Warning,1,0.231,0.032
+NJDEP_BFBM-NJLM-1180-1,Lincoln Park Community Lake-1,40.9_-74.3,2019-09-06,56.5,Danger,3,0.692,0.708
+NJDEP_BFBM-NJLM-1180-1,Lincoln Park Community Lake-1,40.9_-74.3,2019-10-23,93.0,Danger,3,0.902,0.705
+NJDEP_BFBM-NJLM-1180-2,Lincoln Park Community Lake-2,40.9_-74.3,2019-07-01,27.7,Warning,1,0.228,0.021
+NJDEP_BFBM-NJLM-1180-2,Lincoln Park Community Lake-2,40.9_-74.3,2019-09-06,50.5,Danger,3,0.687,0.705
+NJDEP_BFBM-NJLM-1180-2,Lincoln Park Community Lake-2,40.9_-74.3,2019-10-23,98.6,Danger,3,0.881,0.711
+NJDEP_BFBM-NJLM-1196-1,Verona Lake,40.8_-74.2,2021-06-10,41.1,Danger,3,0.55,0.313
+NJDEP_BFBM-NJLM-1196-1,Verona Lake,40.8_-74.2,2021-08-18,6.0,Safe,3,0.866,0.787
+NJDEP_BFBM-NJLM-1196-1,Verona Lake,40.8_-74.2,2021-10-27,2.3,Safe,0,0.007,0.008
+NJDEP_BFBM-NJLM-1196-2,Verona Lake,40.8_-74.2,2021-06-10,28.1,Warning,2,0.591,0.199
+NJDEP_BFBM-NJLM-1196-2,Verona Lake,40.8_-74.2,2021-08-18,41.2,Danger,3,0.725,0.698
+NJDEP_BFBM-NJLM-1196-2,Verona Lake,40.8_-74.2,2021-10-27,2.6,Safe,1,0.329,0.027
+NJDEP_BFBM-NJLM-1196-3,Verona Lake,40.8_-74.2,2021-06-10,9.1,Safe,1,0.395,0.128
+NJDEP_BFBM-NJLM-1196-3,Verona Lake,40.8_-74.2,2021-08-18,24.0,Warning,3,0.38,0.384
+NJDEP_BFBM-NJLM-1196-3,Verona Lake,40.8_-74.2,2021-10-27,1.3,Safe,1,0.252,0.01
+NJDEP_BFBM-NJLM-1207-1,Swimming River Reservoir-1,40.3_-74.1,2020-11-09,35.1,Warning,2,0.588,0.146
+NJDEP_BFBM-NJLM-1207-1,Swimming River Reservoir-1,40.3_-74.1,2021-04-20,18.1,Watch,2,0.684,0.247
+NJDEP_BFBM-NJLM-1207-1,Swimming River Reservoir-1,40.3_-74.1,2021-06-07,7.4,Safe,2,0.624,0.162
+NJDEP_BFBM-NJLM-1207-1,Swimming River Reservoir-1,40.3_-74.1,2021-07-21,39.8,Warning,1,0.228,0.128
+NJDEP_BFBM-NJLM-1207-1,Swimming River Reservoir-1,40.3_-74.1,2021-09-29,37.6,Warning,3,0.657,0.41
+NJDEP_BFBM-NJLM-1207-1,Swimming River Reservoir-1,40.3_-74.1,2021-11-09,26.0,Warning,2,0.612,0.258
+NJDEP_BFBM-NJLM-1207-2,Swimming River Reservoir-2,40.3_-74.1,2020-11-09,20.6,Warning,2,0.567,0.137
+NJDEP_BFBM-NJLM-1207-2,Swimming River Reservoir-2,40.3_-74.1,2021-04-20,14.9,Watch,2,0.492,0.085
+NJDEP_BFBM-NJLM-1207-2,Swimming River Reservoir-2,40.3_-74.1,2021-06-07,5.0,Safe,2,0.448,0.127
+NJDEP_BFBM-NJLM-1207-2,Swimming River Reservoir-2,40.3_-74.1,2021-07-21,30.4,Warning,0,0.191,0.116
+NJDEP_BFBM-NJLM-1207-2,Swimming River Reservoir-2,40.3_-74.1,2021-09-29,65.0,Danger,3,0.518,0.345
+NJDEP_BFBM-NJLM-1207-2,Swimming River Reservoir-2,40.3_-74.1,2021-11-09,38.1,Warning,3,0.743,0.581
+NJDEP_BFBM-NJLM-1207-3,Swimming River Reservoir-3,40.3_-74.1,2020-11-09,22.9,Warning,2,0.58,0.149
+NJDEP_BFBM-NJLM-1207-3,Swimming River Reservoir-3,40.3_-74.1,2021-04-20,12.1,Watch,2,0.575,0.21
+NJDEP_BFBM-NJLM-1207-3,Swimming River Reservoir-3,40.3_-74.1,2021-06-07,17.8,Watch,2,0.403,0.082
+NJDEP_BFBM-NJLM-1207-3,Swimming River Reservoir-3,40.3_-74.1,2021-07-21,22.9,Warning,2,0.419,0.179
+NJDEP_BFBM-NJLM-1207-3,Swimming River Reservoir-3,40.3_-74.1,2021-09-29,23.9,Warning,2,0.517,0.227
+NJDEP_BFBM-NJLM-1207-3,Swimming River Reservoir-3,40.3_-74.1,2021-11-09,70.6,Danger,2,0.548,0.115
+NJDEP_BFBM-NJLM-1207-4,Swimming River Reservoir-4,40.3_-74.1,2020-11-09,29.6,Warning,2,0.567,0.137
+NJDEP_BFBM-NJLM-1207-4,Swimming River Reservoir-4,40.3_-74.1,2021-04-20,13.8,Watch,2,0.648,0.243
+NJDEP_BFBM-NJLM-1207-4,Swimming River Reservoir-4,40.3_-74.1,2021-06-07,8.7,Safe,1,0.396,0.114
+NJDEP_BFBM-NJLM-1207-4,Swimming River Reservoir-4,40.3_-74.1,2021-07-21,12.0,Watch,1,0.242,0.109
+NJDEP_BFBM-NJLM-1207-4,Swimming River Reservoir-4,40.3_-74.1,2021-09-29,38.6,Warning,1,0.397,0.176
+NJDEP_BFBM-NJLM-1207-4,Swimming River Reservoir-4,40.3_-74.1,2021-11-09,18.8,Watch,2,0.64,0.218
+NJDEP_BFBM-NJLM-1207-Index,Swimming River Reservoir-Index,40.3_-74.1,2020-11-09,21.8,Warning,2,0.524,0.133
+NJDEP_BFBM-NJLM-1207-Index,Swimming River Reservoir-Index,40.3_-74.1,2021-04-20,12.2,Watch,2,0.497,0.093
+NJDEP_BFBM-NJLM-1207-Index,Swimming River Reservoir-Index,40.3_-74.1,2021-06-07,6.8,Safe,1,0.398,0.082
+NJDEP_BFBM-NJLM-1207-Index,Swimming River Reservoir-Index,40.3_-74.1,2021-07-21,13.5,Watch,1,0.201,0.117
+NJDEP_BFBM-NJLM-1207-Index,Swimming River Reservoir-Index,40.3_-74.1,2021-09-29,44.3,Danger,2,0.411,0.121
+NJDEP_BFBM-NJLM-1207-Index,Swimming River Reservoir-Index,40.3_-74.1,2021-11-09,7.4,Safe,2,0.654,0.234
+NJDEP_BFBM-NJLM-1224-1,Newton Lake - 1,39.9_-75.1,2024-05-07,85.26,Danger,3,0.724,0.314
+NJDEP_BFBM-NJLM-1224-1,Newton Lake - 1,39.9_-75.1,2024-07-10,82.32,Danger,3,0.908,0.714
+NJDEP_BFBM-NJLM-1224-1,Newton Lake - 1,39.9_-75.1,2024-10-01,78.52,Danger,3,0.855,0.694
+NJDEP_BFBM-NJLM-1224-2,Newton Lake - 2,39.9_-75.1,2024-05-07,71.64,Danger,3,0.76,0.331
+NJDEP_BFBM-NJLM-1224-2,Newton Lake - 2,39.9_-75.1,2024-07-10,68.44,Danger,3,0.908,0.761
+NJDEP_BFBM-NJLM-1224-2,Newton Lake - 2,39.9_-75.1,2024-10-01,124.0,Danger,3,0.857,0.695
+NJDEP_BFBM-NJLM-1224-3,Newton Lake - 3,39.9_-75.1,2024-05-07,76.24,Danger,3,0.911,0.795
+NJDEP_BFBM-NJLM-1224-3,Newton Lake - 3,39.9_-75.1,2024-07-10,79.85,Danger,3,0.908,0.74
+NJDEP_BFBM-NJLM-1224-3,Newton Lake - 3,39.9_-75.1,2024-10-01,106.56,Danger,3,0.854,0.694
+NJDEP_BFBM-NJLM-1224-4,Newton Lake - 4,39.9_-75.1,2024-05-07,92.98,Danger,1,0.302,0.043
+NJDEP_BFBM-NJLM-1224-4,Newton Lake - 4,39.9_-75.1,2024-07-10,92.85,Danger,3,0.908,0.727
+NJDEP_BFBM-NJLM-1224-4,Newton Lake - 4,39.9_-75.1,2024-10-01,130.16,Danger,3,0.868,0.721
+NJDEP_BFBM-NJLM-1252-1,Indian Mills Lake-1,39.8_-74.7,2020-10-20,9.7,Safe,0,0.018,0.006
+NJDEP_BFBM-NJLM-1252-1,Indian Mills Lake-1,39.8_-74.7,2021-04-01,12.2,Watch,0,0.097,0.069
+NJDEP_BFBM-NJLM-1252-1,Indian Mills Lake-1,39.8_-74.7,2021-05-19,15.2,Watch,1,0.252,0.083
+NJDEP_BFBM-NJLM-1252-1,Indian Mills Lake-1,39.8_-74.7,2021-07-08,36.4,Warning,3,0.61,0.517
+NJDEP_BFBM-NJLM-1252-1,Indian Mills Lake-1,39.8_-74.7,2021-08-26,11.8,Watch,3,0.715,0.528
+NJDEP_BFBM-NJLM-1252-1,Indian Mills Lake-1,39.8_-74.7,2021-10-12,7.7,Safe,1,0.34,0.176
+NJDEP_BFBM-NJLM-1252-2,Indian Mills Lake-2,39.8_-74.7,2020-10-20,7.9,Safe,3,0.786,0.613
+NJDEP_BFBM-NJLM-1252-2,Indian Mills Lake-2,39.8_-74.7,2021-04-01,18.0,Watch,0,0.11,0.083
+NJDEP_BFBM-NJLM-1252-2,Indian Mills Lake-2,39.8_-74.7,2021-05-19,7.3,Safe,2,0.669,0.139
+NJDEP_BFBM-NJLM-1252-2,Indian Mills Lake-2,39.8_-74.7,2021-07-08,83.7,Danger,1,0.247,0.124
+NJDEP_BFBM-NJLM-1252-2,Indian Mills Lake-2,39.8_-74.7,2021-08-26,9.8,Safe,3,0.761,0.599
+NJDEP_BFBM-NJLM-1252-2,Indian Mills Lake-2,39.8_-74.7,2021-10-12,5.5,Safe,0,0.158,0.044
+NJDEP_BFBM-NJLM-1261-1,Curlis Lake-1,40.3_-74.8,2022-06-21,24.8,Warning,2,0.746,0.267
+NJDEP_BFBM-NJLM-1261-1,Curlis Lake-1,40.3_-74.8,2022-09-08,67.3,Danger,3,0.893,0.727
+NJDEP_BFBM-NJLM-1261-1,Curlis Lake-1,40.3_-74.8,2022-11-07,40.6,Danger,3,0.964,0.741
+NJDEP_BFBM-NJLM-1261-2,Curlis Lake-2,40.3_-74.8,2022-06-21,44.5,Danger,3,0.853,0.647
+NJDEP_BFBM-NJLM-1261-2,Curlis Lake-2,40.3_-74.8,2022-09-08,55.0,Danger,3,0.875,0.813
+NJDEP_BFBM-NJLM-1261-2,Curlis Lake-2,40.3_-74.8,2022-11-07,88.5,Danger,3,0.969,0.778
+NJDEP_BFBM-NJLM-1279-1,Shaws Mill Pond - 1,39.3_-75.2,2024-05-24,8.34,Safe,1,0.312,0.042
+NJDEP_BFBM-NJLM-1279-1,Shaws Mill Pond - 1,39.3_-75.2,2024-07-31,11.53,Watch,1,0.353,0.199
+NJDEP_BFBM-NJLM-1279-1,Shaws Mill Pond - 1,39.3_-75.2,2024-10-16,2.46,Safe,3,0.238,0.334
+NJDEP_BFBM-NJLM-1279-2,Shaws Mill Pond - 2,39.3_-75.2,2024-05-24,4.42,Safe,1,0.308,0.052
+NJDEP_BFBM-NJLM-1279-2,Shaws Mill Pond - 2,39.3_-75.2,2024-07-31,3.95,Safe,1,0.253,0.149
+NJDEP_BFBM-NJLM-1279-2,Shaws Mill Pond - 2,39.3_-75.2,2024-10-16,3.09,Safe,1,0.203,0.1
+NJDEP_BFBM-NJLM-1279-3,Shaws Mill Pond - 3,39.3_-75.2,2024-05-24,3.27,Safe,1,0.295,0.047
+NJDEP_BFBM-NJLM-1279-3,Shaws Mill Pond - 3,39.3_-75.2,2024-07-31,3.96,Safe,1,0.277,0.165
+NJDEP_BFBM-NJLM-1279-3,Shaws Mill Pond - 3,39.3_-75.2,2024-10-16,3.67,Safe,1,0.202,0.105
+NJDEP_BFBM-NJLM-1308-1,Oswego Lake-1,39.7_-74.5,2020-10-27,2.2,Safe,0,0.043,0.023
+NJDEP_BFBM-NJLM-1308-1,Oswego Lake-1,39.7_-74.5,2021-04-12,1.6,Safe,0,0.028,0.043
+NJDEP_BFBM-NJLM-1308-1,Oswego Lake-1,39.7_-74.5,2021-05-26,2.9,Safe,0,0.141,0.088
+NJDEP_BFBM-NJLM-1308-1,Oswego Lake-1,39.7_-74.5,2021-07-13,3.6,Safe,0,0.059,0.029
+NJDEP_BFBM-NJLM-1308-1,Oswego Lake-1,39.7_-74.5,2021-09-02,3.5,Safe,0,0.145,0.089
+NJDEP_BFBM-NJLM-1308-1,Oswego Lake-1,39.7_-74.5,2021-10-19,2.6,Safe,0,0.074,0.008
+NJDEP_BFBM-NJLM-1308-2,Oswego Lake-2,39.7_-74.5,2020-10-27,2.5,Safe,0,0.046,0.031
+NJDEP_BFBM-NJLM-1308-2,Oswego Lake-2,39.7_-74.5,2021-04-12,1.5,Safe,0,0.029,0.043
+NJDEP_BFBM-NJLM-1308-2,Oswego Lake-2,39.7_-74.5,2021-05-26,2.8,Safe,0,0.135,0.084
+NJDEP_BFBM-NJLM-1308-2,Oswego Lake-2,39.7_-74.5,2021-07-13,5.0,Safe,0,0.059,0.029
+NJDEP_BFBM-NJLM-1308-2,Oswego Lake-2,39.7_-74.5,2021-09-02,3.4,Safe,0,0.173,0.092
+NJDEP_BFBM-NJLM-1308-2,Oswego Lake-2,39.7_-74.5,2021-10-19,3.2,Safe,0,0.066,0.008
+NJDEP_BFBM-NJLM-1308-3,Oswego Lake-3,39.7_-74.5,2020-10-27,3.2,Safe,0,0.046,0.016
+NJDEP_BFBM-NJLM-1308-3,Oswego Lake-3,39.7_-74.5,2021-04-12,2.2,Safe,0,0.028,0.043
+NJDEP_BFBM-NJLM-1308-3,Oswego Lake-3,39.7_-74.5,2021-05-26,2.3,Safe,0,0.166,0.09
+NJDEP_BFBM-NJLM-1308-3,Oswego Lake-3,39.7_-74.5,2021-07-13,4.4,Safe,0,0.08,0.023
+NJDEP_BFBM-NJLM-1308-3,Oswego Lake-3,39.7_-74.5,2021-09-02,2.6,Safe,0,0.154,0.092
+NJDEP_BFBM-NJLM-1308-3,Oswego Lake-3,39.7_-74.5,2021-10-19,3.5,Safe,0,0.066,0.016
+NJDEP_BFBM-NJLM-1309-1,Lee Bros Pond-1,39.8_-74.5,2022-06-02,7.1,Safe,1,0.229,0.13
+NJDEP_BFBM-NJLM-1309-1,Lee Bros Pond-1,39.8_-74.5,2022-08-30,9.8,Safe,2,0.517,0.272
+NJDEP_BFBM-NJLM-1309-1,Lee Bros Pond-1,39.8_-74.5,2022-10-17,2.0,Safe,0,0.098,0.007
+NJDEP_BFBM-NJLM-1309-2,Lee Bros Pond-2,39.8_-74.5,2022-06-02,7.3,Safe,1,0.313,0.118
+NJDEP_BFBM-NJLM-1309-2,Lee Bros Pond-2,39.8_-74.5,2022-08-30,8.5,Safe,2,0.525,0.268
+NJDEP_BFBM-NJLM-1309-2,Lee Bros Pond-2,39.8_-74.5,2022-10-17,2.7,Safe,0,0.083,0.01
+NJDEP_BFBM-NJLM-1323-1,UNL - NJLM-1323-1,39.8_-74.6,2021-06-02,1.2,Safe,0,0.068,0.006
+NJDEP_BFBM-NJLM-1323-1,UNL - NJLM-1323-1,39.8_-74.6,2021-08-11,11.1,Watch,0,0.05,0.042
+NJDEP_BFBM-NJLM-1323-1,UNL - NJLM-1323-1,39.8_-74.6,2021-10-14,5.0,Safe,1,0.371,0.214
+NJDEP_BFBM-NJLM-1323-2,UNL - NJLM-1323-2,39.8_-74.6,2021-06-02,2.3,Safe,0,0.071,0.006
+NJDEP_BFBM-NJLM-1323-2,UNL - NJLM-1323-2,39.8_-74.6,2021-08-11,25.8,Warning,0,0.044,0.04
+NJDEP_BFBM-NJLM-1323-2,UNL - NJLM-1323-2,39.8_-74.6,2021-10-14,13.6,Watch,3,0.752,0.379
+NJDEP_BFBM-NJLM-1339-1,Reynolds Lake,41.1_-74.7,2021-06-01,2.0,Safe,0,0.159,0.034
+NJDEP_BFBM-NJLM-1339-1,Reynolds Lake,41.1_-74.7,2021-08-06,25.2,Warning,1,0.235,0.053
+NJDEP_BFBM-NJLM-1339-1,Reynolds Lake,41.1_-74.7,2021-10-04,27.5,Warning,1,0.386,0.114
+NJDEP_BFBM-NJLM-1339-2,Reynolds Lake,41.1_-74.7,2021-06-01,5.6,Safe,0,0.118,0.029
+NJDEP_BFBM-NJLM-1339-2,Reynolds Lake,41.1_-74.7,2021-08-06,67.4,Danger,1,0.38,0.106
+NJDEP_BFBM-NJLM-1339-2,Reynolds Lake,41.1_-74.7,2021-10-04,26.1,Warning,3,0.925,0.841
+NJDEP_BFBM-NJLM-1370-1,Lake Musconetcong-1,40.9_-74.7,2017-07-11,14.8,Watch,1,0.202,0.161
+NJDEP_BFBM-NJLM-1370-1,Lake Musconetcong-1,40.9_-74.7,2017-09-27,13.24,Watch,1,0.396,0.249
+NJDEP_BFBM-NJLM-1370-1,Lake Musconetcong-1,40.9_-74.7,2018-05-09,6.07,Safe,0,0.105,0.255
+NJDEP_BFBM-NJLM-1370-1,Lake Musconetcong-1,40.9_-74.7,2018-07-27,18.09,Watch,0,0.093,0.045
+NJDEP_BFBM-NJLM-1370-1,Lake Musconetcong-1,40.9_-74.7,2018-09-24,9.57,Safe,2,0.647,0.187
+NJDEP_BFBM-NJLM-1370-2,Lake Musconetcong-2,40.9_-74.7,2017-07-11,18.24,Watch,1,0.21,0.157
+NJDEP_BFBM-NJLM-1370-2,Lake Musconetcong-2,40.9_-74.7,2017-09-27,13.63,Watch,2,0.41,0.235
+NJDEP_BFBM-NJLM-1370-2,Lake Musconetcong-2,40.9_-74.7,2018-05-09,12.18,Watch,0,0.109,0.246
+NJDEP_BFBM-NJLM-1370-2,Lake Musconetcong-2,40.9_-74.7,2018-07-27,21.92,Warning,1,0.24,0.118
+NJDEP_BFBM-NJLM-1370-2,Lake Musconetcong-2,40.9_-74.7,2018-09-24,18.94,Watch,2,0.805,0.16
+NJDEP_BFBM-NJLM-1387-1,Butler Reservoir,41.0_-74.4,2021-06-09,3.8,Safe,0,0.183,0.121
+NJDEP_BFBM-NJLM-1387-1,Butler Reservoir,41.0_-74.4,2021-08-12,9.6,Safe,1,0.238,0.049
+NJDEP_BFBM-NJLM-1387-1,Butler Reservoir,41.0_-74.4,2021-10-28,19.4,Watch,0,0.032,0.025
+NJDEP_BFBM-NJLM-1387-2,Butler Reservoir,41.0_-74.4,2021-06-09,32.8,Warning,0,0.165,0.13
+NJDEP_BFBM-NJLM-1387-2,Butler Reservoir,41.0_-74.4,2021-08-12,13.0,Watch,3,0.828,0.733
+NJDEP_BFBM-NJLM-1387-2,Butler Reservoir,41.0_-74.4,2021-10-28,18.6,Watch,0,0.104,0.016
+NJDEP_BFBM-NJLM-1387-3,Butler Reservoir,41.0_-74.4,2021-06-09,3.8,Safe,0,0.178,0.121
+NJDEP_BFBM-NJLM-1387-3,Butler Reservoir,41.0_-74.4,2021-08-12,8.6,Safe,1,0.274,0.029
+NJDEP_BFBM-NJLM-1387-3,Butler Reservoir,41.0_-74.4,2021-10-28,18.8,Watch,0,0.029,0.028
+NJDEP_BFBM-NJLM-1388-1,Lake Creighton-1,40.6_-74.5,2023-05-23,4.03,Safe,1,0.322,0.047
+NJDEP_BFBM-NJLM-1388-1,Lake Creighton-1,40.6_-74.5,2023-08-08,25.47,Warning,0,0.141,0.079
+NJDEP_BFBM-NJLM-1388-1,Lake Creighton-1,40.6_-74.5,2023-10-03,0.55,Safe,2,0.533,0.038
+NJDEP_BFBM-NJLM-1388-2,Lake Creighton-2,40.6_-74.5,2023-05-23,2.09,Safe,1,0.296,0.047
+NJDEP_BFBM-NJLM-1388-2,Lake Creighton-2,40.6_-74.5,2023-08-08,11.25,Watch,0,0.156,0.054
+NJDEP_BFBM-NJLM-1388-2,Lake Creighton-2,40.6_-74.5,2023-10-03,0.97,Safe,1,0.301,0.126
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2015-07-20,11.8,Watch,3,0.606,0.455
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2015-09-14,5.94,Safe,1,0.325,0.239
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2015-10-19,9.72,Safe,0,0.015,0.002
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2016-04-14,4.82,Safe,0,0.145,0.083
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2016-05-10,6.26,Safe,0,0.035,0.027
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2016-10-13,14.93,Watch,0,0.088,0.008
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-04-11,2.9,Safe,1,0.286,0.145
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-05-10,6.66,Safe,0,0.018,0.007
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2017-10-17,6.16,Safe,0,0.134,0.04
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2018-06-13,7.18,Safe,0,0.174,0.018
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2018-07-30,6.25,Safe,0,0.13,0.002
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2018-10-02,5.74,Safe,0,0.034,0.02
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2018-10-25,3.91,Safe,0,0.013,0.024
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2019-05-02,28.1,Warning,0,0.132,0.027
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2019-08-15,6.3,Safe,3,0.548,0.44
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2019-09-19,6.0,Safe,1,0.209,0.009
+NJDEP_BFBM-NJW04459-009-1,Deer Park Pond-1,40.9_-74.8,2019-10-29,2.7,Safe,0,0.012,0.01
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2015-07-20,10.92,Watch,1,0.349,0.163
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2015-09-14,17.79,Watch,1,0.363,0.267
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2015-10-19,8.1,Safe,2,0.866,0.091
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2016-04-14,6.05,Safe,0,0.151,0.095
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2016-05-10,9.68,Safe,0,0.046,0.034
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2016-10-13,8.77,Safe,0,0.097,0.018
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-04-11,2.97,Safe,0,0.162,0.143
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-05-10,10.25,Watch,0,0.023,0.007
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2017-10-17,8.9,Safe,0,0.16,0.052
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2018-06-13,7.57,Safe,0,0.161,0.027
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2018-07-30,8.29,Safe,0,0.141,0.006
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2018-10-02,10.43,Watch,0,0.059,0.042
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2018-10-25,8.11,Safe,0,0.08,0.022
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2019-05-02,21.3,Warning,1,0.211,0.119
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2019-08-15,9.1,Safe,2,0.548,0.258
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2019-09-19,24.1,Warning,1,0.268,0.037
+NJDEP_BFBM-NJW04459-009-2,Deer Park Pond-2,40.9_-74.8,2019-10-29,4.6,Safe,2,0.69,0.122
+NJDEP_BFBM-NJW04459-009-3,Deer Park Pond-3,40.9_-74.8,2022-07-27,11.4,Watch,3,0.73,0.537
+NJDEP_BFBM-NJW04459-009-3,Deer Park Pond-3,40.9_-74.8,2024-04-17,4.56,Safe,0,0.113,0.103
+NJDEP_BFBM-NJW04459-030-1,Lake Pocahontas-1,40.8_-74.5,2019-06-06,2.9,Safe,0,0.107,0.068
+NJDEP_BFBM-NJW04459-030-1,Lake Pocahontas-1,40.8_-74.5,2019-08-13,1.8,Safe,0,0.181,0.043
+NJDEP_BFBM-NJW04459-030-1,Lake Pocahontas-1,40.8_-74.5,2019-09-24,8.8,Safe,1,0.2,0.036
+NJDEP_BFBM-NJW04459-030-2,Lake Pocahontas-2,40.8_-74.5,2019-06-06,3.9,Safe,0,0.111,0.078
+NJDEP_BFBM-NJW04459-030-2,Lake Pocahontas-2,40.8_-74.5,2019-08-13,1.6,Safe,0,0.181,0.039
+NJDEP_BFBM-NJW04459-030-2,Lake Pocahontas-2,40.8_-74.5,2019-09-24,4.3,Safe,0,0.2,0.041
+NJDEP_BFBM-NJW04459-049-1,Greenwood Lake - 1,41.2_-74.3,2019-07-10,29.3,Warning,3,0.672,0.436
+NJDEP_BFBM-NJW04459-049-1,Greenwood Lake - 1,41.2_-74.3,2019-08-19,40.3,Danger,3,0.711,0.603
+NJDEP_BFBM-NJW04459-049-1,Greenwood Lake - 1,41.2_-74.3,2019-10-02,18.8,Watch,3,0.856,0.329
+NJDEP_BFBM-NJW04459-049-2,Greenwood Lake - 2,41.2_-74.3,2019-07-10,44.5,Danger,2,0.701,0.292
+NJDEP_BFBM-NJW04459-049-2,Greenwood Lake - 2,41.2_-74.3,2019-08-19,61.5,Danger,3,0.73,0.715
+NJDEP_BFBM-NJW04459-049-2,Greenwood Lake - 2,41.2_-74.3,2019-10-02,27.2,Warning,3,0.834,0.566
+NJDEP_BFBM-NJW04459-049-3,Greenwood Lake - 3,41.2_-74.3,2019-07-10,58.7,Danger,2,0.688,0.286
+NJDEP_BFBM-NJW04459-049-3,Greenwood Lake - 3,41.2_-74.3,2019-08-19,62.9,Danger,3,0.884,0.881
+NJDEP_BFBM-NJW04459-049-3,Greenwood Lake - 3,41.2_-74.3,2019-10-02,26.9,Warning,3,0.834,0.574
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2015-07-16,2.21,Safe,1,0.218,0.105
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2015-09-17,1.54,Safe,1,0.239,0.03
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2015-10-27,0.44,Safe,0,0.042,0.012
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2016-04-18,0.31,Safe,0,0.057,0.038
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2016-05-09,0.98,Safe,0,0.044,0.046
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2016-10-17,0.4,Safe,0,0.065,0.009
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-04-05,0.69,Safe,0,0.107,0.074
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-05-11,0.46,Safe,0,0.01,0.02
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2017-10-05,1.13,Safe,0,0.194,0.023
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2018-04-17,1.03,Safe,0,0.158,0.045
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2018-06-26,0.99,Safe,0,0.151,0.118
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2018-09-05,3.84,Safe,1,0.221,0.135
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2018-10-30,0.38,Safe,0,0.074,0.02
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2019-04-22,1.2,Safe,1,0.226,0.048
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2019-06-26,0.6,Safe,1,0.321,0.169
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2019-09-10,1.3,Safe,1,0.257,0.086
+NJDEP_BFBM-NJW04459-058-1,Mount Misery Lake - 1,39.9_-74.5,2019-10-08,0.9,Safe,1,0.322,0.067
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2015-07-16,0.94,Safe,1,0.218,0.105
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2015-09-17,2.28,Safe,0,0.191,0.037
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2015-10-27,0.33,Safe,0,0.042,0.008
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2016-04-18,0.35,Safe,0,0.132,0.038
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2016-05-09,2.25,Safe,0,0.041,0.046
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2016-10-17,0.4,Safe,0,0.065,0.009
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-04-05,0.77,Safe,0,0.107,0.07
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-05-11,0.59,Safe,0,0.007,0.018
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2017-10-05,0.47,Safe,0,0.194,0.023
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2018-04-17,1.17,Safe,0,0.083,0.039
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2018-06-26,0.39,Safe,0,0.151,0.114
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2018-09-05,2.8,Safe,1,0.216,0.14
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2018-10-30,0.55,Safe,0,0.093,0.023
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2019-04-22,1.4,Safe,0,0.128,0.041
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2019-06-26,0.5,Safe,1,0.324,0.169
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2019-09-10,1.1,Safe,1,0.259,0.086
+NJDEP_BFBM-NJW04459-058-2,Mount Misery Lake - 2,39.9_-74.5,2019-10-08,0.9,Safe,1,0.321,0.064
+NJDEP_BFBM-NJW04459-058-3,Mt. Misery Lake-3,39.9_-74.5,2023-08-03,3.05,Safe,0,0.136,0.081
+NJDEP_BFBM-NJW04459-058-3,Mt. Misery Lake-3,39.9_-74.5,2024-07-24,4.82,Safe,0,0.171,0.292
+NJDEP_BFBM-NJW04459-072-1,Echo Lake - 1,41.1_-74.4,2019-05-29,23.4,Warning,3,0.772,0.57
+NJDEP_BFBM-NJW04459-072-1,Echo Lake - 1,41.1_-74.4,2019-08-08,22.5,Warning,3,0.933,0.649
+NJDEP_BFBM-NJW04459-072-1,Echo Lake - 1,41.1_-74.4,2019-09-19,23.8,Warning,2,0.644,0.268
+NJDEP_BFBM-NJW04459-072-2,Echo Lake - 2,41.1_-74.4,2019-05-29,22.5,Warning,0,0.186,0.195
+NJDEP_BFBM-NJW04459-072-2,Echo Lake - 2,41.1_-74.4,2019-08-08,25.8,Warning,3,0.943,0.641
+NJDEP_BFBM-NJW04459-072-2,Echo Lake - 2,41.1_-74.4,2019-09-19,23.8,Warning,2,0.588,0.187
+NJDEP_BFBM-NJW04459-077-1,Irisado Lake - 1,40.1_-74.2,2020-10-06,5.0,Safe,2,0.434,0.046
+NJDEP_BFBM-NJW04459-077-1,Irisado Lake - 1,40.1_-74.2,2021-04-21,1.8,Safe,0,0.052,0.02
+NJDEP_BFBM-NJW04459-077-1,Irisado Lake - 1,40.1_-74.2,2021-06-02,1.5,Safe,0,0.046,0.015
+NJDEP_BFBM-NJW04459-077-1,Irisado Lake - 1,40.1_-74.2,2021-07-15,10.4,Watch,0,0.046,0.034
+NJDEP_BFBM-NJW04459-077-1,Irisado Lake - 1,40.1_-74.2,2021-09-14,11.7,Watch,1,0.296,0.052
+NJDEP_BFBM-NJW04459-077-1,Irisado Lake - 1,40.1_-74.2,2021-11-01,5.7,Safe,0,0.14,0.013
+NJDEP_BFBM-NJW04459-077-2,Irisado Lake - 2,40.0_-74.1,2020-10-06,4.1,Safe,1,0.36,0.055
+NJDEP_BFBM-NJW04459-077-2,Irisado Lake - 2,40.0_-74.1,2021-04-21,3.4,Safe,0,0.055,0.008
+NJDEP_BFBM-NJW04459-077-2,Irisado Lake - 2,40.0_-74.1,2021-06-02,4.0,Safe,0,0.043,0.004
+NJDEP_BFBM-NJW04459-077-2,Irisado Lake - 2,40.0_-74.1,2021-07-15,12.1,Watch,0,0.064,0.028
+NJDEP_BFBM-NJW04459-077-2,Irisado Lake - 2,40.0_-74.1,2021-09-14,16.5,Watch,1,0.259,0.146
+NJDEP_BFBM-NJW04459-077-2,Irisado Lake - 2,40.0_-74.1,2021-11-01,12.1,Watch,2,0.429,0.035
+NJDEP_BFBM-NJW04459-084-1,Timber Lake-1,39.9_-74.8,2022-05-03,3.6,Safe,0,0.094,0.018
+NJDEP_BFBM-NJW04459-084-1,Timber Lake-1,39.9_-74.8,2022-07-20,20.3,Warning,3,0.494,0.427
+NJDEP_BFBM-NJW04459-084-1,Timber Lake-1,39.9_-74.8,2022-10-05,12.7,Watch,1,0.323,0.019
+NJDEP_BFBM-NJW04459-084-2,Timber Lake-2,39.9_-74.8,2022-05-03,4.2,Safe,0,0.089,0.018
+NJDEP_BFBM-NJW04459-084-2,Timber Lake-2,39.9_-74.8,2022-07-20,18.8,Watch,3,0.486,0.428
+NJDEP_BFBM-NJW04459-084-2,Timber Lake-2,39.9_-74.8,2022-10-05,11.6,Watch,1,0.248,0.019
+NJDEP_BFBM-NJW04459-084-3,Timber Lake-3,39.9_-74.8,2022-05-03,2.7,Safe,0,0.101,0.018
+NJDEP_BFBM-NJW04459-084-3,Timber Lake-3,39.9_-74.8,2022-07-20,19.9,Watch,3,0.434,0.391
+NJDEP_BFBM-NJW04459-084-3,Timber Lake-3,39.9_-74.8,2022-10-05,9.8,Safe,1,0.278,0.019
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2023-06-08,46.1,Danger,3,0.696,0.429
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2023-08-29,109.05,Danger,3,0.717,0.588
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2023-10-19,98.83,Danger,3,0.849,0.81
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2024-03-13,95.7,Danger,1,0.37,0.141
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2024-05-02,75.63,Danger,3,0.887,0.813
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2024-07-10,137.87,Danger,3,0.724,0.541
+NJDEP_BFBM-NJW04459-087-1,Delaware Lake-1,40.9_-75.1,2024-09-30,155.09,Danger,3,0.922,0.595
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2023-06-08,48.39,Danger,3,0.682,0.544
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2023-08-29,85.75,Danger,3,0.868,0.707
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2023-10-19,131.25,Danger,3,0.85,0.76
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2024-03-13,71.36,Danger,1,0.37,0.137
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2024-05-02,189.77,Danger,3,0.886,0.804
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2024-07-10,144.82,Danger,3,0.738,0.635
+NJDEP_BFBM-NJW04459-087-2,Delaware Lake-2,40.9_-75.1,2024-09-30,103.06,Danger,3,0.914,0.633
+NJDEP_BFBM-NJW04459-091-1,Sylvan Lake - 1,40.2_-74.0,2020-10-22,33.5,Warning,1,0.334,0.199
+NJDEP_BFBM-NJW04459-091-1,Sylvan Lake - 1,40.2_-74.0,2021-03-30,31.3,Warning,1,0.356,0.252
+NJDEP_BFBM-NJW04459-091-1,Sylvan Lake - 1,40.2_-74.0,2021-05-21,25.0,Warning,2,0.706,0.138
+NJDEP_BFBM-NJW04459-091-1,Sylvan Lake - 1,40.2_-74.0,2021-07-06,32.0,Warning,2,0.635,0.16
+NJDEP_BFBM-NJW04459-091-1,Sylvan Lake - 1,40.2_-74.0,2021-09-07,38.1,Warning,3,0.598,0.496
+NJDEP_BFBM-NJW04459-091-1,Sylvan Lake - 1,40.2_-74.0,2021-10-20,22.2,Warning,3,0.792,0.31
+NJDEP_BFBM-NJW04459-091-2,Sylvan Lake - 2,40.2_-74.0,2020-10-22,27.8,Warning,1,0.336,0.192
+NJDEP_BFBM-NJW04459-091-2,Sylvan Lake - 2,40.2_-74.0,2021-03-30,26.4,Warning,1,0.328,0.264
+NJDEP_BFBM-NJW04459-091-2,Sylvan Lake - 2,40.2_-74.0,2021-05-21,23.5,Warning,2,0.641,0.142
+NJDEP_BFBM-NJW04459-091-2,Sylvan Lake - 2,40.2_-74.0,2021-07-06,37.8,Warning,2,0.632,0.157
+NJDEP_BFBM-NJW04459-091-2,Sylvan Lake - 2,40.2_-74.0,2021-09-07,46.9,Danger,3,0.634,0.514
+NJDEP_BFBM-NJW04459-091-2,Sylvan Lake - 2,40.2_-74.0,2021-10-20,26.5,Warning,3,0.878,0.626
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2015-07-09,4.77,Safe,0,0.166,0.043
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2015-08-20,13.59,Watch,1,0.235,0.085
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2015-10-15,9.95,Safe,2,0.458,0.247
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2016-04-27,3.76,Safe,0,0.067,0.02
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2016-05-24,2.39,Safe,0,0.007,0.009
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2016-10-25,4.29,Safe,0,0.187,0.03
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2017-04-19,1.8,Safe,0,0.176,0.03
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2017-05-24,2.62,Safe,0,0.101,0.061
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2017-10-11,10.98,Watch,1,0.248,0.031
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2018-05-30,1.14,Safe,0,0.14,0.077
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2018-07-24,7.62,Safe,0,0.146,0.022
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2018-09-19,4.14,Safe,1,0.294,0.034
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2018-10-15,7.73,Safe,0,0.032,0.019
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2019-05-06,7.2,Safe,1,0.214,0.148
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2019-09-17,11.8,Watch,1,0.27,0.046
+NJDEP_BFBM-NJW04459-097-1,Great Gorge - 1,41.2_-74.5,2019-10-16,5.6,Safe,0,0.111,0.042
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2015-07-09,5.27,Safe,0,0.147,0.052
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2015-08-20,14.75,Watch,1,0.248,0.084
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2015-10-15,6.26,Safe,2,0.475,0.229
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2016-04-27,4.66,Safe,0,0.049,0.015
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2016-05-24,3.74,Safe,0,0.024,0.009
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2016-10-25,4.39,Safe,1,0.255,0.026
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2017-04-19,2.14,Safe,0,0.177,0.026
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2017-05-24,1.5,Safe,0,0.089,0.039
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2017-10-11,7.53,Safe,0,0.182,0.042
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2018-05-30,1.25,Safe,0,0.105,0.045
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2018-07-24,5.27,Safe,0,0.121,0.018
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2018-09-19,4.19,Safe,1,0.28,0.027
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2018-10-15,6.06,Safe,0,0.022,0.019
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2019-05-06,5.6,Safe,1,0.21,0.147
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2019-09-17,10.3,Watch,1,0.259,0.036
+NJDEP_BFBM-NJW04459-097-2,Great Gorge - 2,41.2_-74.5,2019-10-16,5.0,Safe,0,0.06,0.022
+NJDEP_BFBM-NJW04459-097-3,Great Gorge Lake-3,41.2_-74.5,2023-08-03,4.45,Safe,0,0.083,0.04
+NJDEP_BFBM-NJW04459-097-3,Great Gorge Lake-3,41.2_-74.5,2024-07-29,5.08,Safe,1,0.216,0.151
+NJDEP_BFBM-NJW04459-100-1,Washington Lake - 1,41.0_-74.3,2019-05-29,20.4,Warning,0,0.108,0.049
+NJDEP_BFBM-NJW04459-100-1,Washington Lake - 1,41.0_-74.3,2019-07-18,20.2,Warning,2,0.84,0.243
+NJDEP_BFBM-NJW04459-100-1,Washington Lake - 1,41.0_-74.3,2019-09-13,17.8,Watch,2,0.561,0.25
+NJDEP_BFBM-NJW04459-100-2,Washington Lake - 2,41.0_-74.3,2019-05-29,14.5,Watch,0,0.139,0.045
+NJDEP_BFBM-NJW04459-100-2,Washington Lake - 2,41.0_-74.3,2019-07-18,41.8,Danger,2,0.538,0.23
+NJDEP_BFBM-NJW04459-100-2,Washington Lake - 2,41.0_-74.3,2019-09-13,26.1,Warning,3,0.718,0.74
+NJDEP_BFBM-NJW04459-120-1,Sunset Lake - 1,39.5_-75.2,2024-06-05,14.8,Watch,3,0.635,0.455
+NJDEP_BFBM-NJW04459-120-1,Sunset Lake - 1,39.5_-75.2,2024-08-22,42.34,Danger,3,0.82,0.878
+NJDEP_BFBM-NJW04459-120-1,Sunset Lake - 1,39.5_-75.2,2024-11-06,24.46,Warning,2,0.625,0.202
+NJDEP_BFBM-NJW04459-120-2,Sunset Lake - 2,39.4_-75.2,2024-06-05,13.99,Watch,3,0.618,0.399
+NJDEP_BFBM-NJW04459-120-2,Sunset Lake - 2,39.4_-75.2,2024-08-22,57.78,Danger,3,0.684,0.789
+NJDEP_BFBM-NJW04459-120-2,Sunset Lake - 2,39.4_-75.2,2024-11-06,38.27,Warning,3,0.828,0.467
+NJDEP_BFBM-NJW04459-120-3,Sunset Lake - 3,39.4_-75.2,2024-06-05,23.36,Warning,1,0.336,0.137
+NJDEP_BFBM-NJW04459-120-3,Sunset Lake - 3,39.4_-75.2,2024-08-22,66.37,Danger,3,0.885,0.773
+NJDEP_BFBM-NJW04459-120-3,Sunset Lake - 3,39.4_-75.2,2024-11-06,36.69,Warning,3,0.851,0.486
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2023-05-04,1.71,Safe,0,0.013,0.0
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2023-06-29,2.4,Safe,0,0.072,0.006
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2023-09-27,6.21,Safe,0,0.056,0.085
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2024-04-09,0.38,Safe,0,0.123,0.126
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2024-06-04,3.38,Safe,1,0.244,0.052
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2024-08-22,7.88,Safe,1,0.334,0.066
+NJDEP_BFBM-NJW04459-123-1,Stephen Lake-1,39.4_-74.7,2024-10-15,3.49,Safe,3,0.404,0.401
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2015-07-09,16.75,Watch,1,0.34,0.225
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2015-08-20,24.73,Warning,2,0.517,0.18
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2015-10-15,13.11,Watch,2,0.645,0.093
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2016-04-20,2.39,Safe,0,0.135,0.071
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2016-05-19,8.61,Safe,0,0.002,0.0
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2016-10-20,6.96,Safe,0,0.162,0.145
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2017-04-18,3.03,Safe,0,0.148,0.059
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2017-05-16,9.59,Safe,0,0.032,0.02
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2017-10-16,9.78,Safe,1,0.211,0.112
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2018-04-25,1.81,Safe,0,0.07,0.005
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2018-06-21,9.24,Safe,1,0.285,0.078
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2018-08-06,6.21,Safe,1,0.23,0.056
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2018-10-22,4.23,Safe,0,0.086,0.059
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2019-05-16,3.3,Safe,1,0.335,0.161
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2019-08-21,7.1,Safe,1,0.284,0.112
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2019-09-25,23.1,Warning,1,0.246,0.084
+NJDEP_BFBM-NJW04459-134-1,Silver Lake - 1,41.1_-74.5,2019-10-28,5.0,Safe,2,0.618,0.121
+NJDEP_BFBM-NJW04459-134-2,Silver Lake-2,41.1_-74.5,2022-08-03,22.9,Warning,3,0.529,0.418
+NJDEP_BFBM-NJW04459-134-2,Silver Lake-2,41.1_-74.5,2023-07-27,11.22,Watch,1,0.286,0.239
+NJDEP_BFBM-NJW04459-150-1,Pancoast Mill Pond - 1,39.5_-74.9,2020-10-15,2.4,Safe,0,0.018,0.0
+NJDEP_BFBM-NJW04459-150-1,Pancoast Mill Pond - 1,39.5_-74.9,2021-05-28,10.7,Watch,0,0.034,0.012
+NJDEP_BFBM-NJW04459-150-1,Pancoast Mill Pond - 1,39.5_-74.9,2021-06-24,2.8,Safe,0,0.172,0.104
+NJDEP_BFBM-NJW04459-150-1,Pancoast Mill Pond - 1,39.5_-74.9,2021-07-30,2.7,Safe,1,0.223,0.159
+NJDEP_BFBM-NJW04459-150-1,Pancoast Mill Pond - 1,39.5_-74.9,2021-10-07,1.7,Safe,0,0.197,0.075
+NJDEP_BFBM-NJW04459-150-1,Pancoast Mill Pond - 1,39.5_-74.9,2021-11-30,2.3,Safe,0,0.094,0.026
+NJDEP_BFBM-NJW04459-150-2,Pancoast Mill Pond - 2,39.5_-74.9,2020-10-15,3.4,Safe,0,0.023,0.003
+NJDEP_BFBM-NJW04459-150-2,Pancoast Mill Pond - 2,39.5_-74.9,2021-05-28,6.8,Safe,0,0.072,0.014
+NJDEP_BFBM-NJW04459-150-2,Pancoast Mill Pond - 2,39.5_-74.9,2021-06-24,5.2,Safe,0,0.18,0.089
+NJDEP_BFBM-NJW04459-150-2,Pancoast Mill Pond - 2,39.5_-74.9,2021-07-30,11.8,Watch,1,0.349,0.144
+NJDEP_BFBM-NJW04459-150-2,Pancoast Mill Pond - 2,39.5_-74.9,2021-10-07,8.7,Safe,1,0.366,0.285
+NJDEP_BFBM-NJW04459-150-2,Pancoast Mill Pond - 2,39.5_-74.9,2021-11-30,3.4,Safe,0,0.152,0.096
+NJDEP_BFBM-NJW04459-189-1,Sheppard Pond - 1,41.1_-74.2,2019-06-17,5.3,Safe,0,0.138,0.027
+NJDEP_BFBM-NJW04459-189-1,Sheppard Pond - 1,41.1_-74.2,2019-08-20,17.3,Watch,1,0.316,0.097
+NJDEP_BFBM-NJW04459-189-1,Sheppard Pond - 1,41.1_-74.2,2019-10-02,30.8,Warning,2,0.56,0.081
+NJDEP_BFBM-NJW04459-189-2,Sheppard Pond - 2,41.1_-74.2,2019-06-17,4.8,Safe,0,0.134,0.027
+NJDEP_BFBM-NJW04459-189-2,Sheppard Pond - 2,41.1_-74.2,2019-08-20,16.1,Watch,1,0.301,0.101
+NJDEP_BFBM-NJW04459-189-2,Sheppard Pond - 2,41.1_-74.2,2019-10-02,32.1,Warning,2,0.53,0.139
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2015-07-14,13.24,Watch,0,0.084,0.01
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2015-09-10,6.03,Safe,2,0.435,0.234
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2015-10-19,10.52,Watch,0,0.024,0.044
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2016-04-06,7.48,Safe,0,0.179,0.078
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2016-05-05,5.11,Safe,0,0.069,0.053
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2016-10-06,6.19,Safe,0,0.088,0.017
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2017-04-24,6.22,Safe,0,0.131,0.019
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2017-05-30,4.94,Safe,0,0.037,0.008
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2017-10-03,6.59,Safe,0,0.163,0.049
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2018-05-01,6.56,Safe,1,0.21,0.071
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2018-07-02,10.83,Watch,1,0.327,0.169
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2018-08-22,24.63,Warning,1,0.248,0.039
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2018-10-25,5.87,Safe,1,0.332,0.254
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2019-05-21,2.6,Safe,1,0.276,0.088
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2019-08-29,19.0,Watch,0,0.15,0.021
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2019-09-24,12.4,Watch,2,0.842,0.154
+NJDEP_BFBM-NJW04459-233-1,Watchu Pond-1,40.9_-74.8,2019-10-22,14.6,Watch,0,0.16,0.072
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2015-07-14,7.52,Safe,0,0.076,0.01
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2015-09-10,6.72,Safe,2,0.431,0.262
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2015-10-19,3.53,Safe,0,0.044,0.044
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2016-04-06,7.06,Safe,0,0.099,0.025
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2016-05-05,5.39,Safe,0,0.066,0.023
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2016-10-06,4.57,Safe,0,0.074,0.025
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2017-04-24,5.55,Safe,0,0.129,0.019
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2017-05-30,5.41,Safe,0,0.037,0.013
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2017-10-03,16.86,Watch,0,0.167,0.061
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2018-05-01,3.26,Safe,1,0.321,0.105
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2018-07-02,47.28,Danger,1,0.278,0.136
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2018-08-22,9.4,Safe,3,0.591,0.608
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2018-10-25,1.97,Safe,0,0.074,0.023
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2019-05-21,2.4,Safe,1,0.23,0.067
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2019-08-29,9.6,Safe,0,0.166,0.021
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2019-09-24,8.3,Safe,1,0.253,0.045
+NJDEP_BFBM-NJW04459-233-2,Watchu Pond-2,40.9_-74.8,2019-10-22,10.1,Watch,0,0.033,0.023
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2015-07-14,6.85,Safe,1,0.219,0.113
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2015-09-10,3.97,Safe,2,0.402,0.232
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2015-10-19,4.99,Safe,0,0.022,0.032
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2016-04-06,10.53,Watch,0,0.141,0.063
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2016-05-05,8.45,Safe,0,0.143,0.021
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2016-10-06,3.94,Safe,0,0.117,0.044
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2017-04-24,10.96,Watch,0,0.144,0.015
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2017-05-30,7.59,Safe,1,0.244,0.023
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2017-10-03,8.75,Safe,0,0.171,0.135
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2018-05-01,4.67,Safe,1,0.248,0.109
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2018-07-02,187.35,Danger,1,0.276,0.14
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2018-08-22,27.67,Warning,3,0.568,0.569
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2018-10-25,5.44,Safe,1,0.348,0.244
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2019-05-21,45.5,Danger,1,0.289,0.114
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2019-08-29,4.5,Safe,3,0.741,0.625
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2019-09-24,3.3,Safe,0,0.194,0.014
+NJDEP_BFBM-NJW04459-233-3,Watchu Pond-3,40.9_-74.8,2019-10-22,2.7,Safe,0,0.01,0.009
+NJDEP_BFBM-NJW04459-233-4,Watchu Pond-4,40.9_-74.8,2022-07-27,9.4,Safe,3,0.64,0.531
+NJDEP_BFBM-NJW04459-233-4,Watchu Pond-4,40.9_-74.8,2023-07-26,16.15,Watch,0,0.183,0.054
+NJDEP_BFBM-NJW04459-248-1,Bargaintown Pond - 1,39.4_-74.6,2020-10-08,2.7,Safe,0,0.11,0.038
+NJDEP_BFBM-NJW04459-248-1,Bargaintown Pond - 1,39.4_-74.6,2021-04-28,1.8,Safe,0,0.039,0.042
+NJDEP_BFBM-NJW04459-248-1,Bargaintown Pond - 1,39.4_-74.6,2021-06-08,44.2,Danger,0,0.095,0.028
+NJDEP_BFBM-NJW04459-248-1,Bargaintown Pond - 1,39.4_-74.6,2021-07-20,15.3,Watch,3,0.6,0.386
+NJDEP_BFBM-NJW04459-248-1,Bargaintown Pond - 1,39.4_-74.6,2021-09-16,7.9,Safe,2,0.427,0.271
+NJDEP_BFBM-NJW04459-248-1,Bargaintown Pond - 1,39.4_-74.6,2021-11-03,1.5,Safe,0,0.067,0.036
+NJDEP_BFBM-NJW04459-248-2,Bargaintown Pond - 2,39.4_-74.6,2020-10-08,6.8,Safe,0,0.035,0.009
+NJDEP_BFBM-NJW04459-248-2,Bargaintown Pond - 2,39.4_-74.6,2021-04-28,4.5,Safe,0,0.045,0.052
+NJDEP_BFBM-NJW04459-248-2,Bargaintown Pond - 2,39.4_-74.6,2021-06-08,6.6,Safe,0,0.162,0.03
+NJDEP_BFBM-NJW04459-248-2,Bargaintown Pond - 2,39.4_-74.6,2021-07-20,3.0,Safe,1,0.242,0.074
+NJDEP_BFBM-NJW04459-248-2,Bargaintown Pond - 2,39.4_-74.6,2021-09-16,2.3,Safe,1,0.317,0.234
+NJDEP_BFBM-NJW04459-248-2,Bargaintown Pond - 2,39.4_-74.6,2021-11-03,4.1,Safe,0,0.03,0.017
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2017-08-15,22.86,Warning,2,0.442,0.178
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2017-10-10,18.13,Watch,2,0.767,0.255
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2018-04-19,3.76,Safe,0,0.172,0.116
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2018-07-09,9.77,Safe,1,0.223,0.081
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2018-09-18,10.89,Watch,1,0.291,0.068
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2023-06-15,4.12,Safe,1,0.212,0.109
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2023-09-12,9.43,Safe,1,0.233,0.115
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2023-11-02,8.89,Safe,0,0.192,0.059
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2024-05-01,4.64,Safe,0,0.07,0.152
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2024-06-26,7.68,Safe,1,0.231,0.087
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2024-09-19,4.07,Safe,1,0.278,0.108
+NJDEP_BFBM-NJW04459-255-1,Lake Tranquility-1,41.0_-74.8,2024-11-19,2.18,Safe,0,0.034,0.075
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2017-08-15,21.14,Warning,2,0.401,0.144
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2017-10-10,14.45,Watch,2,0.71,0.225
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2018-04-19,3.16,Safe,0,0.112,0.107
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2018-07-09,7.5,Safe,1,0.201,0.067
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2018-09-18,14.24,Watch,1,0.268,0.079
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2023-06-15,5.71,Safe,0,0.162,0.029
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2023-09-12,9.28,Safe,1,0.223,0.134
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2023-11-02,10.38,Watch,0,0.192,0.059
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2024-05-01,7.69,Safe,0,0.073,0.138
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2024-06-26,7.15,Safe,1,0.281,0.095
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2024-09-19,4.38,Safe,1,0.285,0.096
+NJDEP_BFBM-NJW04459-255-2,Lake Tranquility-2,41.0_-74.8,2024-11-19,1.92,Safe,0,0.04,0.075
+NJDEP_BFBM-NJW04459-265-1,Skyline Lakes -1,41.1_-74.3,2022-07-07,24.3,Warning,1,0.309,0.155
+NJDEP_BFBM-NJW04459-265-1,Skyline Lakes -1,41.1_-74.3,2022-09-01,27.5,Warning,3,0.837,0.762
+NJDEP_BFBM-NJW04459-265-1,Skyline Lakes -1,41.1_-74.3,2022-11-02,34.7,Warning,2,0.489,0.174
+NJDEP_BFBM-NJW04459-265-2,Skyline Lakes - 2,41.1_-74.3,2022-07-07,30.7,Warning,3,0.49,0.302
+NJDEP_BFBM-NJW04459-265-2,Skyline Lakes - 2,41.1_-74.3,2022-09-01,16.4,Watch,3,0.843,0.863
+NJDEP_BFBM-NJW04459-265-2,Skyline Lakes - 2,41.1_-74.3,2022-11-02,47.1,Danger,1,0.311,0.089
+NJDEP_BFBM-NJW04459-271-1,Wawayanda Lake - 1,41.2_-74.4,2017-08-28,7.01,Safe,3,0.598,0.399
+NJDEP_BFBM-NJW04459-271-1,Wawayanda Lake - 1,41.2_-74.4,2017-10-30,6.62,Safe,0,0.16,0.052
+NJDEP_BFBM-NJW04459-271-1,Wawayanda Lake - 1,41.2_-74.4,2018-05-31,3.97,Safe,1,0.246,0.16
+NJDEP_BFBM-NJW04459-271-1,Wawayanda Lake - 1,41.2_-74.4,2018-08-16,8.42,Safe,1,0.253,0.072
+NJDEP_BFBM-NJW04459-271-1,Wawayanda Lake - 1,41.2_-74.4,2018-10-04,8.96,Safe,0,0.149,0.084
+NJDEP_BFBM-NJW04459-271-2,Wawayanda Lake - 2,41.2_-74.4,2017-08-28,8.13,Safe,2,0.635,0.274
+NJDEP_BFBM-NJW04459-271-2,Wawayanda Lake - 2,41.2_-74.4,2017-10-30,6.01,Safe,0,0.146,0.039
+NJDEP_BFBM-NJW04459-271-2,Wawayanda Lake - 2,41.2_-74.4,2018-05-31,6.7,Safe,0,0.157,0.043
+NJDEP_BFBM-NJW04459-271-2,Wawayanda Lake - 2,41.2_-74.4,2018-08-16,6.57,Safe,1,0.238,0.091
+NJDEP_BFBM-NJW04459-271-2,Wawayanda Lake - 2,41.2_-74.4,2018-10-04,7.06,Safe,0,0.125,0.044
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2022-06-29,46.9,Danger,3,0.871,0.774
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2022-09-13,100.7,Danger,3,0.892,0.949
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2022-11-15,66.8,Danger,3,0.987,0.427
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2023-03-21,15.61,Watch,3,0.389,0.364
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2023-05-17,48.25,Danger,3,0.6,0.471
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2023-07-19,41.19,Danger,1,0.304,0.243
+NJDEP_BFBM-NJW04459-294-1,Carnegie Lake-1,40.4_-74.6,2023-09-26,4.82,Safe,2,0.62,0.086
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2022-06-29,51.2,Danger,3,0.838,0.849
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2022-09-13,105.6,Danger,3,0.907,0.94
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2022-11-15,62.2,Danger,3,0.984,0.427
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2023-03-21,11.39,Watch,3,0.391,0.37
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2023-05-17,50.52,Danger,3,0.711,0.64
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2023-07-19,10.02,Watch,1,0.296,0.237
+NJDEP_BFBM-NJW04459-294-2,Carnegie Lake-2,40.4_-74.6,2023-09-26,3.7,Safe,0,0.052,0.015
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2022-06-29,40.4,Danger,3,0.718,0.465
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2022-09-13,88.1,Danger,3,0.884,0.841
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2022-11-15,33.7,Warning,3,0.978,0.985
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2023-03-21,4.91,Safe,1,0.35,0.224
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2023-05-17,34.89,Warning,1,0.28,0.242
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2023-07-19,8.81,Safe,3,0.601,0.355
+NJDEP_BFBM-NJW04459-294-3,Carnegie Lake-3,40.3_-74.6,2023-09-26,4.18,Safe,0,0.035,0.004
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2022-06-29,60.7,Danger,1,0.309,0.101
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2022-09-13,97.3,Danger,3,0.945,0.948
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2022-11-15,26.0,Warning,3,0.992,0.991
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2023-03-21,7.78,Safe,1,0.34,0.233
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2023-05-17,59.13,Danger,3,0.375,0.379
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2023-07-19,12.17,Watch,3,0.692,0.744
+NJDEP_BFBM-NJW04459-294-4,Carnegie Lake-4,40.3_-74.6,2023-09-26,14.45,Watch,0,0.098,0.064
+NJDEP_BFBM-NJW04459-295-1,White Lake-1,41.0_-74.9,2017-07-17,3.93,Safe,1,0.24,0.178
+NJDEP_BFBM-NJW04459-295-1,White Lake-1,41.0_-74.9,2017-09-18,1.63,Safe,2,0.437,0.151
+NJDEP_BFBM-NJW04459-295-1,White Lake-1,41.0_-74.9,2018-04-30,5.17,Safe,0,0.088,0.133
+NJDEP_BFBM-NJW04459-295-1,White Lake-1,41.0_-74.9,2018-07-13,1.65,Safe,2,0.43,0.235
+NJDEP_BFBM-NJW04459-295-1,White Lake-1,41.0_-74.9,2018-10-01,5.22,Safe,0,0.095,0.043
+NJDEP_BFBM-NJW04459-295-2,White Lake-2,41.0_-74.9,2017-07-17,3.1,Safe,1,0.224,0.141
+NJDEP_BFBM-NJW04459-295-2,White Lake-2,41.0_-74.9,2017-09-18,1.81,Safe,1,0.338,0.114
+NJDEP_BFBM-NJW04459-295-2,White Lake-2,41.0_-74.9,2018-04-30,5.03,Safe,0,0.078,0.126
+NJDEP_BFBM-NJW04459-295-2,White Lake-2,41.0_-74.9,2018-07-13,2.53,Safe,2,0.421,0.164
+NJDEP_BFBM-NJW04459-295-2,White Lake-2,41.0_-74.9,2018-10-01,3.92,Safe,0,0.094,0.035
+NJDEP_BFBM-NJW04459-322-2,Mercer County Park Lake-2,40.3_-74.7,2017-06-14,18.65,Watch,3,0.799,0.484
+NJDEP_BFBM-NJW04459-322-2,Mercer County Park Lake-2,40.3_-74.7,2017-09-05,51.97,Danger,2,0.54,0.255
+NJDEP_BFBM-NJW04459-322-2,Mercer County Park Lake-2,40.3_-74.7,2018-04-05,15.71,Watch,2,0.458,0.106
+NJDEP_BFBM-NJW04459-322-2,Mercer County Park Lake-2,40.3_-74.7,2018-06-08,37.38,Warning,3,0.572,0.593
+NJDEP_BFBM-NJW04459-322-2,Mercer County Park Lake-2,40.3_-74.7,2018-09-10,53.88,Danger,3,0.68,0.686
+NJDEP_BFBM-NJW04459-322-3,Mercer County Park Lake-3,40.3_-74.7,2017-06-14,15.36,Watch,3,0.793,0.463
+NJDEP_BFBM-NJW04459-322-3,Mercer County Park Lake-3,40.3_-74.7,2017-09-05,47.24,Danger,1,0.254,0.191
+NJDEP_BFBM-NJW04459-322-3,Mercer County Park Lake-3,40.3_-74.7,2018-04-05,16.66,Watch,2,0.496,0.103
+NJDEP_BFBM-NJW04459-322-3,Mercer County Park Lake-3,40.3_-74.7,2018-06-08,24.03,Warning,3,0.775,0.621
+NJDEP_BFBM-NJW04459-322-3,Mercer County Park Lake-3,40.3_-74.7,2018-09-10,53.74,Danger,3,0.678,0.618
+NJDEP_BFBM-NJW04459-322-4,Mercer County Park Lake-4,40.3_-74.6,2017-06-14,28.45,Warning,2,0.481,0.217
+NJDEP_BFBM-NJW04459-322-4,Mercer County Park Lake-4,40.3_-74.6,2017-09-05,46.11,Danger,3,0.83,0.574
+NJDEP_BFBM-NJW04459-322-4,Mercer County Park Lake-4,40.3_-74.6,2018-04-05,18.42,Watch,0,0.181,0.143
+NJDEP_BFBM-NJW04459-322-4,Mercer County Park Lake-4,40.3_-74.6,2018-06-08,49.77,Danger,2,0.841,0.26
+NJDEP_BFBM-NJW04459-322-4,Mercer County Park Lake-4,40.3_-74.6,2018-09-10,48.62,Danger,3,0.899,0.739
+NJDEP_BFBM-NJW04459-322-5,Mercer County Park Lake-5,40.3_-74.6,2017-06-14,42.15,Danger,2,0.583,0.267
+NJDEP_BFBM-NJW04459-322-5,Mercer County Park Lake-5,40.3_-74.6,2017-09-05,41.46,Danger,3,0.819,0.477
+NJDEP_BFBM-NJW04459-322-5,Mercer County Park Lake-5,40.3_-74.6,2018-04-05,20.96,Warning,0,0.172,0.177
+NJDEP_BFBM-NJW04459-322-5,Mercer County Park Lake-5,40.3_-74.6,2018-06-08,48.23,Danger,2,0.854,0.255
+NJDEP_BFBM-NJW04459-322-5,Mercer County Park Lake-5,40.3_-74.6,2018-09-10,45.39,Danger,3,0.889,0.72
+NJDEP_BFBM-NJW04459-329-1,Lake Pemberton-1,40.0_-74.7,2015-08-11,56.72,Danger,3,0.785,0.59
+NJDEP_BFBM-NJW04459-329-1,Lake Pemberton-1,40.0_-74.7,2015-10-20,39.36,Warning,3,0.863,0.559
+NJDEP_BFBM-NJW04459-329-1,Lake Pemberton-1,40.0_-74.7,2016-04-19,22.86,Warning,3,0.51,0.325
+NJDEP_BFBM-NJW04459-329-1,Lake Pemberton-1,40.0_-74.7,2016-06-29,112.63,Danger,3,0.649,0.484
+NJDEP_BFBM-NJW04459-329-1,Lake Pemberton-1,40.0_-74.7,2016-09-01,33.39,Warning,3,0.792,0.734
+NJDEP_BFBM-NJW04459-329-2,Lake Pemberton-2,40.0_-74.7,2015-08-11,62.59,Danger,3,0.761,0.572
+NJDEP_BFBM-NJW04459-329-2,Lake Pemberton-2,40.0_-74.7,2015-10-20,52.98,Danger,3,0.874,0.547
+NJDEP_BFBM-NJW04459-329-2,Lake Pemberton-2,40.0_-74.7,2016-04-19,23.05,Warning,3,0.519,0.438
+NJDEP_BFBM-NJW04459-329-2,Lake Pemberton-2,40.0_-74.7,2016-06-29,114.7,Danger,3,0.659,0.485
+NJDEP_BFBM-NJW04459-329-2,Lake Pemberton-2,40.0_-74.7,2016-09-01,23.92,Warning,3,0.805,0.74
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2015-08-03,5.99,Safe,1,0.359,0.094
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2015-10-07,3.39,Safe,0,0.053,0.02
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2015-10-29,4.41,Safe,0,0.016,0.021
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2016-04-21,8.28,Safe,0,0.101,0.035
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2016-05-25,10.21,Watch,0,0.019,0.007
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2016-10-26,5.71,Safe,1,0.216,0.05
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2017-04-20,5.98,Safe,0,0.101,0.043
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2017-05-23,18.57,Watch,0,0.083,0.045
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2017-10-25,4.44,Safe,1,0.321,0.178
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2018-05-29,11.15,Watch,1,0.272,0.123
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2018-07-19,2.54,Safe,2,0.589,0.222
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2018-09-13,11.28,Watch,0,0.11,0.009
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2018-10-29,5.6,Safe,0,0.127,0.023
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2019-05-30,13.4,Watch,0,0.184,0.174
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2019-08-26,5.1,Safe,3,0.369,0.408
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2019-09-25,5.2,Safe,0,0.17,0.037
+NJDEP_BFBM-NJW04459-339-1,Mashipacong Pond-1,41.3_-74.7,2019-10-23,9.4,Safe,0,0.029,0.019
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2015-08-03,5.43,Safe,3,0.418,0.318
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2015-10-07,1.68,Safe,0,0.061,0.045
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2015-10-29,3.43,Safe,0,0.016,0.024
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2016-04-21,7.35,Safe,0,0.095,0.028
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2016-05-25,13.72,Watch,0,0.016,0.024
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2016-10-26,5.59,Safe,1,0.22,0.105
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2017-04-20,5.48,Safe,0,0.106,0.062
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2017-05-23,19.63,Watch,0,0.088,0.044
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2017-10-25,3.48,Safe,1,0.372,0.156
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2018-05-29,14.52,Watch,1,0.294,0.082
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2018-07-19,2.17,Safe,3,0.633,0.528
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2018-09-13,7.77,Safe,0,0.118,0.009
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2018-10-29,4.92,Safe,0,0.052,0.011
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2019-05-30,37.1,Warning,0,0.198,0.152
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2019-08-26,5.4,Safe,3,0.787,0.676
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2019-09-25,4.1,Safe,0,0.167,0.033
+NJDEP_BFBM-NJW04459-339-2,Mashipacong Pond-2,41.3_-74.7,2019-10-23,9.6,Safe,0,0.029,0.016
+NJDEP_BFBM-NJW04459-339-3,Mashipacong Pond-3,41.3_-74.7,2022-04-04,7.7,Safe,0,0.093,0.122
+NJDEP_BFBM-NJW04459-339-3,Mashipacong Pond-3,41.3_-74.7,2022-07-28,5.1,Safe,1,0.253,0.155
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2015-07-28,7.59,Safe,0,0.158,0.081
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2015-10-01,3.56,Safe,0,0.191,0.157
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2015-10-26,1.74,Safe,0,0.048,0.014
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2016-04-04,4.11,Safe,0,0.09,0.06
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2016-05-02,0.63,Safe,0,0.035,0.013
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2016-10-04,1.52,Safe,0,0.117,0.035
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2017-04-03,0.82,Safe,0,0.042,0.027
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2017-05-09,0.69,Safe,0,0.028,0.015
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2017-10-26,2.56,Safe,0,0.116,0.02
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2018-04-12,1.93,Safe,0,0.089,0.031
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2018-06-25,1.71,Safe,1,0.317,0.127
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2018-08-13,3.22,Safe,1,0.388,0.156
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2018-10-09,1.92,Safe,1,0.312,0.049
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2019-04-24,1.0,Safe,1,0.209,0.041
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2019-07-09,84.1,Danger,0,0.163,0.148
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2019-09-12,2.8,Safe,3,0.898,0.841
+NJDEP_BFBM-NJW04459-352-1,Hands Millpond-1,39.2_-74.9,2019-10-17,4.4,Safe,0,0.082,0.025
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2015-07-28,1.65,Safe,3,0.394,0.321
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2015-10-01,8.54,Safe,0,0.19,0.138
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2015-10-26,0.97,Safe,0,0.082,0.027
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2016-04-04,1.15,Safe,0,0.083,0.057
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2016-05-02,7.33,Safe,0,0.033,0.017
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2016-10-04,0.59,Safe,0,0.183,0.061
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2017-04-03,0.84,Safe,0,0.042,0.035
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2017-05-09,0.83,Safe,0,0.023,0.015
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2017-10-26,1.27,Safe,0,0.099,0.017
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2018-04-12,0.35,Safe,0,0.053,0.035
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2018-06-25,2.3,Safe,1,0.241,0.131
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2018-08-13,1.4,Safe,2,0.453,0.166
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2018-10-09,1.82,Safe,1,0.352,0.091
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2019-04-24,2.3,Safe,1,0.209,0.048
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2019-07-09,5.5,Safe,1,0.308,0.153
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2019-09-12,4.2,Safe,1,0.332,0.174
+NJDEP_BFBM-NJW04459-352-2,Hands Millpond-2,39.2_-74.9,2019-10-17,4.0,Safe,0,0.063,0.03
+NJDEP_BFBM-NJW04459-352-3,Hands Mill Pond-3,39.2_-74.9,2023-07-27,2.65,Safe,1,0.232,0.127
+NJDEP_BFBM-NJW04459-352-3,Hands Mill Pond-3,39.2_-74.9,2024-07-23,5.83,Safe,1,0.232,0.169
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2022-05-24,3.8,Safe,0,0.131,0.038
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2022-08-04,3.8,Safe,3,0.476,0.357
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2022-10-05,2.2,Safe,0,0.003,0.004
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2023-04-18,7.54,Safe,0,0.078,0.059
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2023-07-05,6.75,Safe,1,0.295,0.119
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2023-09-14,2.25,Safe,0,0.2,0.118
+NJDEP_BFBM-NJW04459-374-1,New Market Pond-1,40.6_-74.4,2023-11-09,13.03,Watch,0,0.105,0.022
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2022-05-24,7.7,Safe,0,0.124,0.008
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2022-08-04,5.4,Safe,3,0.635,0.494
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2022-10-05,2.0,Safe,0,0.012,0.0
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2023-04-18,9.57,Safe,0,0.101,0.022
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2023-07-05,7.44,Safe,2,0.446,0.051
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2023-09-14,1.62,Safe,1,0.285,0.17
+NJDEP_BFBM-NJW04459-374-2,New Market Pond-2,40.6_-74.5,2023-11-09,9.13,Safe,0,0.112,0.044
+NJDEP_BFBM-NJW04459-378-1,Almonesson Lake - 1,39.8_-75.1,2024-06-26,30.48,Warning,3,0.902,0.841
+NJDEP_BFBM-NJW04459-378-1,Almonesson Lake - 1,39.8_-75.1,2024-09-24,50.55,Danger,3,0.62,0.488
+NJDEP_BFBM-NJW04459-378-1,Almonesson Lake - 1,39.8_-75.1,2024-11-21,46.47,Danger,3,0.87,0.661
+NJDEP_BFBM-NJW04459-378-2,Almonesson Lake - 2,39.8_-75.1,2024-06-26,23.71,Warning,3,0.902,0.856
+NJDEP_BFBM-NJW04459-378-2,Almonesson Lake - 2,39.8_-75.1,2024-09-24,50.13,Danger,3,0.63,0.477
+NJDEP_BFBM-NJW04459-378-2,Almonesson Lake - 2,39.8_-75.1,2024-11-21,101.8,Danger,3,0.865,0.649
+NJDEP_BFBM-NJW04459-378-3,Almonesson Lake - 3,39.8_-75.1,2024-06-26,21.31,Warning,3,0.896,0.876
+NJDEP_BFBM-NJW04459-378-3,Almonesson Lake - 3,39.8_-75.1,2024-09-24,26.08,Warning,3,0.549,0.383
+NJDEP_BFBM-NJW04459-378-3,Almonesson Lake - 3,39.8_-75.1,2024-11-21,101.5,Danger,2,0.621,0.294
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2023-06-27,8.82,Safe,0,0.196,0.02
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2023-09-13,5.81,Safe,3,0.493,0.382
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2023-11-14,11.7,Watch,0,0.097,0.067
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2024-03-27,6.51,Safe,0,0.147,0.06
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2024-05-29,1.86,Safe,1,0.235,0.105
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2024-07-31,6.07,Safe,0,0.175,0.072
+NJDEP_BFBM-NJW04459-383-1,Woodland Township Lake-1,41.0_-74.3,2024-10-10,11.52,Watch,0,0.107,0.042
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2023-06-27,8.01,Safe,0,0.195,0.023
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2023-09-13,8.29,Safe,3,0.442,0.4
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2023-11-14,14.12,Watch,0,0.126,0.092
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2024-03-27,6.28,Safe,0,0.156,0.065
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2024-05-29,2.11,Safe,1,0.224,0.1
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2024-07-31,6.38,Safe,1,0.242,0.08
+NJDEP_BFBM-NJW04459-383-2,Woodland Township Lake-2,41.0_-74.3,2024-10-10,10.23,Watch,0,0.102,0.042
+NJDEP_BFBM-NJW04459-413-1,Lake Kemah-1,41.1_-74.8,2022-07-12,12.1,Watch,3,0.674,0.345
+NJDEP_BFBM-NJW04459-413-1,Lake Kemah-1,41.1_-74.8,2022-09-20,40.5,Danger,1,0.367,0.146
+NJDEP_BFBM-NJW04459-413-1,Lake Kemah-1,41.1_-74.8,2022-11-22,17.2,Watch,2,0.467,0.299
+NJDEP_BFBM-NJW04459-413-2,Lake Kemah-2,41.1_-74.8,2022-07-12,10.4,Watch,3,0.688,0.351
+NJDEP_BFBM-NJW04459-413-2,Lake Kemah-2,41.1_-74.8,2022-09-20,34.2,Warning,1,0.328,0.146
+NJDEP_BFBM-NJW04459-413-2,Lake Kemah-2,41.1_-74.8,2022-11-22,16.5,Watch,3,0.421,0.302
+NJDEP_BFBM-NJW04459-413-3,Lake Kemah-3,41.1_-74.8,2022-07-12,8.6,Safe,3,0.524,0.305
+NJDEP_BFBM-NJW04459-413-3,Lake Kemah-3,41.1_-74.8,2022-09-20,32.1,Warning,1,0.313,0.146
+NJDEP_BFBM-NJW04459-413-3,Lake Kemah-3,41.1_-74.8,2022-11-22,16.8,Watch,2,0.433,0.296
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2017-06-26,14.35,Watch,3,0.269,0.336
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2017-08-04,13.39,Watch,3,0.464,0.367
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2017-11-01,17.28,Watch,1,0.218,0.055
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2018-05-23,9.21,Safe,1,0.319,0.116
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2018-06-28,8.15,Safe,2,0.45,0.177
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2018-07-26,7.575,Safe,1,0.261,0.052
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2018-08-21,10.87,Watch,1,0.31,0.227
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2018-09-11,14.695,Watch,2,0.41,0.192
+NJDEP_BFBM-NJW04459-426-2,Swartswood Lake-2,41.1_-74.8,2018-10-23,18.655,Watch,1,0.285,0.104
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2017-06-26,12.54,Watch,3,0.282,0.355
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2017-08-04,9.26,Safe,2,0.446,0.247
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2017-11-01,17.1,Watch,0,0.09,0.03
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2018-05-23,9.655,Safe,1,0.325,0.108
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2018-06-28,7.115,Safe,2,0.437,0.187
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2018-07-26,6.515000000000001,Safe,1,0.251,0.074
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2018-08-21,11.215,Watch,0,0.187,0.157
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2018-09-11,14.07,Watch,1,0.383,0.166
+NJDEP_BFBM-NJW04459-426-3,Swartswood Lake-3,41.1_-74.8,2018-10-23,16.035,Watch,1,0.239,0.097
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2017-06-26,10.3,Watch,1,0.259,0.299
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2017-08-04,9.98,Safe,2,0.425,0.179
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2017-11-01,15.91,Watch,0,0.108,0.044
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2018-05-23,8.935,Safe,1,0.245,0.098
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2018-06-28,8.645,Safe,2,0.475,0.191
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2018-07-26,10.0,Watch,1,0.282,0.05
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2018-08-21,16.075000000000003,Watch,1,0.378,0.205
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2018-09-11,14.25,Watch,2,0.478,0.237
+NJDEP_BFBM-NJW04459-426-4,Swartswood Lake-4,41.1_-74.8,2018-10-23,14.255,Watch,1,0.254,0.104
+NJDEP_BFBM-NJW04459-426-5,Swartswood Lake-5,41.1_-74.8,2018-05-23,8.0,Safe,0,0.049,0.039
+NJDEP_BFBM-NJW04459-426-5,Swartswood Lake-5,41.1_-74.8,2018-06-28,2.69,Safe,2,0.402,0.152
+NJDEP_BFBM-NJW04459-426-5,Swartswood Lake-5,41.1_-74.8,2018-07-26,4.19,Safe,0,0.198,0.054
+NJDEP_BFBM-NJW04459-426-5,Swartswood Lake-5,41.1_-74.8,2018-08-21,2.24,Safe,0,0.161,0.181
+NJDEP_BFBM-NJW04459-426-5,Swartswood Lake-5,41.1_-74.8,2018-09-11,9.78,Safe,0,0.124,0.11
+NJDEP_BFBM-NJW04459-426-5,Swartswood Lake-5,41.1_-74.8,2018-10-23,16.89,Watch,0,0.144,0.019
+NJDEP_BFBM-NJW04459-426-6,Swartswood Lake-6,41.1_-74.8,2018-05-23,9.475,Safe,0,0.11,0.062
+NJDEP_BFBM-NJW04459-426-6,Swartswood Lake-6,41.1_-74.8,2018-06-28,7.18,Safe,2,0.443,0.194
+NJDEP_BFBM-NJW04459-426-6,Swartswood Lake-6,41.1_-74.8,2018-07-26,8.504999999999999,Safe,1,0.222,0.074
+NJDEP_BFBM-NJW04459-426-6,Swartswood Lake-6,41.1_-74.8,2018-08-21,12.33,Watch,1,0.224,0.221
+NJDEP_BFBM-NJW04459-426-6,Swartswood Lake-6,41.1_-74.8,2018-09-11,13.885,Watch,1,0.296,0.153
+NJDEP_BFBM-NJW04459-426-6,Swartswood Lake-6,41.1_-74.8,2018-10-23,16.225,Watch,1,0.227,0.099
+NJDEP_BFBM-NJW04459-426-7,Swartswood Lake-7,41.1_-74.8,2018-05-23,7.68,Safe,0,0.059,0.047
+NJDEP_BFBM-NJW04459-426-7,Swartswood Lake-7,41.1_-74.8,2018-06-28,7.7,Safe,2,0.411,0.165
+NJDEP_BFBM-NJW04459-426-7,Swartswood Lake-7,41.1_-74.8,2018-07-26,6.47,Safe,1,0.249,0.073
+NJDEP_BFBM-NJW04459-426-7,Swartswood Lake-7,41.1_-74.8,2018-08-21,12.33,Watch,0,0.167,0.195
+NJDEP_BFBM-NJW04459-426-7,Swartswood Lake-7,41.1_-74.8,2018-09-11,15.75,Watch,1,0.296,0.153
+NJDEP_BFBM-NJW04459-426-7,Swartswood Lake-7,41.1_-74.8,2018-10-23,13.07,Watch,1,0.33,0.137
+NJDEP_BFBM-NJW04459-430-1,Grenloch Lake - 1,39.8_-75.1,2024-06-12,5.17,Safe,2,0.502,0.127
+NJDEP_BFBM-NJW04459-430-1,Grenloch Lake - 1,39.8_-75.1,2024-09-19,5.81,Safe,0,0.139,0.033
+NJDEP_BFBM-NJW04459-430-1,Grenloch Lake - 1,39.8_-75.1,2024-10-31,3.21,Safe,0,0.142,0.093
+NJDEP_BFBM-NJW04459-430-2,Grenloch Lake - 2,39.8_-75.1,2024-06-12,3.47,Safe,1,0.378,0.12
+NJDEP_BFBM-NJW04459-430-2,Grenloch Lake - 2,39.8_-75.1,2024-09-19,2.22,Safe,0,0.128,0.018
+NJDEP_BFBM-NJW04459-430-2,Grenloch Lake - 2,39.8_-75.1,2024-10-31,2.59,Safe,0,0.129,0.061
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2017-08-14,0.98,Safe,0,0.115,0.125
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2021-08-24,0.8500000000000001,Safe,1,0.207,0.16
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2022-05-12,1.1,Safe,0,0.045,0.061
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2022-07-19,0.7,Safe,1,0.252,0.211
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2022-08-23,0.95,Safe,0,0.16,0.06
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2022-11-29,0.9,Safe,0,0.055,0.017
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2023-08-31,1.65,Safe,0,0.176,0.085
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2024-08-28,3.8,Safe,0,0.188,0.07
+NJDEP_BFBM-RV-1,ROUND VALLEY RESERVOIR 200 FT FROM INTAKE,40.6_-74.8,2025-08-26,2.76,Safe,1,0.204,0.103
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2017-08-14,0.97,Safe,0,0.105,0.122
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2021-08-24,2.5,Safe,1,0.274,0.14
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2022-05-12,0.9,Safe,0,0.06,0.065
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2022-07-19,0.8,Safe,1,0.235,0.2
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2022-08-23,1.15,Safe,1,0.236,0.063
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2022-11-29,0.9,Safe,0,0.062,0.003
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2023-08-31,2.065,Safe,0,0.176,0.085
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2024-08-28,3.55,Safe,0,0.176,0.056
+NJDEP_BFBM-RV-2,"ROUND VALLEY RESERVOIR, MIDWAY ACROSS RESERVOIR",40.6_-74.8,2025-08-26,2.43,Safe,1,0.21,0.099
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2017-08-14,1.1949999999999998,Safe,0,0.097,0.113
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2021-08-24,2.5,Safe,1,0.251,0.15
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2022-05-12,0.6,Safe,0,0.06,0.065
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2022-07-19,0.8,Safe,1,0.235,0.2
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2022-08-23,1.2,Safe,1,0.229,0.059
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2022-11-29,1.1,Safe,0,0.075,0.003
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2023-08-31,2.425,Safe,0,0.193,0.077
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2024-08-28,6.1000000000000005,Safe,0,0.187,0.062
+NJDEP_BFBM-RV-3,"ROUND VALLEY RESERVOIR, 400 FT OFFSHORE",40.6_-74.8,2025-08-26,2.41,Safe,1,0.21,0.106
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2017-08-14,1.03,Safe,0,0.105,0.117
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2021-08-24,1.4,Safe,1,0.248,0.154
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2022-05-12,1.1,Safe,0,0.054,0.06
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2022-07-19,0.8,Safe,1,0.247,0.196
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2022-08-23,1.1,Safe,0,0.171,0.066
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2022-11-29,1.1,Safe,0,0.053,0.004
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2023-08-31,1.71,Safe,0,0.176,0.077
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2024-08-28,3.6,Safe,0,0.192,0.071
+NJDEP_BFBM-RV-4,ROUND VALLEY RESERVOIR - NORTHERN SHORE,40.6_-74.8,2025-08-26,2.87,Safe,1,0.207,0.099
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2017-08-14,1.13,Safe,0,0.105,0.12
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2021-08-24,0.95,Safe,1,0.21,0.156
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2022-05-12,0.7,Safe,0,0.05,0.06
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2022-07-19,1.0,Safe,1,0.237,0.2
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2022-08-23,1.0,Safe,0,0.17,0.065
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2022-11-29,1.0,Safe,0,0.055,0.017
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2023-08-31,2.3,Safe,0,0.193,0.085
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2024-08-28,5.5,Safe,0,0.184,0.062
+NJDEP_BFBM-RV-5,ROUND VALLEY RESERVOIR - SOUTHERN SHORE,40.6_-74.8,2025-08-26,2.315,Safe,1,0.211,0.123
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2016-06-10,2.93,Safe,1,0.246,0.073
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2016-12-16,4.17,Safe,0,0.079,0.034
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2017-03-02,8.4,Safe,1,0.243,0.094
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2017-04-24,3.91,Safe,2,0.435,0.112
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2017-05-19,2.76,Safe,0,0.074,0.095
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2017-06-01,2.39,Safe,0,0.139,0.043
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2017-06-16,24.82,Warning,1,0.241,0.092
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2018-04-11,3.98,Safe,1,0.233,0.09
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2018-04-24,8.17,Safe,0,0.057,0.037
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2018-04-30,10.64,Watch,0,0.124,0.075
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2018-05-18,7.25,Safe,0,0.167,0.059
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2018-05-29,7.49,Safe,1,0.255,0.217
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2023-03-15,7.65,Safe,0,0.15,0.07
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2023-03-28,7.07,Safe,0,0.19,0.025
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2023-04-12,10.56,Watch,0,0.099,0.044
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2023-04-26,5.52,Safe,1,0.214,0.061
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2023-05-03,5.53,Safe,0,0.089,0.04
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2024-02-28,17.0,Watch,0,0.141,0.106
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2024-04-03,11.1,Watch,2,0.462,0.115
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2024-04-16,11.6,Watch,1,0.219,0.116
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2024-04-23,9.2,Safe,0,0.175,0.093
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2024-05-01,7.6,Safe,0,0.174,0.185
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2025-04-08,2.25,Safe,0,0.038,0.018
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2025-04-29,4.22,Safe,0,0.079,0.097
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2025-05-22,2.68,Safe,0,0.103,0.115
+NJDEP_BFBM-RVIP1,Round Valley Intake Pond,40.6_-74.9,2025-06-05,1.85,Safe,0,0.147,0.103
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-06-24,12.0,Watch,3,0.636,0.555
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-07-08,7.6,Safe,3,0.521,0.37
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-07-22,17.0,Watch,3,0.397,0.303
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-08-05,20.0,Warning,3,0.669,0.552
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-08-19,16.0,Watch,3,0.695,0.579
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-09-02,14.0,Watch,2,0.489,0.199
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-09-16,13.0,Watch,1,0.314,0.246
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-09-30,19.0,Watch,3,0.498,0.464
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-10-14,17.0,Watch,2,0.585,0.156
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-10-29,36.0,Warning,2,0.663,0.114
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-11-12,49.0,Danger,2,0.72,0.199
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-11-24,68.0,Danger,3,0.517,0.485
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2025-12-16,36.0,Warning,3,0.534,0.683
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2026-01-13,11.0,Watch,3,0.676,0.368
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2026-03-04,3.8,Safe,1,0.311,0.173
+NJWSA-USGS-403837074552501,Spruce Run Reservoir at Tower at Clinton NJ,40.6_-74.9,2026-03-17,13.0,Watch,0,0.098,0.08
+NJWSA-USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2025-06-24,19.0,Watch,3,0.644,0.563
+NJWSA-USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2025-07-08,8.7,Safe,3,0.778,0.623
+NJWSA-USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2025-07-22,19.0,Watch,2,0.424,0.263
+NJWSA-USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2025-08-05,14.0,Watch,3,0.662,0.626
+NJWSA-USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2025-08-19,16.0,Watch,3,0.553,0.482
+NJWSA-USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2025-09-02,14.0,Watch,2,0.489,0.199
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2024-09-17,21.12,Warning,3,0.727,0.422
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2024-10-01,29.57,Warning,1,0.365,0.081
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2024-10-15,20.18,Warning,2,0.887,0.079
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2024-11-19,18.83,Watch,2,0.874,0.124
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2024-12-10,13.0,Watch,2,0.572,0.155
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-01-28,18.28,Watch,1,0.323,0.272
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-02-11,9.54,Safe,1,0.371,0.268
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-03-18,10.95,Watch,0,0.06,0.006
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-04-08,9.05,Safe,0,0.1,0.034
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-05-06,19.3,Watch,0,0.082,0.084
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-05-20,18.34,Watch,2,0.474,0.066
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-06-03,8.85,Safe,2,0.438,0.042
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-06-17,44.74,Danger,2,0.58,0.008
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-07-08,40.61,Danger,3,0.757,0.82
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-07-22,69.57,Danger,3,0.84,0.832
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-08-05,56.04,Danger,3,0.93,0.941
+NJ_MSU-HB_GW24,By the Browns Point State Park,41.2_-74.3,2025-08-19,64.65,Danger,3,0.921,0.971
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2024-09-17,21.385,Warning,3,0.716,0.405
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2024-10-01,28.025,Warning,1,0.36,0.081
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2024-10-15,21.07,Warning,2,0.892,0.08
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2024-11-19,24.725,Warning,2,0.869,0.138
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2024-12-10,13.165,Watch,3,0.607,0.52
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-01-28,10.51,Watch,1,0.325,0.267
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-02-11,10.78,Watch,1,0.231,0.214
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-03-18,9.89,Safe,0,0.132,0.04
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-04-08,15.91,Watch,0,0.063,0.017
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-05-06,19.42,Watch,1,0.319,0.119
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-05-20,23.94,Warning,2,0.474,0.066
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-06-03,17.855,Watch,2,0.586,0.117
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-06-17,43.535,Danger,1,0.352,0.077
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-07-08,39.86,Warning,3,0.78,0.865
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-07-22,74.555,Danger,3,0.837,0.837
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-08-05,56.83,Danger,3,0.931,0.951
+NJ_MSU-HF_GW24,By Fox Island,41.2_-74.3,2025-08-19,57.925,Danger,3,0.916,0.968
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2024-09-17,4.69,Safe,1,0.279,0.083
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2024-10-01,31.52,Warning,0,0.053,0.028
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2024-10-15,20.48,Warning,2,0.907,0.046
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2024-11-19,30.0,Warning,2,0.752,0.068
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2024-12-10,19.92,Watch,3,0.424,0.386
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-01-28,19.37,Watch,3,0.515,0.35
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-02-11,12.95,Watch,3,0.446,0.38
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-03-18,8.46,Safe,0,0.067,0.01
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-04-08,5.74,Safe,0,0.027,0.005
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-05-06,1.11,Safe,0,0.04,0.012
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-05-20,4.17,Safe,0,0.068,0.051
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-06-03,6.7,Safe,0,0.026,0.014
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-06-17,32.05,Warning,3,0.473,0.525
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-07-08,45.81,Danger,3,0.912,0.516
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-07-22,98.44,Danger,3,0.989,0.984
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-08-05,71.87,Danger,3,0.994,0.979
+NJ_MSU-HM_GW24,South Shore Marina,41.1_-74.3,2025-08-19,72.57,Danger,3,0.987,0.98
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2024-09-17,23.515,Warning,3,0.711,0.353
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2024-10-01,25.555,Warning,2,0.427,0.134
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2024-10-15,17.865000000000002,Watch,2,0.862,0.107
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2024-11-19,29.67,Warning,2,0.811,0.089
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2024-12-10,14.31,Watch,3,0.619,0.503
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-01-28,11.82,Watch,1,0.346,0.263
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-02-11,13.16,Watch,1,0.249,0.249
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-03-18,12.155,Watch,0,0.136,0.02
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-04-08,16.35,Watch,0,0.089,0.018
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-05-06,20.59,Warning,1,0.394,0.12
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-05-20,32.13,Warning,2,0.514,0.077
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-06-03,39.795,Warning,2,0.596,0.136
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-06-17,30.05,Warning,3,0.635,0.471
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-07-08,31.865,Warning,3,0.775,0.818
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-07-22,51.09,Danger,3,0.814,0.749
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-08-05,43.785,Danger,3,0.931,0.945
+NJ_MSU-HS_GW24,By Storm Island,41.2_-74.3,2025-08-19,47.69,Danger,3,0.768,0.845
+PRINCETONHYDRO-A-1S,Hopatcong A-1 Surface,40.9_-74.7,2024-10-30,11.0,Watch,0,0.014,0.018
+PRINCETONHYDRO-A-1S,Hopatcong A-1 Surface,40.9_-74.7,2024-11-07,10.0,Watch,0,0.086,0.058
+PRINCETONHYDRO-A-1S,Hopatcong A-1 Surface,40.9_-74.7,2025-08-12,20.0,Warning,0,0.095,0.095
+PRINCETONHYDRO-A-2S,Hopatcong A-2 Surface,40.9_-74.6,2024-10-30,6.4,Safe,0,0.018,0.014
+PRINCETONHYDRO-A-2S,Hopatcong A-2 Surface,40.9_-74.6,2024-11-07,11.0,Watch,0,0.036,0.027
+PRINCETONHYDRO-A-2S,Hopatcong A-2 Surface,40.9_-74.6,2025-08-12,14.0,Watch,1,0.341,0.087
+PRINCETONHYDRO-A-3S,Hopatcong A-3 Surface,40.9_-74.6,2024-10-30,9.3,Safe,0,0.018,0.011
+PRINCETONHYDRO-A-3S,Hopatcong A-3 Surface,40.9_-74.6,2024-11-07,13.0,Watch,0,0.013,0.041
+PRINCETONHYDRO-A-3S,Hopatcong A-3 Surface,40.9_-74.6,2025-08-12,11.0,Watch,1,0.284,0.075
+PRINCETONHYDRO-A-4S,Hopatcong A-4 Surface,40.9_-74.6,2024-10-30,5.5,Safe,0,0.035,0.022
+PRINCETONHYDRO-A-4S,Hopatcong A-4 Surface,40.9_-74.6,2024-11-07,11.0,Watch,0,0.029,0.027
+PRINCETONHYDRO-A-4S,Hopatcong A-4 Surface,40.9_-74.6,2025-08-12,13.0,Watch,1,0.341,0.087
+PRINCETONHYDRO-A-5S,Hopatcong A-5 Surface,41.0_-74.6,2024-10-30,7.6,Safe,0,0.008,0.0
+PRINCETONHYDRO-A-5S,Hopatcong A-5 Surface,41.0_-74.6,2024-11-07,14.0,Watch,0,0.029,0.015
+PRINCETONHYDRO-A-5S,Hopatcong A-5 Surface,41.0_-74.6,2025-08-12,14.0,Watch,0,0.169,0.116
+PRINCETONHYDRO-A-6S,Hopatcong A-6 Surface,41.0_-74.6,2024-10-30,11.0,Watch,0,0.013,0.0
+PRINCETONHYDRO-A-6S,Hopatcong A-6 Surface,41.0_-74.6,2024-11-07,16.0,Watch,0,0.037,0.063
+PRINCETONHYDRO-A-6S,Hopatcong A-6 Surface,41.0_-74.6,2025-08-12,19.0,Watch,0,0.162,0.134
+PRINCETONHYDRO-A-7S,Hopatcong A-7 Surface,41.0_-74.7,2024-10-30,13.0,Watch,0,0.029,0.007
+PRINCETONHYDRO-A-7S,Hopatcong A-7 Surface,41.0_-74.7,2024-11-07,15.0,Watch,0,0.04,0.032
+PRINCETONHYDRO-A-7S,Hopatcong A-7 Surface,41.0_-74.7,2025-08-12,18.0,Watch,2,0.513,0.18
+PRINCETONHYDRO-CRL-1 Surface,Cooper River Lake Station 1 Surface,39.6_-75.5,2024-06-25,68.0,Danger,3,0.797,0.519
+PRINCETONHYDRO-CRL-1 Surface,Cooper River Lake Station 1 Surface,39.6_-75.5,2024-07-18,29.0,Warning,3,0.891,0.907
+PRINCETONHYDRO-CRL-1 Surface,Cooper River Lake Station 1 Surface,39.6_-75.5,2024-08-26,15.0,Watch,2,0.577,0.235
+PRINCETONHYDRO-CRL-1 Surface,Cooper River Lake Station 1 Surface,39.6_-75.5,2024-10-01,60.0,Danger,3,0.352,0.366
+PRINCETONHYDRO-CRL-2,Cooper River Lake Station 2,39.6_-75.3,2024-06-25,35.0,Warning,1,0.207,0.066
+PRINCETONHYDRO-CRL-2,Cooper River Lake Station 2,39.6_-75.3,2024-07-18,57.0,Danger,3,0.808,0.709
+PRINCETONHYDRO-CRL-2,Cooper River Lake Station 2,39.6_-75.3,2024-08-26,19.0,Watch,3,0.667,0.558
+PRINCETONHYDRO-CRL-2,Cooper River Lake Station 2,39.6_-75.3,2024-10-01,37.0,Warning,2,0.5,0.263
+PRINCETONHYDRO-CRL-3,Cooper River Lake Station 3,39.6_-75.3,2024-06-25,13.0,Watch,0,0.13,0.011
+PRINCETONHYDRO-CRL-3,Cooper River Lake Station 3,39.6_-75.3,2024-07-18,9.8,Safe,3,0.783,0.653
+PRINCETONHYDRO-CRL-3,Cooper River Lake Station 3,39.6_-75.3,2024-08-26,21.0,Warning,0,0.159,0.035
+PRINCETONHYDRO-CRL-3,Cooper River Lake Station 3,39.6_-75.3,2024-10-01,4.8,Safe,2,0.611,0.24
+PRINCETONHYDRO-EP-1,Evans Pond,39.5_-75.1,2024-06-25,22.0,Warning,3,0.822,0.591
+PRINCETONHYDRO-EP-1,Evans Pond,39.5_-75.1,2024-07-18,32.0,Warning,3,0.75,0.559
+PRINCETONHYDRO-EP-1,Evans Pond,39.5_-75.1,2024-08-26,13.0,Watch,3,0.615,0.344
+PRINCETONHYDRO-EP-1,Evans Pond,39.5_-75.1,2024-10-01,5.8,Safe,2,0.434,0.235
+PRINCETONHYDRO-Lake Alcyon,Lake Alcyon,39.7_-75.1,2025-05-07,2.5,Safe,0,0.098,0.045
+PRINCETONHYDRO-Lake Alcyon,Lake Alcyon,39.7_-75.1,2025-06-27,16.0,Watch,3,0.519,0.365
+PRINCETONHYDRO-Lake Alcyon,Lake Alcyon,39.7_-75.1,2025-07-16,9.6,Safe,2,0.485,0.142
+PRINCETONHYDRO-Lake Alcyon,Lake Alcyon,39.7_-75.1,2025-08-07,37.0,Warning,0,0.187,0.147
+PRINCETONHYDRO-Lake Alcyon,Lake Alcyon,39.7_-75.1,2025-10-21,12.0,Watch,2,0.751,0.193
+PRINCETONHYDRO-Lake Louise Deep,Lake Louise Deep,40.1_-74.0,2025-07-15,7.0,Safe,0,0.077,0.122
+PRINCETONHYDRO-Lake Louise Surface,Lake Louise Surface,40.1_-74.0,2025-06-17,4.6,Safe,0,0.099,0.018
+PRINCETONHYDRO-Lake Louise Surface,Lake Louise Surface,40.1_-74.0,2025-07-15,4.1000000000000005,Safe,0,0.07,0.128
+PRINCETONHYDRO-Lake Louise Surface,Lake Louise Surface,40.1_-74.0,2025-08-27,4.2,Safe,1,0.237,0.177
+PRINCETONHYDRO-Lake Louise Surface,Lake Louise Surface,40.1_-74.0,2025-09-17,5.9,Safe,0,0.184,0.172
+PRINCETONHYDRO-Lake of the Lillies Surface,Lake of the Lillies Surface,40.1_-74.0,2025-06-17,9.0,Safe,0,0.093,0.024
+PRINCETONHYDRO-Lake of the Lillies Surface,Lake of the Lillies Surface,40.1_-74.0,2025-07-15,4.4,Safe,0,0.143,0.088
+PRINCETONHYDRO-Lake of the Lillies Surface,Lake of the Lillies Surface,40.1_-74.0,2025-08-27,30.0,Warning,1,0.237,0.183
+PRINCETONHYDRO-Lake of the Lillies Surface,Lake of the Lillies Surface,40.1_-74.0,2025-09-17,9.4,Safe,2,0.695,0.209
+PRINCETONHYDRO-Little Silver Lake Deep,Little Silver Lake Deep,40.1_-74.0,2025-06-17,3.9,Safe,0,0.097,0.018
+PRINCETONHYDRO-Little Silver Lake Deep,Little Silver Lake Deep,40.1_-74.0,2025-07-15,13.0,Watch,0,0.072,0.123
+PRINCETONHYDRO-Little Silver Lake Surface,Little Silver Lake Surface,40.1_-74.0,2025-06-17,2.2,Safe,0,0.099,0.018
+PRINCETONHYDRO-Little Silver Lake Surface,Little Silver Lake Surface,40.1_-74.0,2025-07-15,7.0,Safe,0,0.11,0.131
+PRINCETONHYDRO-Little Silver Lake Surface,Little Silver Lake Surface,40.1_-74.0,2025-08-27,37.0,Warning,1,0.225,0.182
+PRINCETONHYDRO-Little Silver Lake Surface,Little Silver Lake Surface,40.1_-74.0,2025-09-17,31.0,Warning,2,0.69,0.293
+PRINCETONHYDRO-Mid Lake Surface,Mid Lake Surface,40.8_-74.4,2025-07-17,120.0,Danger,3,0.728,0.337
+PRINCETONHYDRO-Mid Lake Surface,Mid Lake Surface,40.8_-74.4,2026-04-01,21.0,Warning,1,0.313,0.294
+PRINCETONHYDRO-Mid Lake Surface,Mid Lake Surface,40.8_-74.4,2026-07-01,52.0,Danger,3,0.591,0.345
+PRINCETONHYDRO-Mid Lake Surface,Mid Lake Surface,40.8_-74.4,2026-07-06,40.0,Danger,3,0.871,0.792
+PRINCETONHYDRO-Mid Lake Surface,Mid Lake Surface,40.8_-74.4,2026-07-08,44.0,Danger,2,0.641,0.288
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-05-18,2.45,Safe,2,0.812,0.233
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-05-21,1.4,Safe,0,0.074,0.03
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-06-09,6.050000000000001,Safe,1,0.307,0.137
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-06-23,6.1,Safe,2,0.417,0.107
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-06-25,7.1,Safe,1,0.352,0.075
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-07-13,16.5,Watch,1,0.237,0.101
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-07-20,26.0,Warning,2,0.459,0.162
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-07-27,12.5,Watch,3,0.767,0.737
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-08-06,14.0,Watch,1,0.339,0.085
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-08-13,33.0,Warning,1,0.249,0.102
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-08-20,15.5,Watch,3,0.67,0.647
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-09-11,76.0,Danger,1,0.239,0.174
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-09-17,15.0,Watch,3,0.833,0.625
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-10-22,8.7,Safe,0,0.177,0.047
+PRINCETONHYDRO-Mid-Lake,Mid-Lake,40.9_-74.6,2020-10-28,11.5,Watch,0,0.056,0.041
+PRINCETONHYDRO-WL-1,Wallworth Lake Station 1,39.5_-75.1,2024-06-25,10.0,Watch,2,0.503,0.032
+PRINCETONHYDRO-WL-1,Wallworth Lake Station 1,39.5_-75.1,2024-07-18,42.0,Danger,2,0.424,0.197
+PRINCETONHYDRO-WL-1,Wallworth Lake Station 1,39.5_-75.1,2024-08-26,2.8,Safe,3,0.615,0.348
+PRINCETONHYDRO-WL-1,Wallworth Lake Station 1,39.5_-75.1,2024-10-01,1.9,Safe,1,0.282,0.262
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-09-26,10.85,Watch,1,0.349,0.154
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-10-01,12.7,Watch,1,0.311,0.153
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-10-10,8.899999999999999,Safe,0,0.167,0.118
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-10-15,10.9,Watch,0,0.11,0.062
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-10-22,11.7,Watch,0,0.103,0.053
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-10-29,12.45,Watch,0,0.122,0.056
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2019-12-05,13.75,Watch,0,0.099,0.041
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-06-16,7.75,Safe,0,0.138,0.155
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-06-30,34.849999999999994,Warning,1,0.329,0.127
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-07-14,11.3,Watch,2,0.515,0.274
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-07-28,20.55,Warning,3,0.618,0.487
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-08-11,13.65,Watch,2,0.541,0.147
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-08-25,17.1,Watch,3,0.487,0.41
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-09-09,16.95,Watch,3,0.648,0.613
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-09-22,13.75,Watch,2,0.57,0.113
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-10-06,11.85,Watch,0,0.157,0.142
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-10-20,9.0,Safe,0,0.134,0.026
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-11-04,9.6,Safe,0,0.106,0.044
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-11-17,11.3,Watch,0,0.12,0.044
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-12-01,17.799999999999997,Watch,0,0.104,0.047
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2020-12-22,18.4,Watch,1,0.395,0.227
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-01-05,20.75,Warning,1,0.301,0.108
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-01-21,12.35,Watch,2,0.435,0.177
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-03-16,6.35,Safe,1,0.301,0.153
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-03-30,9.75,Safe,0,0.046,0.036
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-04-13,17.2,Watch,0,0.109,0.027
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-04-27,22.45,Warning,2,0.644,0.141
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-05-11,27.35,Warning,2,0.483,0.086
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-05-25,21.5,Warning,2,0.604,0.212
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-06-08,6.65,Safe,2,0.744,0.235
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-06-23,9.0,Safe,1,0.397,0.143
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-07-07,14.55,Watch,3,0.331,0.394
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-07-20,14.6,Watch,2,0.565,0.242
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-08-03,16.7,Watch,3,0.306,0.303
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-08-25,10.05,Watch,1,0.367,0.091
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-09-21,16.45,Watch,1,0.257,0.24
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-10-19,9.3,Safe,2,0.542,0.281
+USGS-403859074555201,Spruce Run Res 3075 ft NW of dam at Clinton NJ,40.6_-74.9,2021-11-16,18.0,Watch,0,0.059,0.018
+USGS-405610074382301,Lk Hopatcong 9600 ft NE of dam at Hopatcong NJ,40.9_-74.6,2019-07-10,15.7,Watch,3,0.429,0.424

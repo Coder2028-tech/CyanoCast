@@ -1,0 +1,40 @@
+{
+  "trained": "2026-11-28",
+  "n_rows": 2065,
+  "features": [
+    "prev_chl_a",
+    "prev_temp",
+    "prev_phos",
+    "gap_days",
+    "precip_7d",
+    "airtemp_7d_mean",
+    "airtemp_7d_max",
+    "precip_14d",
+    "airtemp_14d_mean"
+  ],
+  "model": "two weather-aware RandomForest classifiers: P(chl_a>=20) and P(chl_a>=40), class_weight=balanced",
+  "thresholds": {
+    "danger": 0.3,
+    "warning": 0.4,
+    "watch": 0.2
+  },
+  "tier_names": [
+    "Safe",
+    "Watch",
+    "Warning",
+    "Danger"
+  ],
+  "high_bloom_positives": 577,
+  "danger_positives": 263,
+  "feature_importances_high": {
+    "prev_chl_a": 0.4075,
+    "gap_days": 0.1135,
+    "airtemp_7d_max": 0.0904,
+    "airtemp_14d_mean": 0.0879,
+    "airtemp_7d_mean": 0.0815,
+    "precip_14d": 0.0731,
+    "precip_7d": 0.0723,
+    "prev_temp": 0.0717,
+    "prev_phos": 0.0022
+  }
+}
