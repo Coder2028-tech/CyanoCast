@@ -30,7 +30,7 @@ jobs:
 
       - name: Commit refreshed data
         run: |
-          git config user.name "bloomcast-bot"
+          git config user.name "cyanocast-bot"
           git config user.email "actions@github.com"
           git add data/
           if git diff --staged --quiet; then

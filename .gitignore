@@ -16,3 +16,7 @@ build/
 
 # OS
 .DS_Store
+# Regenerable / large / scratch
+data/nj_raw_wqp.csv
+data/nj_weather.csv
+*.bak
