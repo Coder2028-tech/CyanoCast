@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-30",
   "tier_names": [
     "Safe",
     "Watch",
@@ -11,7 +11,7 @@
     "warning": 0.4,
     "watch": 0.2
   },
-  "n_lakes": 155,
+  "n_lakes": 161,
   "lakes": [
     {
       "station": "ELP12345-ML-B-01",
@@ -1340,6 +1340,23 @@
       "n_readings": 4
     },
     {
+      "station": "AKRF789-CO-B",
+      "name": "Central Outfall B",
+      "lat": 40.93278,
+      "lon": -74.63136,
+      "latest_reading_date": "2026-04-27",
+      "latest_chl_a": 11.0,
+      "risk_tier": 0,
+      "risk_name": "Safe",
+      "risk_score": 19,
+      "danger_prob": 11,
+      "drivers": {
+        "precip_7d_mm": 50.8,
+        "airtemp_7d_mean_c": 15.9
+      },
+      "n_readings": 12
+    },
+    {
       "station": "NJDEP_BFBM-NJW04459-058-3",
       "name": "Mt. Misery Lake-3",
       "lat": 39.92625,
@@ -1442,6 +1459,23 @@
       "n_readings": 8
     },
     {
+      "station": "AKRF789-WO-B",
+      "name": "Western Outfall B",
+      "lat": 40.93252,
+      "lon": -74.63256,
+      "latest_reading_date": "2026-04-27",
+      "latest_chl_a": 13.0,
+      "risk_tier": 0,
+      "risk_name": "Safe",
+      "risk_score": 12,
+      "danger_prob": 14,
+      "drivers": {
+        "precip_7d_mm": 50.8,
+        "airtemp_7d_mean_c": 15.9
+      },
+      "n_readings": 11
+    },
+    {
       "station": "NJDEP_BFBM-NJLM-0985-2",
       "name": "Malaga Lake - 2",
       "lat": 39.57871,
@@ -1491,6 +1525,40 @@
         "airtemp_7d_mean_c": 12.0
       },
       "n_readings": 4
+    },
+    {
+      "station": "AKRF789-CO-A",
+      "name": "Central Outfall A",
+      "lat": 40.93278,
+      "lon": -74.63136,
+      "latest_reading_date": "2026-04-27",
+      "latest_chl_a": 10.0,
+      "risk_tier": 0,
+      "risk_name": "Safe",
+      "risk_score": 11,
+      "danger_prob": 12,
+      "drivers": {
+        "precip_7d_mm": 50.8,
+        "airtemp_7d_mean_c": 15.9
+      },
+      "n_readings": 11
+    },
+    {
+      "station": "AKRF789-WO-A",
+      "name": "Western Outfall A",
+      "lat": 40.93252,
+      "lon": -74.63256,
+      "latest_reading_date": "2026-04-27",
+      "latest_chl_a": 10.0,
+      "risk_tier": 0,
+      "risk_name": "Safe",
+      "risk_score": 11,
+      "danger_prob": 12,
+      "drivers": {
+        "precip_7d_mm": 50.8,
+        "airtemp_7d_mean_c": 15.9
+      },
+      "n_readings": 10
     },
     {
       "station": "NJDEP_BFBM-NJLM-0123-3",
@@ -1644,6 +1712,40 @@
         "airtemp_7d_mean_c": 4.6
       },
       "n_readings": 9
+    },
+    {
+      "station": "AKRF789-EO-A",
+      "name": "Eastern Outfall A",
+      "lat": 40.93346,
+      "lon": 74.63035,
+      "latest_reading_date": "2026-04-27",
+      "latest_chl_a": 10.0,
+      "risk_tier": 0,
+      "risk_name": "Safe",
+      "risk_score": 8,
+      "danger_prob": 3,
+      "drivers": {
+        "precip_7d_mm": 15.9,
+        "airtemp_7d_mean_c": 7.5
+      },
+      "n_readings": 11
+    },
+    {
+      "station": "AKRF789-EO-B",
+      "name": "Eastern Outfall B",
+      "lat": 40.93346,
+      "lon": 74.63035,
+      "latest_reading_date": "2026-04-27",
+      "latest_chl_a": 9.0,
+      "risk_tier": 0,
+      "risk_name": "Safe",
+      "risk_score": 8,
+      "danger_prob": 2,
+      "drivers": {
+        "precip_7d_mm": 15.9,
+        "airtemp_7d_mean_c": 7.5
+      },
+      "n_readings": 12
     },
     {
       "station": "NJDEP_BFBM-NJLM-0626-1",
