@@ -1,10 +1,7 @@
-"""
-refresh_pipeline.py
-Weekly self-refresh. Re-pulls NJ lake water-quality data and weather, then
-re-scores every lake with the committed model and regenerates the app's JSON.
-Does NOT retrain: the validated model stays fixed, only the data updates.
-Run by .github/workflows/refresh.yml on a weekly schedule (and on demand).
-"""
+# Runs the whole data refresh end to end
+# GitHub Action calls this once a week: it re-pulls the lake data and weather, re-scores every lake with the saved model, and rewrites the app's JSON
+# Does NOT retrain, the model stays fixed so the numbers we validated describe what is actually deployed.
+
 import subprocess
 import sys
 from pathlib import Path
@@ -20,7 +17,7 @@ STEPS = [
 ]
 
 for label, script in STEPS:
-    print(f"\n=== {label} ===", flush=True)
+    print(f"\n === {label} ===", flush=True)
     result = subprocess.run([sys.executable, script], cwd=ROOT)
     if result.returncode != 0:
         print(f"FAILED at step: {label}")

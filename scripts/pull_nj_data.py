@@ -1,3 +1,6 @@
+# Pulls the raw water-quality data from the EPA Water Quality Portal.
+# One request per characteristic (chlorophyll, water temp, phosphorus) for all of NJ since 2015, then stacked into one csv.
+
 import io
 import pandas as pd
 import requests
@@ -7,6 +10,7 @@ CHARS = ["Chlorophyll a", "Temperature, water", "Phosphorus"]
 START = "01-01-2015"
 
 def pull(characteristic):
+    # US:34 is New Jersey; NWIS and STORET are the two data providers
     params = {
         "statecode": "US:34",
         "characteristicName": characteristic,
@@ -25,7 +29,7 @@ def pull(characteristic):
 frames = []
 for c in CHARS:
     df = pull(c)
-    df["pulled_characteristic"] = c
+    df["pulled_characteristic"] = c   # tag which pull each row came from
     frames.append(df)
 
 out = pd.concat(frames, ignore_index=True)

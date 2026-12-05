@@ -15,8 +15,5 @@
     "react-dom": "latest",
     "react-leaflet": "latest",
     "vite": "latest"
-  },
-  "devDependencies": {
-    "@rolldown/binding-wasm32-wasi": "^1.3.4"
   }
 }
