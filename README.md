@@ -2,7 +2,7 @@
 
 CyanoCast forecasts harmful-algal-bloom risk for every monitored New Jersey lake. It joins EPA Water Quality Portal readings with NASA POWER daily weather and runs a Random Forest classifier tuned for catching dangerous blooms. The pipeline refreshes itself weekly through GitHub Actions. Built by Riya Laheja and Madhubala Mohanakrishnan, Ridge High School (Basking Ridge, NJ).
 
-**Video:** [add YouTube link after filming]
+**Video:** link here after we film
 
 ## How it works
 
