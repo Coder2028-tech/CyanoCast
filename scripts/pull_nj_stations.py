@@ -1,5 +1,5 @@
-# Pulls list of NJ lake/reservoir monitoring stations and their coordinates.
-# Also prints a quick breakdown of the raw pull so we know what units and fractions we're dealing with before cleaning.
+# Pulls list of NJ lake/reservoir monitoring stations and their coordinates
+# Also prints breakdown of raw pull so we know what units +  fractions before cleaning
 
 import io
 import pandas as pd
@@ -16,7 +16,7 @@ r = requests.get(URL, params=params, timeout=180)
 r.raise_for_status()
 st = pd.read_csv(io.StringIO(r.text), low_memory=False)
 
-# keep just the id, name, and coordinates, one row per station
+# keep just id, name, and coordinates, one row per station
 st = st[["MonitoringLocationIdentifier", "MonitoringLocationName",
          "LatitudeMeasure", "LongitudeMeasure"]].drop_duplicates("MonitoringLocationIdentifier")
 st.to_csv("data/nj_lake_stations.csv", index=False)

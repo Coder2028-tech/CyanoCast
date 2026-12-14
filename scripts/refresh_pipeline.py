@@ -1,6 +1,6 @@
 # Runs the whole data refresh end to end
 # GitHub Action calls this once a week: it re-pulls the lake data and weather, re-scores every lake with the saved model, and rewrites the app's JSON
-# Does NOT retrain, the model stays fixed so the numbers we validated describe what is actually deployed.
+# Does not retrain, the model stays fixed so the numbers we validated describe what is actually deployed
 
 import subprocess
 import sys

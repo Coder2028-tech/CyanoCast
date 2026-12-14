@@ -1,5 +1,5 @@
-# Pulls the raw water-quality data from the EPA Water Quality Portal.
-# One request per characteristic (chlorophyll, water temp, phosphorus) for all of NJ since 2015, then stacked into one csv.
+# Pulls raw water-quality data from the EPA Water Quality Portal
+# One request/characteristic (chlorophyll, water temp, phosphorus) for all of NJ since 2015, then stacked into one csv
 
 import io
 import pandas as pd
@@ -10,7 +10,7 @@ CHARS = ["Chlorophyll a", "Temperature, water", "Phosphorus"]
 START = "01-01-2015"
 
 def pull(characteristic):
-    # US:34 is New Jersey; NWIS and STORET are the two data providers
+    # US:34 is New Jersey; NWIS and STORET are 2 data providers
     params = {
         "statecode": "US:34",
         "characteristicName": characteristic,

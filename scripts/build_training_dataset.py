@@ -1,4 +1,6 @@
-# Builds the table the model trains on. Each row is one lake reading, and the goal is to predict that reading's bloom level using only things known BEFORE it:
+# Builds table the model trains on
+#   - Each row = 1 lake reading
+#   - goal is to predict that reading's bloom level using only things known BEFORE it:
 #   - the station's previous reading (last chl_a, temp, phosphorus, and the gap in days)
 #   - rainfall and air temp in the week and two weeks leading up to it
 
@@ -23,8 +25,8 @@ def tier(vals):
 
 
 def add_weather_windows(df, weather):
-    # For each reading, sum/average the weather in the 7 and 14 days before it.
-    # index the weather by date per coordinate.
+    # For each reading, sum/average the weather in the 7 and 14 days before it
+    # index the weather by date per coordinate
     weather = weather.copy()
     weather["date"] = pd.to_datetime(weather["date"])
 
@@ -70,8 +72,8 @@ def main():
     df["lonr"] = df["lon"].round(ROUND)
     df = df.sort_values(["station", "date"])
 
-    # Pull each station's previous reading forward with shift(1). 
-    # Gap matters because readings aren't evenly spaced, so the model gets it as a feature.
+    # Pull each station's previous reading forward with shift(1)
+    # Gap matters because readings aren't evenly spaced, so the model gets it as a feature
     by_station = df.groupby("station")
     df["prev_chl_a"] = by_station["chl_a"].shift(1)
     df["prev_temp"] = by_station["temp"].shift(1)
@@ -84,8 +86,8 @@ def main():
 
     df = add_weather_windows(df, weather)
 
-    # target is the current reading's chl_a.
-    # keep raw value, a log version (chl_a is really skewed), and the tier label.
+    # target is the current reading's chl_a
+    # keep raw value, a log version (chl_a is really skewed), and the tier label
     df["chl_a_target"] = df["chl_a"]
     df["y_log"] = np.log1p(df["chl_a"])
     df["tier"] = tier(df["chl_a"])

@@ -1,5 +1,5 @@
-# Grabs daily rainfall and air temperature from NASA's POWER API for every lake.
-# POWER can return the whole 2015-2026 history for one lat/lon in a single request, so we loop over unique coordinates (about 140) instead of all ~600 station rows.
+# Gets daily rainfall and air temperature from NASA's POWER API for every lake
+# POWER can return the whole 2015-2026 history for one lat/lon in a single request, so loop over unique coordinates (about 140) instead of all ~600 station rows
 
 import time
 import pandas as pd
@@ -9,8 +9,8 @@ POWER = "https://power.larc.nasa.gov/api/temporal/daily/point"
 IN_PATH = "data/nj_clean.csv"
 OUT_PATH = "data/nj_weather.csv"
 
-PAD_DAYS = 14            # pull a little extra history so the 14-day windows aren't empty
-ROUND = 1               # around 11 km, roughly the POWER grid size, so no point going finer
+PAD_DAYS = 14            # pull a little extra history so 14-day windows aren't empty
+ROUND = 1               # around 11 km, the POWER grid size
 SLEEP = 1.0
 RETRY_WAITS = [5, 20, 60]
 
@@ -28,7 +28,8 @@ def fetch(lat, lon, start, end):
     r = requests.get(POWER, params=params, timeout=120)
     r.raise_for_status()
 
-    # POWER hands back {parameter: {"20150101": value, ...}}. Sort the day keys and reshape into a normal dataframe with one row per day.
+    # POWER hands back {parameter: {"20150101": value, ...}}
+    # Sort the day keys + reshape into normal dataframe w/ 1 row per day
     param = r.json()["properties"]["parameter"]
     days = sorted(param["PRECTOTCORR"].keys())
     out = pd.DataFrame({
@@ -37,7 +38,7 @@ def fetch(lat, lon, start, end):
         "airtemp_c": [param["T2M"][d] for d in days],
         "airtemp_max_c": [param["T2M_MAX"][d] for d in days],
     })
-    return out.replace(-999.0, pd.NA)   # -999 is how POWER marks a missing value
+    return out.replace(-999.0, pd.NA)   # -999 is how POWER marks missing value
 
 
 def main():
@@ -51,7 +52,7 @@ def main():
     end = dates.max().strftime("%Y%m%d")
     print(f"{len(coords)} unique coordinates, {start} to {end} (NASA POWER)")
 
-    # If an earlier run saved partway, pick up where it left off instead of re-pulling.
+    # If earlier run saved partway, pick up where left off instead of re-pulling.
     done = set()
     frames = []
     try:

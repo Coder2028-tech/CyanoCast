@@ -1,7 +1,7 @@
-# Honest test of the model with leave-one-lake-out: train on every lake but one, predict the held-out lake, repeat
-# Model never sees lake it is graded on, so this measures whether it generalizes instead of just memorizing.
+# Test of the model with leave-one-lake-out: train on every lake but one, predict the held-out lake, repeat
+# Model never sees lake it is graded on, so this measures whether it generalizes instead of just memorizing
 # Two questions are answered:
-#   A) Does weather help?  Compare regression error with and without weather + persistence baseline (guess last reading).
+#   A) Does weather help?  Compare regression error with and without weather + persistence baseline
 #   B) How does the deployed classifier do against baseline at catching blooms?
 
 import json
@@ -66,7 +66,7 @@ def main():
     y_high = (df["chl_a_target"] >= 20).astype(int).to_numpy()
     y_danger = (df["chl_a_target"] >= 40).astype(int).to_numpy()
 
-    # Collect out-of-fold predictions for each approach.
+    # Collect out-of-fold predictions for each approach
     reg_pred = {
         "persistence": df["prev_chl_a"].to_numpy(float),   # baseline needs no training
         "chemistry": np.full(len(df), np.nan),

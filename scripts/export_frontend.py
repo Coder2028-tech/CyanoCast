@@ -1,4 +1,4 @@
-# Scores every lake's most recent reading and writes the JSON the website loads.
+# Scores every lake's most recent reading and writes the JSON the website loads
 # The app itself has no backend, just reads this file
 
 import json
@@ -15,8 +15,8 @@ WEATHER = "data/nj_weather.csv"
 OUT = "data/frontend/lakes.json"
 
 ROUND = 1
-NOMINAL_LEAD = 30     # we don't know the next sample date, so assume around 1 month out
-MIN_READINGS = 3      # skip stations with barely any history
+NOMINAL_LEAD = 30     # don't know the next sample date, so assume around 1 month out
+MIN_READINGS = 3      # skip stations w/ scarce history
 RECENT_YEARS = 5      # skip stations that haven't been sampled in years
 
 

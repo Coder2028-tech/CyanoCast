@@ -1,5 +1,5 @@
 # Trains the model the app actually uses. Instead of predicting the exact chl_a number (a regression that quietly plays it safe and misses the big spikes)
-# We train two classifiers: one for "is this a high bloom" (chl_a >= 20) and one for "is this dangerous" (chl_a >= 40). 
+# two classifiers: one for "is this a high bloom" (chl_a >= 20) and one for "is this dangerous" (chl_a >= 40)
 # class_weight="balanced" makes classifiers also care about the rare bloom cases instead of ignoring
 
 import json

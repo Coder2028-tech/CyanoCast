@@ -1,5 +1,5 @@
-# Turns raw Water Quality Portal dump into a clean table: one row per station per sample date, with chlorophyll, water temperature, and phosphorus
-# Weather join, model, app all read from the file this script makes.
+# Turns raw Water Quality Portal dump into clean table: 1 row per station per sample date, w/ chlorophyll, water temperature, and phosphorus
+# Weather join, model, app all read from the file this script makes
 
 import pandas as pd
 
@@ -42,7 +42,7 @@ pieces.append(phos[["MonitoringLocationIdentifier", "ActivityStartDate", "measur
 
 long = pd.concat(pieces, ignore_index=True)
 
-# pivot to one row per station-date; median collapses any duplicate same-day samples
+# 1 row per station-date; median collapses any duplicate same-day samples
 wide = long.pivot_table(
     index=["MonitoringLocationIdentifier", "ActivityStartDate"],
     columns="measure",
@@ -66,7 +66,7 @@ wide = wide.merge(st[["station", "name", "lat", "lon"]], on="station", how="left
 wide = wide[["station", "name", "lat", "lon", "date", "chl_a", "temp", "phosphorus"]]
 wide.to_csv("data/nj_clean.csv", index=False)
 
-# check on how much of the data actually carries each measurement
+# check on how much of the data carries each measurement
 has_chl = wide["chl_a"].notna()
 has_temp = wide["temp"].notna()
 has_phos = wide["phosphorus"].notna()
